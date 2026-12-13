@@ -547,8 +547,7 @@
     function ensureAudio() {
       const AudioContextClass = window.AudioContext || window.webkitAudioContext;
       if (!AudioContextClass) throw new Error('Web Audio API não disponível neste navegador.');
-      if (!audioContext) audioContext = new AudioContextClass();
-      if (audioContext.state === 'suspended') audioContext.resume();
+      if (!audioContext || audioContext.state === 'closed') audioContext = new AudioContextClass();
       return audioContext;
     }
     function noteFrequency(note) {
@@ -584,7 +583,16 @@
       if (!loadFromEditor()) return;
       stopPlayback();
       let ctx;
-      try { ctx = ensureAudio(); } catch (error) { return alert(error.message); }
+      try {
+        ctx = ensureAudio();
+        // Navegadores móveis podem manter o áudio suspenso até a retomada explícita
+        // dentro do clique do usuário. Aguarda a retomada antes de agendar as notas.
+        if (ctx.state !== 'running') await ctx.resume();
+        if (ctx.state !== 'running') throw new Error('O navegador não liberou a reprodução de áudio. Toque novamente em Reproduzir e verifique o volume/mudo do dispositivo.');
+      } catch (error) {
+        console.error('Falha ao iniciar o áudio:', error);
+        return alert(error.message || 'Não foi possível iniciar o áudio neste navegador.');
+      }
       const project = parsedProject;
       const startAt = ctx.currentTime + 0.08;
       playbackStart = startAt; playbackLength = Math.max(0, ...project.timeline.map(n => n.position + n.duration));
