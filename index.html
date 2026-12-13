@@ -666,15 +666,22 @@
     };
 
     function refreshStarterButtons() {
-      const existing = new Set((parsedProject?.instruments || []).map(item => String(item.name || '').trim().toLocaleLowerCase('pt-BR')));
+      const instruments = parsedProject?.instruments || [];
+      const events = parsedProject?.timeline || [];
       document.querySelectorAll('.add-starter-btn').forEach(button => {
-        const exists = existing.has(button.dataset.starter.toLocaleLowerCase('pt-BR'));
-        button.disabled = exists;
-        button.textContent = exists ? '✓ Já adicionada' : '＋ Adicionar + som de exemplo';
+        const name = button.dataset.starter;
+        const exists = instruments.some(item => String(item.name || '').trim().toLocaleLowerCase('pt-BR') === name.toLocaleLowerCase('pt-BR'));
+        const hasNotes = events.some(event => event.instrument === name);
+        button.disabled = exists && hasNotes;
+        button.textContent = hasNotes ? '✓ Ferramenta com som pronta' : exists ? '＋ Adicionar notas de exemplo' : '＋ Adicionar + som de exemplo';
       });
-      const missing = STARTER_INSTRUMENTS.some(item => !existing.has(item.name.toLocaleLowerCase('pt-BR')));
-      $('addAllStartersBtn').disabled = !missing;
-      $('addAllStartersBtn').textContent = missing ? '＋ Adicionar as 4 + exemplos sonoros' : '✓ Todas adicionadas';
+      const needsWork = STARTER_INSTRUMENTS.some(item => {
+        const exists = instruments.some(current => String(current.name || '').trim().toLocaleLowerCase('pt-BR') === item.name.toLocaleLowerCase('pt-BR'));
+        const hasNotes = events.some(event => event.instrument === item.name);
+        return !exists || !hasNotes;
+      });
+      $('addAllStartersBtn').disabled = !needsWork;
+      $('addAllStartersBtn').textContent = needsWork ? '＋ Adicionar/completar as 4 ferramentas' : '✓ As 4 ferramentas estão prontas';
     }
 
     function addStarterInstruments(names) {
@@ -683,27 +690,35 @@
         return;
       }
       const next = clone(parsedProject);
-      const existing = new Set(next.instruments.map(item => String(item.name || '').trim().toLocaleLowerCase('pt-BR')));
-      const added = STARTER_INSTRUMENTS.filter(item =>
-        names.includes(item.name) && !existing.has(item.name.toLocaleLowerCase('pt-BR'))
-      );
-      if (!added.length) {
+      let addedCount = 0;
+      let noteCount = 0;
+      names.forEach(name => {
+        const preset = STARTER_INSTRUMENTS.find(item => item.name === name);
+        if (!preset) return;
+        const exists = next.instruments.some(item => String(item.name || '').trim().toLocaleLowerCase('pt-BR') === name.toLocaleLowerCase('pt-BR'));
+        if (!exists) {
+          next.instruments.push(clone(preset));
+          addedCount++;
+        }
+        const hasNotes = next.timeline.some(event => event.instrument === name);
+        if (!hasNotes) {
+          (STARTER_DEMOS[name] || []).forEach(([note, position, duration]) => {
+            next.timeline.push({ position, instrument: name, note, duration });
+            noteCount++;
+          });
+        }
+      });
+      if (!addedCount && !noteCount) {
         refreshStarterButtons();
-        setValidation('Essas ferramentas já estão no projeto.', 'good');
+        setValidation('As ferramentas selecionadas já possuem notas.', 'good');
         return;
       }
-
-      added.forEach(preset => {
-        next.instruments.push(clone(preset));
-        (STARTER_DEMOS[preset.name] || []).forEach(([note, position, duration]) => {
-          next.timeline.push({ position, instrument: preset.name, note, duration });
-        });
-      });
       next.timeline.sort((a, b) => a.position - b.position);
       writeProject(next);
-      $('noteInstrument').value = added[0].name;
+      const firstSelected = names.find(name => next.instruments.some(item => item.name === name));
+      if (firstSelected) $('noteInstrument').value = firstSelected;
       refreshStarterButtons();
-      setValidation(`✓ ${added.length} ferramenta(s) adicionada(s) com notas de demonstração. Reproduza para ouvir!`, 'good');
+      setValidation(`✓ ${addedCount} ferramenta(s) adicionada(s) e ${noteCount} nota(s) de demonstração inserida(s). Clique em Reproduzir para ouvir!`, 'good');
     }
 
     // Delegação de eventos: mantém os botões funcionais mesmo após atualizações da interface.
