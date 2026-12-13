@@ -353,6 +353,7 @@
     let isPlaying = false;
     let playbackStart = 0;
     let playbackLength = 0;
+    let playbackToken = 0;
     let recordStream = null;
     let mediaRecorder = null;
     let recordedBlob = null;
@@ -673,49 +674,88 @@
         source.connect(send); send.connect(getReverbBus(ctx).input);
       }
     }
+    function scheduleTimelineEvent(ctx, event, instrument, when, decodedBuffers) {
+      if (instrument.type === 'mp3' || instrument.type === 'recording') {
+        const buffer = decodedBuffers.get(instrument.name);
+        if (!buffer) return;
+        const source = ctx.createBufferSource(); source.buffer = buffer;
+        const gain = ctx.createGain();
+        gain.gain.value = Math.max(0, Math.min(1, safeNumber(instrument.settings?.volume, 0.8)));
+        source.connect(gain); createWetPath(ctx, gain, safeNumber(instrument.settings?.reverb, 0));
+        const duration = Math.min(event.duration, buffer.duration);
+        if (duration > 0) { source.start(when, 0, duration); source.stop(when + duration); }
+        return;
+      }
+      const settings = instrument.settings || {};
+      const oscillator = ctx.createOscillator(); const gain = ctx.createGain();
+      oscillator.type = ['square','triangle','sine','sawtooth'].includes(settings.waveform) ? settings.waveform : (instrument.type === '8bit' ? 'square' : 'triangle');
+      const freq = noteFrequency(event.note) * Math.pow(2, safeNumber(settings.pitch, 0) / 12);
+      oscillator.frequency.setValueAtTime(freq, when);
+      const end = when + event.duration;
+      applyToneEnvelope(gain, when, event.duration, settings, 0.7);
+      oscillator.connect(gain); createWetPath(ctx, gain, Math.max(0, Math.min(1, safeNumber(settings.reverb, 0))));
+      oscillator.start(when); oscillator.stop(end + 0.02);
+    }
+
     async function playProject() {
       if (!loadFromEditor()) return;
       stopPlayback();
+      const token = playbackToken;
       let ctx;
       try {
         ctx = ensureAudio();
-        // Navegadores móveis podem manter o áudio suspenso até a retomada explícita
-        // dentro do clique do usuário. Aguarda a retomada antes de agendar as notas.
         await resumeAudio(ctx);
       } catch (error) {
         console.error('Falha ao iniciar o áudio:', error);
         return alert(error.message || 'Não foi possível iniciar o áudio neste navegador.');
       }
+
       const project = parsedProject;
-      const startAt = ctx.currentTime + 0.08;
-      playbackStart = startAt; playbackLength = Math.max(0, ...project.timeline.map(n => n.position + n.duration));
-      $('playBtn').classList.add('playing'); isPlaying = true;
       const instruments = new Map(project.instruments.map(item => [item.name, item]));
-      for (const event of [...project.timeline].sort((a,b) => a.position - b.position)) {
-        const instrument = instruments.get(event.instrument); if (!instrument) continue;
-        const when = startAt + event.position;
-        if (instrument.type === 'mp3' || instrument.type === 'recording') {
-          try {
-            const buffer = await decodeInstrument(instrument);
-            if (!isPlaying) return;
-            const source = ctx.createBufferSource(); source.buffer = buffer;
-            const gain = ctx.createGain(); gain.gain.value = Math.max(0, Math.min(1, safeNumber(instrument.settings.volume, 0.8)));
-            source.connect(gain); createWetPath(ctx, gain, safeNumber(instrument.settings.reverb));
-            const duration = Math.min(event.duration, buffer.duration);
-            source.start(when, 0, duration); source.stop(when + duration);
-          } catch (error) { console.warn('Não foi possível reproduzir o áudio importado:', error); }
-        } else {
-          const settings = instrument.settings || {};
-          const oscillator = ctx.createOscillator(); const gain = ctx.createGain();
-          oscillator.type = ['square','triangle','sine','sawtooth'].includes(settings.waveform) ? settings.waveform : (instrument.type === '8bit' ? 'square' : 'triangle');
-          const freq = noteFrequency(event.note) * Math.pow(2, safeNumber(settings.pitch, 0) / 12);
-          oscillator.frequency.setValueAtTime(freq, when);
-          const end = when + event.duration;
-          applyToneEnvelope(gain, when, event.duration, settings, 0.7);
-          oscillator.connect(gain); createWetPath(ctx, gain, Math.max(0, Math.min(1, safeNumber(settings.reverb, 0))));
-          oscillator.start(when); oscillator.stop(end + 0.02);
+      const decodedBuffers = new Map();
+      try {
+        // Decodifica cada arquivo de áudio uma única vez, antes de iniciar o relógio.
+        for (const instrument of project.instruments) {
+          if (instrument.type === 'mp3' || instrument.type === 'recording') {
+            decodedBuffers.set(instrument.name, await decodeInstrument(instrument));
+            if (token !== playbackToken) return;
+          }
         }
+      } catch (error) {
+        console.error('Falha ao preparar áudio importado:', error);
+        return alert('Não foi possível preparar um dos áudios importados: ' + (error.message || 'arquivo inválido.'));
       }
+      if (token !== playbackToken) return;
+
+      const events = [...project.timeline].sort((a,b) => a.position - b.position);
+      const startAt = ctx.currentTime + 0.12;
+      playbackStart = startAt;
+      playbackLength = Math.max(0, ...events.map(n => n.position + n.duration));
+      $('playBtn').classList.add('playing');
+      isPlaying = true;
+      let scheduleIndex = 0;
+
+      // Agenda em pequenos lotes: evita criar milhares de nós de áudio no mesmo instante
+      // e mantém a interface responsiva em celulares.
+      const scheduleBatch = () => {
+        if (!isPlaying || token !== playbackToken) return;
+        const horizon = ctx.currentTime + 1.25;
+        while (scheduleIndex < events.length) {
+          const event = events[scheduleIndex];
+          const instrument = instruments.get(event.instrument);
+          const when = startAt + event.position;
+          if (when > horizon) break;
+          scheduleIndex++;
+          if (!instrument || when < ctx.currentTime - 0.08) continue;
+          try {
+            scheduleTimelineEvent(ctx, event, instrument, when, decodedBuffers);
+          } catch (error) {
+            console.warn('Não foi possível agendar uma nota:', event, error);
+          }
+        }
+        if (scheduleIndex < events.length) playbackTimer = setTimeout(scheduleBatch, 40);
+      };
+      scheduleBatch();
       animatePlayhead();
     }
     function stopPlayheadAnimation() { if (animationFrame) cancelAnimationFrame(animationFrame); animationFrame = null; }
@@ -739,6 +779,7 @@
       tick();
     }
     function stopPlayback() {
+      playbackToken++;
       isPlaying = false; $('playBtn').classList.remove('playing'); stopPlayheadAnimation();
       timelineInner.querySelectorAll('.playhead').forEach(line => line.remove());
       if (playbackTimer) clearTimeout(playbackTimer); playbackTimer = null;
