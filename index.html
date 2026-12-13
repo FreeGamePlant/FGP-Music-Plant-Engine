@@ -580,6 +580,26 @@
       if (match[2] === 'b') midi--;
       return 440 * Math.pow(2, (midi - 69) / 12);
     }
+    // Envelope seguro: limita ataque e liberação à duração real da nota.
+    // Isso evita eventos Web Audio fora de ordem, especialmente em sons curtíssimos.
+    function applyToneEnvelope(gain, when, duration, settings, fallbackVolume = 0.7) {
+      const length = Math.max(0.005, safeNumber(duration, 0.1));
+      const volume = Math.max(0, Math.min(1, safeNumber(settings?.volume, fallbackVolume)));
+      const requestedAttack = Math.max(0.001, safeNumber(settings?.attack, 0.01));
+      const requestedRelease = Math.max(0.01, safeNumber(settings?.release, 0.12));
+      const attackTime = Math.min(requestedAttack, length * 0.35);
+      const releaseTime = Math.min(requestedRelease, length * 0.65);
+      const end = when + length;
+      const attackEnd = when + attackTime;
+      const releaseStart = Math.max(attackEnd, end - releaseTime);
+      gain.gain.cancelScheduledValues(when);
+      gain.gain.setValueAtTime(0.0001, when);
+      gain.gain.linearRampToValueAtTime(Math.max(0.0001, volume), attackEnd);
+      if (releaseStart > attackEnd) gain.gain.setValueAtTime(Math.max(0.0001, volume), releaseStart);
+      gain.gain.exponentialRampToValueAtTime(0.0001, end);
+      return volume;
+    }
+
     const decodedAudioCache = new Map();
     async function decodeInstrument(instrument) {
       if (decodedAudioCache.has(instrument.name)) return decodedAudioCache.get(instrument.name);
@@ -649,14 +669,8 @@
           oscillator.type = ['square','triangle','sine','sawtooth'].includes(settings.waveform) ? settings.waveform : (instrument.type === '8bit' ? 'square' : 'triangle');
           const freq = noteFrequency(event.note) * Math.pow(2, safeNumber(settings.pitch, 0) / 12);
           oscillator.frequency.setValueAtTime(freq, when);
-          const volume = Math.max(0, Math.min(1, safeNumber(settings.volume, 0.7)));
-          const attack = Math.max(0.001, safeNumber(settings.attack, 0.01));
-          const release = Math.max(0.01, safeNumber(settings.release, 0.12));
           const end = when + event.duration;
-          gain.gain.setValueAtTime(0.0001, when);
-          gain.gain.linearRampToValueAtTime(volume, when + Math.min(attack, event.duration * 0.5));
-          gain.gain.setValueAtTime(volume, Math.max(when + attack, end - release));
-          gain.gain.exponentialRampToValueAtTime(0.0001, end);
+          applyToneEnvelope(gain, when, event.duration, settings, 0.7);
           oscillator.connect(gain); createWetPath(ctx, gain, Math.max(0, Math.min(1, safeNumber(settings.reverb, 0))));
           oscillator.start(when); oscillator.stop(end + 0.02);
         }
@@ -851,14 +865,8 @@
             const gain = renderContext.createGain();
             oscillator.type = ['square','triangle','sine','sawtooth'].includes(settings.waveform) ? settings.waveform : (instrument.type === '8bit' ? 'square' : 'triangle');
             oscillator.frequency.setValueAtTime(noteFrequency(event.note) * Math.pow(2, safeNumber(settings.pitch, 0) / 12), when);
-            const volume = Math.max(0, Math.min(1, safeNumber(settings.volume, 0.7)));
-            const attack = Math.max(0.001, safeNumber(settings.attack, 0.01));
-            const release = Math.max(0.01, safeNumber(settings.release, 0.12));
             const end = when + event.duration;
-            gain.gain.setValueAtTime(0.0001, when);
-            gain.gain.linearRampToValueAtTime(volume, when + Math.min(attack, event.duration * 0.5));
-            gain.gain.setValueAtTime(volume, Math.max(when + attack, end - release));
-            gain.gain.exponentialRampToValueAtTime(0.0001, end);
+            applyToneEnvelope(gain, when, event.duration, settings, 0.7);
             oscillator.connect(gain); createWetPath(renderContext, gain, settings.reverb);
             oscillator.start(when); oscillator.stop(end + 0.02);
           }
