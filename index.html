@@ -167,9 +167,9 @@
       <div class="starter-head">
         <div>
           <h2 id="starterTitle">✦ FERRAMENTAS PRONTAS</h2>
-          <p>Instrumentos prontos com configurações e notas de demonstração para você ouvir imediatamente.</p>
+          <p>14 presets disponíveis com configurações próprias e notas de demonstração. Adicione somente os que deseja usar no projeto.</p>
         </div>
-        <button class="btn primary" id="addAllStartersBtn">＋ Adicionar as 14 + exemplos sonoros</button>
+        <button class="btn primary" id="addAllStartersBtn">＋ Adicionar todas as ferramentas + exemplos sonoros</button>
       </div>
       <div class="starter-grid" id="starterGrid">
         <article class="starter-card" data-starter="Véu do Reino">
@@ -722,7 +722,10 @@
         return !exists || !hasNotes;
       });
       $('addAllStartersBtn').disabled = !needsWork;
-      $('addAllStartersBtn').textContent = needsWork ? '＋ Adicionar/completar as 7 ferramentas' : '✓ As 7 ferramentas estão prontas';
+      const starterCount = STARTER_INSTRUMENTS.length;
+      $('addAllStartersBtn').textContent = needsWork
+        ? `＋ Adicionar/completar as ${starterCount} ferramentas`
+        : `✓ As ${starterCount} ferramentas estão prontas`;
     }
 
     function addStarterInstruments(names) {
