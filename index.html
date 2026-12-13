@@ -122,7 +122,20 @@
     .notice { background:#292a3e; border:1px solid #4a4a69; border-radius:9px; padding:10px; color:#c8c5e8; font-size:11px; line-height:1.5; margin-top:12px; }
     .record-status { color:var(--muted); font-size:11px; margin-top:9px; min-height:17px; }
     .muted-disabled { opacity:.55; cursor:not-allowed; }
-    @media (max-width:950px) { .workspace { grid-template-columns:1fr; } textarea#jsonEditor { height:340px; }.timeline-scroll { min-height:400px; } }
+    .starter-section { margin:0 0 15px; padding:17px; border:1px solid var(--line); border-radius:var(--radius); background:linear-gradient(135deg,#192333,#151a26); }
+    .starter-head { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:13px; }
+    .starter-head h2 { margin:0; font-size:14px; letter-spacing:.035em; }
+    .starter-head p { margin:5px 0 0; color:var(--muted); font-size:11px; }
+    .starter-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; }
+    .starter-card { min-width:0; padding:13px; border:1px solid #354258; border-radius:12px; background:#111925; display:flex; flex-direction:column; gap:8px; }
+    .starter-card-top { display:flex; align-items:center; gap:8px; }
+    .starter-icon { display:grid; place-items:center; width:31px; height:31px; flex:0 0 31px; border-radius:9px; background:#28364a; font-size:17px; }
+    .starter-card strong { font-size:12px; }
+    .starter-card p { color:var(--muted); font-size:10px; line-height:1.45; margin:0; min-height:30px; }
+    .starter-meta { color:#b9c7dc; font:10px ui-monospace,monospace; }
+    .starter-card .mini-btn { margin-top:auto; }
+    .starter-card .mini-btn:disabled { opacity:.5; cursor:not-allowed; }
+    @media (max-width:950px) { .starter-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .workspace { grid-template-columns:1fr; } textarea#jsonEditor { height:340px; }.timeline-scroll { min-height:400px; } }
     @media (max-width:560px) { .app { padding:12px; }.topbar { align-items:flex-start; flex-direction:column; }.top-actions { justify-content:flex-start; }.project-row { flex-wrap:wrap; }.status { width:100%; }.method-grid { grid-template-columns:1fr; }.method-card { min-height:auto; }.form-grid { grid-template-columns:1fr; }.field.full { grid-column:auto; }.ruler-row,.lane-row { grid-template-columns:100px 1fr; } }
   </style>
 </head>
@@ -149,6 +162,38 @@
       <input id="projectName" value="Minha trilha sonora" maxlength="70" aria-label="Nome do projeto" />
       <div class="status"><span class="status-dot"></span><span id="projectStatus">Projeto local</span></div>
     </div>
+
+    <section class="starter-section" aria-labelledby="starterTitle">
+      <div class="starter-head">
+        <div>
+          <h2 id="starterTitle">✦ FERRAMENTAS PRONTAS</h2>
+          <p>Instrumentos predefinidos da FGP para adicionar ao projeto sem configurar tudo do zero.</p>
+        </div>
+        <button class="btn primary" id="addAllStartersBtn">＋ Adicionar as 4</button>
+      </div>
+      <div class="starter-grid" id="starterGrid">
+        <article class="starter-card" data-starter="Véu do Reino">
+          <div class="starter-card-top"><span class="starter-icon">☁️</span><strong>Véu do Reino</strong></div>
+          <p>Camada ambiente suave, ampla e misteriosa.</p><span class="starter-meta">8BIT · SINE · AMBIENTE</span>
+          <button class="mini-btn add-starter-btn" data-starter="Véu do Reino">＋ Adicionar</button>
+        </article>
+        <article class="starter-card" data-starter="Sinos Distantes">
+          <div class="starter-card-top"><span class="starter-icon">🔔</span><strong>Sinos Distantes</strong></div>
+          <p>Pequenos acentos sonoros com cauda prolongada.</p><span class="starter-meta">8BIT · SINE · SINO</span>
+          <button class="mini-btn add-starter-btn" data-starter="Sinos Distantes">＋ Adicionar</button>
+        </article>
+        <article class="starter-card" data-starter="Melodia de Cristal">
+          <div class="starter-card-top"><span class="starter-icon">💎</span><strong>Melodia de Cristal</strong></div>
+          <p>Som triangular delicado para melodias nostálgicas.</p><span class="starter-meta">8BIT · TRIANGLE · LEAD</span>
+          <button class="mini-btn add-starter-btn" data-starter="Melodia de Cristal">＋ Adicionar</button>
+        </article>
+        <article class="starter-card" data-starter="Baixo das Muralhas">
+          <div class="starter-card-top"><span class="starter-icon">🏰</span><strong>Baixo das Muralhas</strong></div>
+          <p>Base grave e discreta para sustentar a harmonia.</p><span class="starter-meta">BASS · TRIANGLE · LOW</span>
+          <button class="mini-btn add-starter-btn" data-starter="Baixo das Muralhas">＋ Adicionar</button>
+        </article>
+      </div>
+    </section>
 
     <section class="workspace">
       <section class="panel">
@@ -267,6 +312,13 @@
       ]
     };
 
+    const STARTER_INSTRUMENTS = [
+      { name: 'Véu do Reino', type: '8bit', settings: { waveform: 'sine', volume: 0.055, pitch: 0, reverb: 0.42, attack: 0.75, release: 1.5, distortion: 0 } },
+      { name: 'Sinos Distantes', type: '8bit', settings: { waveform: 'sine', volume: 0.095, pitch: 0, reverb: 0.38, attack: 0.08, release: 0.9, distortion: 0 } },
+      { name: 'Melodia de Cristal', type: '8bit', settings: { waveform: 'triangle', volume: 0.13, pitch: 0, reverb: 0.2, attack: 0.035, release: 0.42, distortion: 0.015 } },
+      { name: 'Baixo das Muralhas', type: 'bass', settings: { waveform: 'triangle', volume: 0.17, pitch: 0, reverb: 0.12, attack: 0.22, release: 0.7, distortion: 0.02 } }
+    ];
+
     const $ = (id) => document.getElementById(id);
     const editor = $('jsonEditor');
     const timelineInner = $('timelineInner');
@@ -335,7 +387,7 @@
       parsedProject = candidate;
       setValidation('✓ JSON válido e pronto para reprodução.', 'good');
       $('projectStatus').textContent = 'Alterações reconhecidas';
-      renderTimeline(parsedProject); updateCounts(parsedProject); updateInstrumentSelect(parsedProject);
+      renderTimeline(parsedProject); updateCounts(parsedProject); updateInstrumentSelect(parsedProject); refreshStarterButtons();
       return true;
     }
 
@@ -597,6 +649,45 @@
       if (playbackTimer) clearTimeout(playbackTimer); playbackTimer = null;
     }
 
+    function refreshStarterButtons() {
+      const existing = new Set((parsedProject?.instruments || []).map(item => item.name.trim().toLocaleLowerCase('pt-BR')));
+      document.querySelectorAll('.add-starter-btn').forEach(button => {
+        const exists = existing.has(button.dataset.starter.toLocaleLowerCase('pt-BR'));
+        button.disabled = exists;
+        button.textContent = exists ? '✓ Já adicionada' : '＋ Adicionar';
+      });
+      const missing = STARTER_INSTRUMENTS.some(item => !existing.has(item.name.toLocaleLowerCase('pt-BR')));
+      $('addAllStartersBtn').disabled = !missing;
+      $('addAllStartersBtn').textContent = missing ? '＋ Adicionar as 4' : '✓ Todas adicionadas';
+    }
+
+    function addStarterInstrument(name) {
+      if (!loadFromEditor()) return alert('Corrija o JSON antes de adicionar ferramentas.');
+      const preset = STARTER_INSTRUMENTS.find(item => item.name === name);
+      if (!preset) return;
+      if (nameExists(preset.name)) return refreshStarterButtons();
+      const next = clone(parsedProject);
+      next.instruments.push(clone(preset));
+      writeProject(next);
+      $('noteInstrument').value = preset.name;
+      refreshStarterButtons();
+    }
+
+    document.querySelectorAll('.add-starter-btn').forEach(button => {
+      button.addEventListener('click', () => addStarterInstrument(button.dataset.starter));
+    });
+    $('addAllStartersBtn').addEventListener('click', () => {
+      if (!loadFromEditor()) return alert('Corrija o JSON antes de adicionar ferramentas.');
+      const next = clone(parsedProject);
+      const existing = new Set(next.instruments.map(item => item.name.trim().toLocaleLowerCase('pt-BR')));
+      const added = STARTER_INSTRUMENTS.filter(item => !existing.has(item.name.toLocaleLowerCase('pt-BR')));
+      if (!added.length) return refreshStarterButtons();
+      next.instruments.push(...added.map(clone));
+      writeProject(next);
+      $('noteInstrument').value = added[0].name;
+      refreshStarterButtons();
+    });
+
     $('playBtn').addEventListener('click', playProject);
     $('pauseBtn').addEventListener('click', stopPlayback);
     $('jsonEditor').addEventListener('input', () => { clearTimeout(window.__editorTimer); window.__editorTimer = setTimeout(loadFromEditor, 250); });
@@ -635,6 +726,7 @@
 
     editor.value = JSON.stringify(STARTER_PROJECT, null, 2);
     loadFromEditor();
+    refreshStarterButtons();
   </script>
 </body>
 </html>
