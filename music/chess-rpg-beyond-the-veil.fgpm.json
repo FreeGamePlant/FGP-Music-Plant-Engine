@@ -1,0 +1,1532 @@
+{
+  "format": "FGPME",
+  "version": 1,
+  "title": "Chess RPG - Beyond the Veil",
+  "description": "Continuação ambiente original de 2 minutos para Kingdom of Chess. 8-bit suave, medieval e misteriosa, com crescimento progressivo, determinação e esperança. Começa em Lá menor e evolui para uma resolução luminosa em Dó maior.",
+  "instruments": [
+    {
+      "name": "Véu do Reino",
+      "type": "8bit",
+      "settings": {
+        "waveform": "sine",
+        "volume": 0.055,
+        "pitch": 0,
+        "reverb": 0.42,
+        "attack": 0.75,
+        "release": 1.5,
+        "distortion": 0
+      }
+    },
+    {
+      "name": "Sinos Distantes",
+      "type": "8bit",
+      "settings": {
+        "waveform": "sine",
+        "volume": 0.095,
+        "pitch": 0,
+        "reverb": 0.38,
+        "attack": 0.08,
+        "release": 0.9,
+        "distortion": 0
+      }
+    },
+    {
+      "name": "Melodia de Cristal",
+      "type": "8bit",
+      "settings": {
+        "waveform": "triangle",
+        "volume": 0.13,
+        "pitch": 0,
+        "reverb": 0.2,
+        "attack": 0.035,
+        "release": 0.42,
+        "distortion": 0.015
+      }
+    },
+    {
+      "name": "Baixo das Muralhas",
+      "type": "bass",
+      "settings": {
+        "waveform": "triangle",
+        "volume": 0.17,
+        "pitch": 0,
+        "reverb": 0.12,
+        "attack": 0.22,
+        "release": 0.7,
+        "distortion": 0.02
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "position": 0,
+      "instrument": "Baixo das Muralhas",
+      "note": "A2",
+      "duration": 2.55
+    },
+    {
+      "position": 0,
+      "instrument": "Véu do Reino",
+      "note": "A3",
+      "duration": 2.85
+    },
+    {
+      "position": 0.08,
+      "instrument": "Véu do Reino",
+      "note": "E4",
+      "duration": 2.65
+    },
+    {
+      "position": 0.35,
+      "instrument": "Melodia de Cristal",
+      "note": "E5",
+      "duration": 0.78
+    },
+    {
+      "position": 1.85,
+      "instrument": "Melodia de Cristal",
+      "note": "C5",
+      "duration": 0.72
+    },
+    {
+      "position": 3,
+      "instrument": "Baixo das Muralhas",
+      "note": "F2",
+      "duration": 2.55
+    },
+    {
+      "position": 3,
+      "instrument": "Véu do Reino",
+      "note": "F3",
+      "duration": 2.85
+    },
+    {
+      "position": 3.08,
+      "instrument": "Véu do Reino",
+      "note": "C4",
+      "duration": 2.65
+    },
+    {
+      "position": 3.35,
+      "instrument": "Melodia de Cristal",
+      "note": "A4",
+      "duration": 0.78
+    },
+    {
+      "position": 4.55,
+      "instrument": "Sinos Distantes",
+      "note": "A5",
+      "duration": 0.9
+    },
+    {
+      "position": 4.85,
+      "instrument": "Melodia de Cristal",
+      "note": "C5",
+      "duration": 0.72
+    },
+    {
+      "position": 6,
+      "instrument": "Baixo das Muralhas",
+      "note": "C3",
+      "duration": 2.55
+    },
+    {
+      "position": 6,
+      "instrument": "Véu do Reino",
+      "note": "C4",
+      "duration": 2.85
+    },
+    {
+      "position": 6.08,
+      "instrument": "Véu do Reino",
+      "note": "G4",
+      "duration": 2.65
+    },
+    {
+      "position": 6.35,
+      "instrument": "Melodia de Cristal",
+      "note": "E5",
+      "duration": 0.78
+    },
+    {
+      "position": 7.85,
+      "instrument": "Melodia de Cristal",
+      "note": "G5",
+      "duration": 0.72
+    },
+    {
+      "position": 8.7,
+      "instrument": "Sinos Distantes",
+      "note": "E5",
+      "duration": 0.95
+    },
+    {
+      "position": 9,
+      "instrument": "Baixo das Muralhas",
+      "note": "G2",
+      "duration": 2.55
+    },
+    {
+      "position": 9,
+      "instrument": "Véu do Reino",
+      "note": "G3",
+      "duration": 2.85
+    },
+    {
+      "position": 9.08,
+      "instrument": "Véu do Reino",
+      "note": "D4",
+      "duration": 2.65
+    },
+    {
+      "position": 9.35,
+      "instrument": "Melodia de Cristal",
+      "note": "D5",
+      "duration": 0.78
+    },
+    {
+      "position": 10.55,
+      "instrument": "Sinos Distantes",
+      "note": "D5",
+      "duration": 0.9
+    },
+    {
+      "position": 10.85,
+      "instrument": "Melodia de Cristal",
+      "note": "B4",
+      "duration": 0.72
+    },
+    {
+      "position": 12,
+      "instrument": "Baixo das Muralhas",
+      "note": "A2",
+      "duration": 2.55
+    },
+    {
+      "position": 12,
+      "instrument": "Véu do Reino",
+      "note": "A3",
+      "duration": 2.85
+    },
+    {
+      "position": 12.08,
+      "instrument": "Véu do Reino",
+      "note": "E4",
+      "duration": 2.65
+    },
+    {
+      "position": 12.35,
+      "instrument": "Melodia de Cristal",
+      "note": "C5",
+      "duration": 0.78
+    },
+    {
+      "position": 13.85,
+      "instrument": "Melodia de Cristal",
+      "note": "E5",
+      "duration": 0.72
+    },
+    {
+      "position": 15,
+      "instrument": "Baixo das Muralhas",
+      "note": "F2",
+      "duration": 2.55
+    },
+    {
+      "position": 15,
+      "instrument": "Véu do Reino",
+      "note": "F3",
+      "duration": 2.85
+    },
+    {
+      "position": 15.08,
+      "instrument": "Véu do Reino",
+      "note": "C4",
+      "duration": 2.65
+    },
+    {
+      "position": 15.35,
+      "instrument": "Melodia de Cristal",
+      "note": "A4",
+      "duration": 0.78
+    },
+    {
+      "position": 16.55,
+      "instrument": "Sinos Distantes",
+      "note": "C6",
+      "duration": 0.9
+    },
+    {
+      "position": 16.85,
+      "instrument": "Melodia de Cristal",
+      "note": "C5",
+      "duration": 0.72
+    },
+    {
+      "position": 18,
+      "instrument": "Baixo das Muralhas",
+      "note": "C3",
+      "duration": 2.55
+    },
+    {
+      "position": 18,
+      "instrument": "Véu do Reino",
+      "note": "C4",
+      "duration": 2.85
+    },
+    {
+      "position": 18.08,
+      "instrument": "Véu do Reino",
+      "note": "G4",
+      "duration": 2.65
+    },
+    {
+      "position": 18.35,
+      "instrument": "Melodia de Cristal",
+      "note": "G4",
+      "duration": 0.78
+    },
+    {
+      "position": 19.85,
+      "instrument": "Melodia de Cristal",
+      "note": "C5",
+      "duration": 0.72
+    },
+    {
+      "position": 21,
+      "instrument": "Baixo das Muralhas",
+      "note": "G2",
+      "duration": 2.55
+    },
+    {
+      "position": 21,
+      "instrument": "Véu do Reino",
+      "note": "G3",
+      "duration": 2.85
+    },
+    {
+      "position": 21.08,
+      "instrument": "Véu do Reino",
+      "note": "D4",
+      "duration": 2.65
+    },
+    {
+      "position": 21.35,
+      "instrument": "Melodia de Cristal",
+      "note": "B4",
+      "duration": 0.78
+    },
+    {
+      "position": 22.55,
+      "instrument": "Sinos Distantes",
+      "note": "G5",
+      "duration": 0.9
+    },
+    {
+      "position": 22.85,
+      "instrument": "Melodia de Cristal",
+      "note": "D5",
+      "duration": 0.72
+    },
+    {
+      "position": 24,
+      "instrument": "Baixo das Muralhas",
+      "note": "D2",
+      "duration": 2.55
+    },
+    {
+      "position": 24,
+      "instrument": "Véu do Reino",
+      "note": "D3",
+      "duration": 2.85
+    },
+    {
+      "position": 24.08,
+      "instrument": "Véu do Reino",
+      "note": "A3",
+      "duration": 2.65
+    },
+    {
+      "position": 24.25,
+      "instrument": "Melodia de Cristal",
+      "note": "F5",
+      "duration": 0.72
+    },
+    {
+      "position": 25.35,
+      "instrument": "Melodia de Cristal",
+      "note": "A5",
+      "duration": 0.68
+    },
+    {
+      "position": 27,
+      "instrument": "Baixo das Muralhas",
+      "note": "F2",
+      "duration": 2.55
+    },
+    {
+      "position": 27,
+      "instrument": "Véu do Reino",
+      "note": "F3",
+      "duration": 2.85
+    },
+    {
+      "position": 27.08,
+      "instrument": "Véu do Reino",
+      "note": "C4",
+      "duration": 2.65
+    },
+    {
+      "position": 27.25,
+      "instrument": "Melodia de Cristal",
+      "note": "A4",
+      "duration": 0.72
+    },
+    {
+      "position": 28.35,
+      "instrument": "Melodia de Cristal",
+      "note": "C5",
+      "duration": 0.68
+    },
+    {
+      "position": 28.55,
+      "instrument": "Sinos Distantes",
+      "note": "A5",
+      "duration": 0.9
+    },
+    {
+      "position": 30,
+      "instrument": "Baixo das Muralhas",
+      "note": "C3",
+      "duration": 2.55
+    },
+    {
+      "position": 30,
+      "instrument": "Véu do Reino",
+      "note": "C4",
+      "duration": 2.85
+    },
+    {
+      "position": 30.08,
+      "instrument": "Véu do Reino",
+      "note": "G4",
+      "duration": 2.65
+    },
+    {
+      "position": 30.25,
+      "instrument": "Melodia de Cristal",
+      "note": "E5",
+      "duration": 0.72
+    },
+    {
+      "position": 31.35,
+      "instrument": "Melodia de Cristal",
+      "note": "G5",
+      "duration": 0.68
+    },
+    {
+      "position": 32.7,
+      "instrument": "Melodia de Cristal",
+      "note": "E5",
+      "duration": 0.72
+    },
+    {
+      "position": 33,
+      "instrument": "Baixo das Muralhas",
+      "note": "G2",
+      "duration": 2.55
+    },
+    {
+      "position": 33,
+      "instrument": "Véu do Reino",
+      "note": "G3",
+      "duration": 2.85
+    },
+    {
+      "position": 33.08,
+      "instrument": "Véu do Reino",
+      "note": "D4",
+      "duration": 2.65
+    },
+    {
+      "position": 33.25,
+      "instrument": "Melodia de Cristal",
+      "note": "D5",
+      "duration": 0.72
+    },
+    {
+      "position": 34.35,
+      "instrument": "Melodia de Cristal",
+      "note": "G5",
+      "duration": 0.68
+    },
+    {
+      "position": 34.55,
+      "instrument": "Sinos Distantes",
+      "note": "D6",
+      "duration": 0.9
+    },
+    {
+      "position": 36,
+      "instrument": "Baixo das Muralhas",
+      "note": "D2",
+      "duration": 2.55
+    },
+    {
+      "position": 36,
+      "instrument": "Véu do Reino",
+      "note": "D3",
+      "duration": 2.85
+    },
+    {
+      "position": 36.08,
+      "instrument": "Véu do Reino",
+      "note": "A3",
+      "duration": 2.65
+    },
+    {
+      "position": 36.25,
+      "instrument": "Melodia de Cristal",
+      "note": "F5",
+      "duration": 0.72
+    },
+    {
+      "position": 37.35,
+      "instrument": "Melodia de Cristal",
+      "note": "A5",
+      "duration": 0.68
+    },
+    {
+      "position": 39,
+      "instrument": "Baixo das Muralhas",
+      "note": "F2",
+      "duration": 2.55
+    },
+    {
+      "position": 39,
+      "instrument": "Véu do Reino",
+      "note": "F3",
+      "duration": 2.85
+    },
+    {
+      "position": 39.08,
+      "instrument": "Véu do Reino",
+      "note": "C4",
+      "duration": 2.65
+    },
+    {
+      "position": 39.25,
+      "instrument": "Melodia de Cristal",
+      "note": "A4",
+      "duration": 0.72
+    },
+    {
+      "position": 40.35,
+      "instrument": "Melodia de Cristal",
+      "note": "C5",
+      "duration": 0.68
+    },
+    {
+      "position": 40.55,
+      "instrument": "Sinos Distantes",
+      "note": "C6",
+      "duration": 0.9
+    },
+    {
+      "position": 42,
+      "instrument": "Baixo das Muralhas",
+      "note": "C3",
+      "duration": 2.55
+    },
+    {
+      "position": 42,
+      "instrument": "Véu do Reino",
+      "note": "C4",
+      "duration": 2.85
+    },
+    {
+      "position": 42.08,
+      "instrument": "Véu do Reino",
+      "note": "G4",
+      "duration": 2.65
+    },
+    {
+      "position": 42.25,
+      "instrument": "Melodia de Cristal",
+      "note": "E5",
+      "duration": 0.72
+    },
+    {
+      "position": 43.35,
+      "instrument": "Melodia de Cristal",
+      "note": "G5",
+      "duration": 0.68
+    },
+    {
+      "position": 45,
+      "instrument": "Baixo das Muralhas",
+      "note": "G2",
+      "duration": 2.55
+    },
+    {
+      "position": 45,
+      "instrument": "Véu do Reino",
+      "note": "G3",
+      "duration": 2.85
+    },
+    {
+      "position": 45.08,
+      "instrument": "Véu do Reino",
+      "note": "D4",
+      "duration": 2.65
+    },
+    {
+      "position": 45.25,
+      "instrument": "Melodia de Cristal",
+      "note": "B4",
+      "duration": 0.72
+    },
+    {
+      "position": 46.35,
+      "instrument": "Melodia de Cristal",
+      "note": "D5",
+      "duration": 0.68
+    },
+    {
+      "position": 46.55,
+      "instrument": "Sinos Distantes",
+      "note": "G5",
+      "duration": 0.9
+    },
+    {
+      "position": 48,
+      "instrument": "Baixo das Muralhas",
+      "note": "A2",
+      "duration": 2.55
+    },
+    {
+      "position": 48,
+      "instrument": "Véu do Reino",
+      "note": "A3",
+      "duration": 2.85
+    },
+    {
+      "position": 48.08,
+      "instrument": "Véu do Reino",
+      "note": "E4",
+      "duration": 2.65
+    },
+    {
+      "position": 48.2,
+      "instrument": "Melodia de Cristal",
+      "note": "E5",
+      "duration": 0.78
+    },
+    {
+      "position": 49.15,
+      "instrument": "Melodia de Cristal",
+      "note": "A5",
+      "duration": 0.72
+    },
+    {
+      "position": 51,
+      "instrument": "Baixo das Muralhas",
+      "note": "G2",
+      "duration": 2.55
+    },
+    {
+      "position": 51,
+      "instrument": "Véu do Reino",
+      "note": "G3",
+      "duration": 2.85
+    },
+    {
+      "position": 51.08,
+      "instrument": "Véu do Reino",
+      "note": "D4",
+      "duration": 2.65
+    },
+    {
+      "position": 51.2,
+      "instrument": "Melodia de Cristal",
+      "note": "D5",
+      "duration": 0.78
+    },
+    {
+      "position": 52.15,
+      "instrument": "Melodia de Cristal",
+      "note": "G5",
+      "duration": 0.72
+    },
+    {
+      "position": 52.55,
+      "instrument": "Sinos Distantes",
+      "note": "E6",
+      "duration": 0.9
+    },
+    {
+      "position": 54,
+      "instrument": "Baixo das Muralhas",
+      "note": "F2",
+      "duration": 2.55
+    },
+    {
+      "position": 54,
+      "instrument": "Véu do Reino",
+      "note": "F3",
+      "duration": 2.85
+    },
+    {
+      "position": 54.08,
+      "instrument": "Véu do Reino",
+      "note": "C4",
+      "duration": 2.65
+    },
+    {
+      "position": 54.2,
+      "instrument": "Melodia de Cristal",
+      "note": "C5",
+      "duration": 0.78
+    },
+    {
+      "position": 55.15,
+      "instrument": "Melodia de Cristal",
+      "note": "A4",
+      "duration": 0.72
+    },
+    {
+      "position": 56.7,
+      "instrument": "Sinos Distantes",
+      "note": "A5",
+      "duration": 1
+    },
+    {
+      "position": 57,
+      "instrument": "Baixo das Muralhas",
+      "note": "C3",
+      "duration": 2.55
+    },
+    {
+      "position": 57,
+      "instrument": "Véu do Reino",
+      "note": "C4",
+      "duration": 2.85
+    },
+    {
+      "position": 57.08,
+      "instrument": "Véu do Reino",
+      "note": "G4",
+      "duration": 2.65
+    },
+    {
+      "position": 57.2,
+      "instrument": "Melodia de Cristal",
+      "note": "E5",
+      "duration": 0.78
+    },
+    {
+      "position": 58.15,
+      "instrument": "Melodia de Cristal",
+      "note": "G5",
+      "duration": 0.72
+    },
+    {
+      "position": 58.55,
+      "instrument": "Sinos Distantes",
+      "note": "G5",
+      "duration": 0.9
+    },
+    {
+      "position": 60,
+      "instrument": "Baixo das Muralhas",
+      "note": "D2",
+      "duration": 2.55
+    },
+    {
+      "position": 60,
+      "instrument": "Véu do Reino",
+      "note": "D3",
+      "duration": 2.85
+    },
+    {
+      "position": 60.08,
+      "instrument": "Véu do Reino",
+      "note": "A3",
+      "duration": 2.65
+    },
+    {
+      "position": 60.2,
+      "instrument": "Melodia de Cristal",
+      "note": "F5",
+      "duration": 0.78
+    },
+    {
+      "position": 61.15,
+      "instrument": "Melodia de Cristal",
+      "note": "A5",
+      "duration": 0.72
+    },
+    {
+      "position": 63,
+      "instrument": "Baixo das Muralhas",
+      "note": "G2",
+      "duration": 2.55
+    },
+    {
+      "position": 63,
+      "instrument": "Véu do Reino",
+      "note": "G3",
+      "duration": 2.85
+    },
+    {
+      "position": 63.08,
+      "instrument": "Véu do Reino",
+      "note": "D4",
+      "duration": 2.65
+    },
+    {
+      "position": 63.2,
+      "instrument": "Melodia de Cristal",
+      "note": "D5",
+      "duration": 0.78
+    },
+    {
+      "position": 64.15,
+      "instrument": "Melodia de Cristal",
+      "note": "B4",
+      "duration": 0.72
+    },
+    {
+      "position": 64.55,
+      "instrument": "Sinos Distantes",
+      "note": "A5",
+      "duration": 0.9
+    },
+    {
+      "position": 66,
+      "instrument": "Baixo das Muralhas",
+      "note": "C3",
+      "duration": 2.55
+    },
+    {
+      "position": 66,
+      "instrument": "Véu do Reino",
+      "note": "C4",
+      "duration": 2.85
+    },
+    {
+      "position": 66.08,
+      "instrument": "Véu do Reino",
+      "note": "G4",
+      "duration": 2.65
+    },
+    {
+      "position": 66.2,
+      "instrument": "Melodia de Cristal",
+      "note": "E5",
+      "duration": 0.78
+    },
+    {
+      "position": 67.15,
+      "instrument": "Melodia de Cristal",
+      "note": "G5",
+      "duration": 0.72
+    },
+    {
+      "position": 69,
+      "instrument": "Baixo das Muralhas",
+      "note": "C3",
+      "duration": 2.55
+    },
+    {
+      "position": 69,
+      "instrument": "Véu do Reino",
+      "note": "C4",
+      "duration": 2.85
+    },
+    {
+      "position": 69.08,
+      "instrument": "Véu do Reino",
+      "note": "G4",
+      "duration": 2.65
+    },
+    {
+      "position": 69.2,
+      "instrument": "Melodia de Cristal",
+      "note": "G5",
+      "duration": 0.78
+    },
+    {
+      "position": 70.15,
+      "instrument": "Melodia de Cristal",
+      "note": "E5",
+      "duration": 0.72
+    },
+    {
+      "position": 70.55,
+      "instrument": "Sinos Distantes",
+      "note": "C6",
+      "duration": 0.9
+    },
+    {
+      "position": 72,
+      "instrument": "Baixo das Muralhas",
+      "note": "A2",
+      "duration": 2.55
+    },
+    {
+      "position": 72,
+      "instrument": "Véu do Reino",
+      "note": "A3",
+      "duration": 2.85
+    },
+    {
+      "position": 72.08,
+      "instrument": "Véu do Reino",
+      "note": "E4",
+      "duration": 2.65
+    },
+    {
+      "position": 72.15,
+      "instrument": "Melodia de Cristal",
+      "note": "A4",
+      "duration": 0.68
+    },
+    {
+      "position": 72.95,
+      "instrument": "Melodia de Cristal",
+      "note": "C5",
+      "duration": 0.68
+    },
+    {
+      "position": 73.75,
+      "instrument": "Melodia de Cristal",
+      "note": "E5",
+      "duration": 0.68
+    },
+    {
+      "position": 75,
+      "instrument": "Baixo das Muralhas",
+      "note": "F2",
+      "duration": 2.55
+    },
+    {
+      "position": 75,
+      "instrument": "Véu do Reino",
+      "note": "F3",
+      "duration": 2.85
+    },
+    {
+      "position": 75.08,
+      "instrument": "Véu do Reino",
+      "note": "C4",
+      "duration": 2.65
+    },
+    {
+      "position": 75.15,
+      "instrument": "Melodia de Cristal",
+      "note": "A4",
+      "duration": 0.68
+    },
+    {
+      "position": 75.95,
+      "instrument": "Melodia de Cristal",
+      "note": "C5",
+      "duration": 0.68
+    },
+    {
+      "position": 76.55,
+      "instrument": "Sinos Distantes",
+      "note": "F5",
+      "duration": 0.9
+    },
+    {
+      "position": 76.75,
+      "instrument": "Melodia de Cristal",
+      "note": "F5",
+      "duration": 0.68
+    },
+    {
+      "position": 78,
+      "instrument": "Baixo das Muralhas",
+      "note": "C3",
+      "duration": 2.55
+    },
+    {
+      "position": 78,
+      "instrument": "Véu do Reino",
+      "note": "C4",
+      "duration": 2.85
+    },
+    {
+      "position": 78.08,
+      "instrument": "Véu do Reino",
+      "note": "G4",
+      "duration": 2.65
+    },
+    {
+      "position": 78.15,
+      "instrument": "Melodia de Cristal",
+      "note": "G4",
+      "duration": 0.68
+    },
+    {
+      "position": 78.95,
+      "instrument": "Melodia de Cristal",
+      "note": "C5",
+      "duration": 0.68
+    },
+    {
+      "position": 79.75,
+      "instrument": "Melodia de Cristal",
+      "note": "E5",
+      "duration": 0.68
+    },
+    {
+      "position": 80.7,
+      "instrument": "Melodia de Cristal",
+      "note": "G5",
+      "duration": 0.72
+    },
+    {
+      "position": 81,
+      "instrument": "Baixo das Muralhas",
+      "note": "G2",
+      "duration": 2.55
+    },
+    {
+      "position": 81,
+      "instrument": "Véu do Reino",
+      "note": "G3",
+      "duration": 2.85
+    },
+    {
+      "position": 81.08,
+      "instrument": "Véu do Reino",
+      "note": "D4",
+      "duration": 2.65
+    },
+    {
+      "position": 81.15,
+      "instrument": "Melodia de Cristal",
+      "note": "B4",
+      "duration": 0.68
+    },
+    {
+      "position": 81.95,
+      "instrument": "Melodia de Cristal",
+      "note": "D5",
+      "duration": 0.68
+    },
+    {
+      "position": 82.55,
+      "instrument": "Sinos Distantes",
+      "note": "D6",
+      "duration": 0.9
+    },
+    {
+      "position": 82.75,
+      "instrument": "Melodia de Cristal",
+      "note": "G5",
+      "duration": 0.68
+    },
+    {
+      "position": 84,
+      "instrument": "Baixo das Muralhas",
+      "note": "D2",
+      "duration": 2.55
+    },
+    {
+      "position": 84,
+      "instrument": "Véu do Reino",
+      "note": "D3",
+      "duration": 2.85
+    },
+    {
+      "position": 84.08,
+      "instrument": "Véu do Reino",
+      "note": "A3",
+      "duration": 2.65
+    },
+    {
+      "position": 84.15,
+      "instrument": "Melodia de Cristal",
+      "note": "A4",
+      "duration": 0.68
+    },
+    {
+      "position": 84.95,
+      "instrument": "Melodia de Cristal",
+      "note": "D5",
+      "duration": 0.68
+    },
+    {
+      "position": 85.75,
+      "instrument": "Melodia de Cristal",
+      "note": "F5",
+      "duration": 0.68
+    },
+    {
+      "position": 87,
+      "instrument": "Baixo das Muralhas",
+      "note": "F2",
+      "duration": 2.55
+    },
+    {
+      "position": 87,
+      "instrument": "Véu do Reino",
+      "note": "F3",
+      "duration": 2.85
+    },
+    {
+      "position": 87.08,
+      "instrument": "Véu do Reino",
+      "note": "C4",
+      "duration": 2.65
+    },
+    {
+      "position": 87.15,
+      "instrument": "Melodia de Cristal",
+      "note": "A4",
+      "duration": 0.68
+    },
+    {
+      "position": 87.95,
+      "instrument": "Melodia de Cristal",
+      "note": "C5",
+      "duration": 0.68
+    },
+    {
+      "position": 88.55,
+      "instrument": "Sinos Distantes",
+      "note": "A5",
+      "duration": 0.9
+    },
+    {
+      "position": 88.75,
+      "instrument": "Melodia de Cristal",
+      "note": "F5",
+      "duration": 0.68
+    },
+    {
+      "position": 90,
+      "instrument": "Baixo das Muralhas",
+      "note": "C3",
+      "duration": 2.55
+    },
+    {
+      "position": 90,
+      "instrument": "Véu do Reino",
+      "note": "C4",
+      "duration": 2.85
+    },
+    {
+      "position": 90.08,
+      "instrument": "Véu do Reino",
+      "note": "G4",
+      "duration": 2.65
+    },
+    {
+      "position": 90.15,
+      "instrument": "Melodia de Cristal",
+      "note": "G4",
+      "duration": 0.68
+    },
+    {
+      "position": 90.95,
+      "instrument": "Melodia de Cristal",
+      "note": "C5",
+      "duration": 0.68
+    },
+    {
+      "position": 91.75,
+      "instrument": "Melodia de Cristal",
+      "note": "E5",
+      "duration": 0.68
+    },
+    {
+      "position": 93,
+      "instrument": "Baixo das Muralhas",
+      "note": "G2",
+      "duration": 2.55
+    },
+    {
+      "position": 93,
+      "instrument": "Véu do Reino",
+      "note": "G3",
+      "duration": 2.85
+    },
+    {
+      "position": 93.08,
+      "instrument": "Véu do Reino",
+      "note": "D4",
+      "duration": 2.65
+    },
+    {
+      "position": 93.15,
+      "instrument": "Melodia de Cristal",
+      "note": "B4",
+      "duration": 0.68
+    },
+    {
+      "position": 93.95,
+      "instrument": "Melodia de Cristal",
+      "note": "D5",
+      "duration": 0.68
+    },
+    {
+      "position": 94.55,
+      "instrument": "Sinos Distantes",
+      "note": "G5",
+      "duration": 0.9
+    },
+    {
+      "position": 94.75,
+      "instrument": "Melodia de Cristal",
+      "note": "G5",
+      "duration": 0.68
+    },
+    {
+      "position": 96,
+      "instrument": "Baixo das Muralhas",
+      "note": "D2",
+      "duration": 2.55
+    },
+    {
+      "position": 96,
+      "instrument": "Véu do Reino",
+      "note": "D3",
+      "duration": 2.85
+    },
+    {
+      "position": 96.08,
+      "instrument": "Véu do Reino",
+      "note": "A3",
+      "duration": 2.65
+    },
+    {
+      "position": 96.15,
+      "instrument": "Melodia de Cristal",
+      "note": "A4",
+      "duration": 0.68
+    },
+    {
+      "position": 96.95,
+      "instrument": "Melodia de Cristal",
+      "note": "D5",
+      "duration": 0.68
+    },
+    {
+      "position": 97.75,
+      "instrument": "Melodia de Cristal",
+      "note": "F5",
+      "duration": 0.68
+    },
+    {
+      "position": 99,
+      "instrument": "Baixo das Muralhas",
+      "note": "G2",
+      "duration": 2.55
+    },
+    {
+      "position": 99,
+      "instrument": "Véu do Reino",
+      "note": "G3",
+      "duration": 2.85
+    },
+    {
+      "position": 99.08,
+      "instrument": "Véu do Reino",
+      "note": "D4",
+      "duration": 2.65
+    },
+    {
+      "position": 99.15,
+      "instrument": "Melodia de Cristal",
+      "note": "B4",
+      "duration": 0.68
+    },
+    {
+      "position": 99.95,
+      "instrument": "Melodia de Cristal",
+      "note": "D5",
+      "duration": 0.68
+    },
+    {
+      "position": 100.55,
+      "instrument": "Sinos Distantes",
+      "note": "D6",
+      "duration": 0.9
+    },
+    {
+      "position": 100.75,
+      "instrument": "Melodia de Cristal",
+      "note": "G5",
+      "duration": 0.68
+    },
+    {
+      "position": 102,
+      "instrument": "Baixo das Muralhas",
+      "note": "C3",
+      "duration": 2.55
+    },
+    {
+      "position": 102,
+      "instrument": "Véu do Reino",
+      "note": "C4",
+      "duration": 2.85
+    },
+    {
+      "position": 102.08,
+      "instrument": "Véu do Reino",
+      "note": "G4",
+      "duration": 2.65
+    },
+    {
+      "position": 102.15,
+      "instrument": "Melodia de Cristal",
+      "note": "C5",
+      "duration": 0.68
+    },
+    {
+      "position": 102.95,
+      "instrument": "Melodia de Cristal",
+      "note": "E5",
+      "duration": 0.68
+    },
+    {
+      "position": 103.75,
+      "instrument": "Melodia de Cristal",
+      "note": "G5",
+      "duration": 0.68
+    },
+    {
+      "position": 104.7,
+      "instrument": "Sinos Distantes",
+      "note": "C6",
+      "duration": 1.05
+    },
+    {
+      "position": 105,
+      "instrument": "Baixo das Muralhas",
+      "note": "F2",
+      "duration": 2.55
+    },
+    {
+      "position": 105,
+      "instrument": "Véu do Reino",
+      "note": "F3",
+      "duration": 2.85
+    },
+    {
+      "position": 105.08,
+      "instrument": "Véu do Reino",
+      "note": "C4",
+      "duration": 2.65
+    },
+    {
+      "position": 105.15,
+      "instrument": "Melodia de Cristal",
+      "note": "A4",
+      "duration": 0.68
+    },
+    {
+      "position": 105.95,
+      "instrument": "Melodia de Cristal",
+      "note": "C5",
+      "duration": 0.68
+    },
+    {
+      "position": 106.55,
+      "instrument": "Sinos Distantes",
+      "note": "C6",
+      "duration": 0.9
+    },
+    {
+      "position": 106.75,
+      "instrument": "Melodia de Cristal",
+      "note": "F5",
+      "duration": 0.68
+    },
+    {
+      "position": 108,
+      "instrument": "Baixo das Muralhas",
+      "note": "G2",
+      "duration": 2.55
+    },
+    {
+      "position": 108,
+      "instrument": "Véu do Reino",
+      "note": "G3",
+      "duration": 2.85
+    },
+    {
+      "position": 108.08,
+      "instrument": "Véu do Reino",
+      "note": "D4",
+      "duration": 2.65
+    },
+    {
+      "position": 108.2,
+      "instrument": "Melodia de Cristal",
+      "note": "B4",
+      "duration": 0.82
+    },
+    {
+      "position": 109.15,
+      "instrument": "Melodia de Cristal",
+      "note": "D5",
+      "duration": 0.82
+    },
+    {
+      "position": 110,
+      "instrument": "Melodia de Cristal",
+      "note": "G5",
+      "duration": 0.9
+    },
+    {
+      "position": 111,
+      "instrument": "Baixo das Muralhas",
+      "note": "C3",
+      "duration": 2.55
+    },
+    {
+      "position": 111,
+      "instrument": "Véu do Reino",
+      "note": "C4",
+      "duration": 2.85
+    },
+    {
+      "position": 111.08,
+      "instrument": "Véu do Reino",
+      "note": "G4",
+      "duration": 2.65
+    },
+    {
+      "position": 111.2,
+      "instrument": "Melodia de Cristal",
+      "note": "E5",
+      "duration": 0.82
+    },
+    {
+      "position": 112.15,
+      "instrument": "Melodia de Cristal",
+      "note": "G5",
+      "duration": 0.82
+    },
+    {
+      "position": 112.55,
+      "instrument": "Sinos Distantes",
+      "note": "E6",
+      "duration": 0.9
+    },
+    {
+      "position": 113,
+      "instrument": "Melodia de Cristal",
+      "note": "C6",
+      "duration": 0.9
+    },
+    {
+      "position": 114,
+      "instrument": "Baixo das Muralhas",
+      "note": "G2",
+      "duration": 2.55
+    },
+    {
+      "position": 114,
+      "instrument": "Véu do Reino",
+      "note": "G3",
+      "duration": 2.85
+    },
+    {
+      "position": 114.08,
+      "instrument": "Véu do Reino",
+      "note": "D4",
+      "duration": 2.65
+    },
+    {
+      "position": 114.2,
+      "instrument": "Melodia de Cristal",
+      "note": "D5",
+      "duration": 0.82
+    },
+    {
+      "position": 115.15,
+      "instrument": "Melodia de Cristal",
+      "note": "G5",
+      "duration": 0.82
+    },
+    {
+      "position": 115.55,
+      "instrument": "Sinos Distantes",
+      "note": "G5",
+      "duration": 0.9
+    },
+    {
+      "position": 116,
+      "instrument": "Melodia de Cristal",
+      "note": "B5",
+      "duration": 0.9
+    },
+    {
+      "position": 117,
+      "instrument": "Baixo das Muralhas",
+      "note": "C3",
+      "duration": 2.55
+    },
+    {
+      "position": 117,
+      "instrument": "Véu do Reino",
+      "note": "C4",
+      "duration": 2.85
+    },
+    {
+      "position": 117.08,
+      "instrument": "Véu do Reino",
+      "note": "G4",
+      "duration": 2.65
+    },
+    {
+      "position": 117.2,
+      "instrument": "Melodia de Cristal",
+      "note": "E5",
+      "duration": 0.82
+    },
+    {
+      "position": 117.65,
+      "instrument": "Melodia de Cristal",
+      "note": "C5",
+      "duration": 1.65
+    },
+    {
+      "position": 117.8,
+      "instrument": "Baixo das Muralhas",
+      "note": "C2",
+      "duration": 2
+    },
+    {
+      "position": 117.8,
+      "instrument": "Véu do Reino",
+      "note": "C3",
+      "duration": 2.15
+    },
+    {
+      "position": 117.8,
+      "instrument": "Véu do Reino",
+      "note": "E4",
+      "duration": 2.05
+    },
+    {
+      "position": 118.15,
+      "instrument": "Melodia de Cristal",
+      "note": "G5",
+      "duration": 0.82
+    },
+    {
+      "position": 119,
+      "instrument": "Melodia de Cristal",
+      "note": "C5",
+      "duration": 0.9
+    }
+  ]
+}
