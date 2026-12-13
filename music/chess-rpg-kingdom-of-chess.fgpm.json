@@ -1,8 +1,8 @@
 {
   "format": "FGPME",
   "version": 1,
-  "title": "Chess RPG — Kingdom of Chess",
-  "description": "Trilha ambiente original: 8-bit suave, melancólica e levemente medieval. 2 minutos, em Lá menor, com andamento implícito lento.",
+  "title": "Chess RPG — The Gloomy Fog: Kingdom of Chess",
+  "description": "Trilha ambiente da primeira fase The Gloomy Fog. 2 minutos de mistério, névoa densa, solidão e curiosidade; atmosfera medieval 8-bit em Lá menor.",
   "instruments": [
     {
       "name": "Véu do Reino",
@@ -55,6 +55,45 @@
         "release": 0.7,
         "distortion": 0.02
       }
+    },
+    {
+      "name": "Sopro da Névoa",
+      "type": "8bit",
+      "settings": {
+        "waveform": "sine",
+        "volume": 0.035,
+        "pitch": 0,
+        "reverb": 0.72,
+        "attack": 1.8,
+        "release": 2.8,
+        "distortion": 0
+      }
+    },
+    {
+      "name": "Ecos Ocultos",
+      "type": "8bit",
+      "settings": {
+        "waveform": "sine",
+        "volume": 0.052,
+        "pitch": 0,
+        "reverb": 0.68,
+        "attack": 0.12,
+        "release": 1.7,
+        "distortion": 0
+      }
+    },
+    {
+      "name": "Pulso da Névoa",
+      "type": "bass",
+      "settings": {
+        "waveform": "triangle",
+        "volume": 0.075,
+        "pitch": 0,
+        "reverb": 0.28,
+        "attack": 0.35,
+        "release": 1.1,
+        "distortion": 0.008
+      }
     }
   ],
   "timeline": [
@@ -75,6 +114,12 @@
       "instrument": "Sinos Distantes",
       "note": "A4",
       "duration": 1.1
+    },
+    {
+      "instrument": "Sopro da Névoa",
+      "note": "A2",
+      "position": 0,
+      "duration": 8.2
     },
     {
       "position": 0.08,
@@ -131,6 +176,12 @@
       "duration": 0.68
     },
     {
+      "instrument": "Ecos Ocultos",
+      "note": "E5",
+      "position": 5,
+      "duration": 0.85
+    },
+    {
       "position": 6,
       "instrument": "Véu do Reino",
       "note": "C4",
@@ -141,6 +192,12 @@
       "instrument": "Baixo das Muralhas",
       "note": "C3",
       "duration": 2.65
+    },
+    {
+      "instrument": "Pulso da Névoa",
+      "note": "A2",
+      "position": 6,
+      "duration": 1.35
     },
     {
       "position": 6.08,
@@ -155,10 +212,22 @@
       "duration": 0.72
     },
     {
+      "instrument": "Ecos Ocultos",
+      "note": "B5",
+      "position": 7.4,
+      "duration": 1.05
+    },
+    {
       "position": 7.72,
       "instrument": "Melodia de Cristal",
       "note": "C5",
       "duration": 0.68
+    },
+    {
+      "instrument": "Pulso da Névoa",
+      "note": "E3",
+      "position": 8.2,
+      "duration": 1.05
     },
     {
       "position": 9,
@@ -203,6 +272,12 @@
       "duration": 2.65
     },
     {
+      "instrument": "Sopro da Névoa",
+      "note": "E3",
+      "position": 12,
+      "duration": 8.2
+    },
+    {
       "position": 12.08,
       "instrument": "Véu do Reino",
       "note": "E4",
@@ -213,6 +288,12 @@
       "instrument": "Melodia de Cristal",
       "note": "E5",
       "duration": 0.72
+    },
+    {
+      "instrument": "Ecos Ocultos",
+      "note": "B5",
+      "position": 14,
+      "duration": 0.85
     },
     {
       "position": 14.18,
@@ -245,6 +326,12 @@
       "duration": 0.72
     },
     {
+      "instrument": "Ecos Ocultos",
+      "note": "D5",
+      "position": 16.4,
+      "duration": 1.05
+    },
+    {
       "position": 16.72,
       "instrument": "Melodia de Cristal",
       "note": "E5",
@@ -263,6 +350,12 @@
       "duration": 2.65
     },
     {
+      "instrument": "Pulso da Névoa",
+      "note": "F2",
+      "position": 18,
+      "duration": 1.35
+    },
+    {
       "position": 18.08,
       "instrument": "Véu do Reino",
       "note": "G4",
@@ -279,6 +372,12 @@
       "instrument": "Melodia de Cristal",
       "note": "C5",
       "duration": 0.68
+    },
+    {
+      "instrument": "Pulso da Névoa",
+      "note": "C3",
+      "position": 20.2,
+      "duration": 1.05
     },
     {
       "position": 21,
@@ -311,6 +410,12 @@
       "duration": 0.68
     },
     {
+      "instrument": "Ecos Ocultos",
+      "note": "D5",
+      "position": 23,
+      "duration": 0.85
+    },
+    {
       "position": 23.25,
       "instrument": "Sinos Distantes",
       "note": "A5",
@@ -329,6 +434,12 @@
       "duration": 2.65
     },
     {
+      "instrument": "Sopro da Névoa",
+      "note": "F2",
+      "position": 24,
+      "duration": 8.2
+    },
+    {
       "position": 24.08,
       "instrument": "Véu do Reino",
       "note": "E4",
@@ -339,6 +450,12 @@
       "instrument": "Melodia de Cristal",
       "note": "E5",
       "duration": 0.72
+    },
+    {
+      "instrument": "Ecos Ocultos",
+      "note": "A5",
+      "position": 25.4,
+      "duration": 1.05
     },
     {
       "position": 25.72,
@@ -389,6 +506,12 @@
       "duration": 2.65
     },
     {
+      "instrument": "Pulso da Névoa",
+      "note": "C3",
+      "position": 30,
+      "duration": 1.35
+    },
+    {
       "position": 30.08,
       "instrument": "Véu do Reino",
       "note": "G4",
@@ -405,6 +528,18 @@
       "instrument": "Melodia de Cristal",
       "note": "C5",
       "duration": 0.68
+    },
+    {
+      "instrument": "Ecos Ocultos",
+      "note": "A5",
+      "position": 32,
+      "duration": 0.85
+    },
+    {
+      "instrument": "Pulso da Névoa",
+      "note": "G3",
+      "position": 32.2,
+      "duration": 1.05
     },
     {
       "position": 33,
@@ -431,6 +566,12 @@
       "duration": 0.72
     },
     {
+      "instrument": "Ecos Ocultos",
+      "note": "G5",
+      "position": 34.4,
+      "duration": 1.05
+    },
+    {
       "position": 34.72,
       "instrument": "Melodia de Cristal",
       "note": "E5",
@@ -447,6 +588,12 @@
       "instrument": "Baixo das Muralhas",
       "note": "A2",
       "duration": 2.65
+    },
+    {
+      "instrument": "Sopro da Névoa",
+      "note": "C3",
+      "position": 36,
+      "duration": 8.2
     },
     {
       "position": 36.08,
@@ -503,6 +650,12 @@
       "duration": 0.68
     },
     {
+      "instrument": "Ecos Ocultos",
+      "note": "G5",
+      "position": 41,
+      "duration": 0.85
+    },
+    {
       "position": 42,
       "instrument": "Véu do Reino",
       "note": "C4",
@@ -515,6 +668,12 @@
       "duration": 2.65
     },
     {
+      "instrument": "Pulso da Névoa",
+      "note": "G2",
+      "position": 42,
+      "duration": 1.35
+    },
+    {
       "position": 42.08,
       "instrument": "Véu do Reino",
       "note": "G4",
@@ -525,6 +684,18 @@
       "instrument": "Melodia de Cristal",
       "note": "G4",
       "duration": 0.72
+    },
+    {
+      "instrument": "Ecos Ocultos",
+      "note": "D6",
+      "position": 43.4,
+      "duration": 1.05
+    },
+    {
+      "instrument": "Pulso da Névoa",
+      "note": "D3",
+      "position": 44.2,
+      "duration": 1.05
     },
     {
       "position": 45,
@@ -575,6 +746,12 @@
       "duration": 2.65
     },
     {
+      "instrument": "Sopro da Névoa",
+      "note": "G2",
+      "position": 48,
+      "duration": 8.2
+    },
+    {
       "position": 48.08,
       "instrument": "Véu do Reino",
       "note": "E4",
@@ -591,6 +768,12 @@
       "instrument": "Melodia de Cristal",
       "note": "C5",
       "duration": 0.68
+    },
+    {
+      "instrument": "Ecos Ocultos",
+      "note": "D6",
+      "position": 50,
+      "duration": 0.85
     },
     {
       "position": 50.18,
@@ -623,6 +806,12 @@
       "duration": 0.72
     },
     {
+      "instrument": "Ecos Ocultos",
+      "note": "E5",
+      "position": 52.4,
+      "duration": 1.05
+    },
+    {
       "position": 52.72,
       "instrument": "Melodia de Cristal",
       "note": "E5",
@@ -641,6 +830,12 @@
       "duration": 2.65
     },
     {
+      "instrument": "Pulso da Névoa",
+      "note": "A2",
+      "position": 54,
+      "duration": 1.35
+    },
+    {
       "position": 54.08,
       "instrument": "Véu do Reino",
       "note": "G4",
@@ -657,6 +852,12 @@
       "instrument": "Melodia de Cristal",
       "note": "C5",
       "duration": 0.68
+    },
+    {
+      "instrument": "Pulso da Névoa",
+      "note": "E3",
+      "position": 56.2,
+      "duration": 1.05
     },
     {
       "position": 57,
@@ -683,6 +884,12 @@
       "duration": 0.72
     },
     {
+      "instrument": "Ecos Ocultos",
+      "note": "E5",
+      "position": 59,
+      "duration": 0.85
+    },
+    {
       "position": 60,
       "instrument": "Véu do Reino",
       "note": "A3",
@@ -695,6 +902,12 @@
       "duration": 2.65
     },
     {
+      "instrument": "Sopro da Névoa",
+      "note": "D3",
+      "position": 60,
+      "duration": 8.2
+    },
+    {
       "position": 60.08,
       "instrument": "Véu do Reino",
       "note": "E4",
@@ -705,6 +918,12 @@
       "instrument": "Melodia de Cristal",
       "note": "E5",
       "duration": 0.72
+    },
+    {
+      "instrument": "Ecos Ocultos",
+      "note": "C6",
+      "position": 61.4,
+      "duration": 1.05
     },
     {
       "position": 61.72,
@@ -761,6 +980,12 @@
       "duration": 2.65
     },
     {
+      "instrument": "Pulso da Névoa",
+      "note": "F2",
+      "position": 66,
+      "duration": 1.35
+    },
+    {
       "position": 66.08,
       "instrument": "Véu do Reino",
       "note": "G4",
@@ -777,6 +1002,18 @@
       "instrument": "Melodia de Cristal",
       "note": "C5",
       "duration": 0.68
+    },
+    {
+      "instrument": "Ecos Ocultos",
+      "note": "C6",
+      "position": 68,
+      "duration": 0.85
+    },
+    {
+      "instrument": "Pulso da Névoa",
+      "note": "C3",
+      "position": 68.2,
+      "duration": 1.05
     },
     {
       "position": 69,
@@ -803,6 +1040,12 @@
       "duration": 0.72
     },
     {
+      "instrument": "Ecos Ocultos",
+      "note": "A5",
+      "position": 70.4,
+      "duration": 1.05
+    },
+    {
       "position": 70.72,
       "instrument": "Melodia de Cristal",
       "note": "E5",
@@ -825,6 +1068,12 @@
       "instrument": "Baixo das Muralhas",
       "note": "A2",
       "duration": 2.65
+    },
+    {
+      "instrument": "Sopro da Névoa",
+      "note": "A2",
+      "position": 72,
+      "duration": 8.2
     },
     {
       "position": 72.08,
@@ -875,6 +1124,12 @@
       "duration": 0.68
     },
     {
+      "instrument": "Ecos Ocultos",
+      "note": "A5",
+      "position": 77,
+      "duration": 0.85
+    },
+    {
       "position": 78,
       "instrument": "Véu do Reino",
       "note": "C4",
@@ -885,6 +1140,12 @@
       "instrument": "Baixo das Muralhas",
       "note": "C3",
       "duration": 2.65
+    },
+    {
+      "instrument": "Pulso da Névoa",
+      "note": "C3",
+      "position": 78,
+      "duration": 1.35
     },
     {
       "position": 78.08,
@@ -899,10 +1160,22 @@
       "duration": 0.72
     },
     {
+      "instrument": "Ecos Ocultos",
+      "note": "E6",
+      "position": 79.4,
+      "duration": 1.05
+    },
+    {
       "position": 79.72,
       "instrument": "Melodia de Cristal",
       "note": "C5",
       "duration": 0.68
+    },
+    {
+      "instrument": "Pulso da Névoa",
+      "note": "G3",
+      "position": 80.2,
+      "duration": 1.05
     },
     {
       "position": 81,
@@ -947,6 +1220,12 @@
       "duration": 2.65
     },
     {
+      "instrument": "Sopro da Névoa",
+      "note": "E3",
+      "position": 84,
+      "duration": 8.2
+    },
+    {
       "position": 84.08,
       "instrument": "Véu do Reino",
       "note": "E4",
@@ -963,6 +1242,12 @@
       "instrument": "Melodia de Cristal",
       "note": "C5",
       "duration": 0.68
+    },
+    {
+      "instrument": "Ecos Ocultos",
+      "note": "E6",
+      "position": 86,
+      "duration": 0.85
     },
     {
       "position": 86.18,
@@ -995,6 +1280,12 @@
       "duration": 0.72
     },
     {
+      "instrument": "Ecos Ocultos",
+      "note": "G5",
+      "position": 88.4,
+      "duration": 1.05
+    },
+    {
       "position": 90,
       "instrument": "Véu do Reino",
       "note": "C4",
@@ -1005,6 +1296,12 @@
       "instrument": "Baixo das Muralhas",
       "note": "C3",
       "duration": 2.65
+    },
+    {
+      "instrument": "Pulso da Névoa",
+      "note": "G2",
+      "position": 90,
+      "duration": 1.35
     },
     {
       "position": 90.08,
@@ -1023,6 +1320,12 @@
       "instrument": "Melodia de Cristal",
       "note": "C5",
       "duration": 0.68
+    },
+    {
+      "instrument": "Pulso da Névoa",
+      "note": "D3",
+      "position": 92.2,
+      "duration": 1.05
     },
     {
       "position": 93,
@@ -1055,6 +1358,12 @@
       "duration": 0.68
     },
     {
+      "instrument": "Ecos Ocultos",
+      "note": "G5",
+      "position": 95,
+      "duration": 0.85
+    },
+    {
       "position": 95.25,
       "instrument": "Sinos Distantes",
       "note": "A5",
@@ -1073,6 +1382,12 @@
       "duration": 2.65
     },
     {
+      "instrument": "Sopro da Névoa",
+      "note": "F2",
+      "position": 96,
+      "duration": 8.2
+    },
+    {
       "position": 96.08,
       "instrument": "Véu do Reino",
       "note": "E4",
@@ -1083,6 +1398,12 @@
       "instrument": "Melodia de Cristal",
       "note": "E5",
       "duration": 0.72
+    },
+    {
+      "instrument": "Ecos Ocultos",
+      "note": "D6",
+      "position": 97.4,
+      "duration": 1.05
     },
     {
       "position": 97.72,
@@ -1139,6 +1460,12 @@
       "duration": 2.65
     },
     {
+      "instrument": "Pulso da Névoa",
+      "note": "A2",
+      "position": 102,
+      "duration": 1.35
+    },
+    {
       "position": 102.08,
       "instrument": "Véu do Reino",
       "note": "G4",
@@ -1149,6 +1476,18 @@
       "instrument": "Melodia de Cristal",
       "note": "G4",
       "duration": 0.72
+    },
+    {
+      "instrument": "Ecos Ocultos",
+      "note": "D6",
+      "position": 104,
+      "duration": 0.85
+    },
+    {
+      "instrument": "Pulso da Névoa",
+      "note": "E3",
+      "position": 104.2,
+      "duration": 1.05
     },
     {
       "position": 105,
@@ -1175,6 +1514,12 @@
       "duration": 0.72
     },
     {
+      "instrument": "Ecos Ocultos",
+      "note": "E5",
+      "position": 106.4,
+      "duration": 1.05
+    },
+    {
       "position": 106.72,
       "instrument": "Melodia de Cristal",
       "note": "E5",
@@ -1191,6 +1536,12 @@
       "instrument": "Baixo das Muralhas",
       "note": "A2",
       "duration": 2.65
+    },
+    {
+      "instrument": "Sopro da Névoa",
+      "note": "C3",
+      "position": 108,
+      "duration": 8.2
     },
     {
       "position": 108.08,
@@ -1245,6 +1596,12 @@
       "instrument": "Melodia de Cristal",
       "note": "E5",
       "duration": 0.68
+    },
+    {
+      "instrument": "Ecos Ocultos",
+      "note": "E5",
+      "position": 113,
+      "duration": 0.85
     },
     {
       "position": 114,
