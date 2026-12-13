@@ -233,6 +233,7 @@
         <div class="timeline-controls">
           <button class="transport" id="playBtn" title="Reproduzir">▶</button>
           <button class="transport" id="pauseBtn" title="Parar">Ⅱ</button>
+          <button class="mini-btn" id="audioTestBtn" type="button" title="Testar a saída de áudio">♪ Testar som</button>
           <span class="time-readout" id="timeReadout">00:00.0 / 00:00.0</span>
           <span class="control-spacer"></span>
           <span class="timeline-note">Clique em uma trilha para adicionar uma nota</span>
@@ -346,6 +347,7 @@
     const modal = $('createModal');
     let parsedProject = null;
     let audioContext = null;
+    let masterOutput = null;
     let playbackTimer = null;
     let animationFrame = null;
     let isPlaying = false;
@@ -568,8 +570,48 @@
     function ensureAudio() {
       const AudioContextClass = window.AudioContext || window.webkitAudioContext;
       if (!AudioContextClass) throw new Error('Web Audio API não disponível neste navegador.');
-      if (!audioContext || audioContext.state === 'closed') audioContext = new AudioContextClass();
+      if (!audioContext || audioContext.state === 'closed') {
+        audioContext = new AudioContextClass();
+        masterOutput = null;
+      }
+      if (!masterOutput) {
+        masterOutput = audioContext.createGain();
+        masterOutput.gain.value = 0.9;
+        masterOutput.connect(audioContext.destination);
+      }
       return audioContext;
+    }
+
+    async function resumeAudio(ctx) {
+      if (ctx.state !== 'running') await ctx.resume();
+      if (ctx.state !== 'running') {
+        throw new Error('O navegador manteve o áudio suspenso. Verifique o volume de mídia e as permissões de som do navegador.');
+      }
+      return ctx;
+    }
+
+    async function testAudioOutput() {
+      try {
+        const ctx = ensureAudio();
+        await resumeAudio(ctx);
+        const oscillator = ctx.createOscillator();
+        const gain = ctx.createGain();
+        oscillator.type = 'sine';
+        oscillator.frequency.setValueAtTime(660, ctx.currentTime);
+        gain.gain.setValueAtTime(0.0001, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.35, ctx.currentTime + 0.025);
+        gain.gain.setValueAtTime(0.35, ctx.currentTime + 0.22);
+        gain.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + 0.42);
+        oscillator.connect(gain);
+        gain.connect(masterOutput);
+        oscillator.start(ctx.currentTime);
+        oscillator.stop(ctx.currentTime + 0.44);
+        setValidation('Teste de áudio enviado. Se não ouviu o tom, verifique a saída de mídia do navegador/dispositivo.', 'good');
+      } catch (error) {
+        console.error('Falha no teste de áudio:', error);
+        setValidation(error.message || 'Não foi possível testar a saída de áudio.', 'error');
+        alert(error.message || 'Não foi possível testar a saída de áudio.');
+      }
     }
     function noteFrequency(note) {
       const match = /^([A-G])(#|b)?(-?\d)$/.exec(note);
@@ -620,11 +662,11 @@
       const feedback = ctx.createGain(); feedback.gain.value = 0.24;
       const wet = ctx.createGain(); wet.gain.value = 0.42;
       input.connect(delay); delay.connect(feedback); feedback.connect(delay);
-      delay.connect(wet); wet.connect(ctx.destination);
+      delay.connect(wet); wet.connect(masterOutput || ctx.destination);
       const bus = { input }; reverbBuses.set(ctx, bus); return bus;
     }
     function createWetPath(ctx, source, amount) {
-      source.connect(ctx.destination);
+      source.connect(masterOutput || ctx.destination);
       const level = Math.max(0, Math.min(1, safeNumber(amount, 0)));
       if (level > 0) {
         const send = ctx.createGain(); send.gain.value = level;
@@ -639,8 +681,7 @@
         ctx = ensureAudio();
         // Navegadores móveis podem manter o áudio suspenso até a retomada explícita
         // dentro do clique do usuário. Aguarda a retomada antes de agendar as notas.
-        if (ctx.state !== 'running') await ctx.resume();
-        if (ctx.state !== 'running') throw new Error('O navegador não liberou a reprodução de áudio. Toque novamente em Reproduzir e verifique o volume/mudo do dispositivo.');
+        await resumeAudio(ctx);
       } catch (error) {
         console.error('Falha ao iniciar o áudio:', error);
         return alert(error.message || 'Não foi possível iniciar o áudio neste navegador.');
@@ -790,6 +831,7 @@
     });
 
     $('playBtn').addEventListener('click', playProject);
+    $('audioTestBtn')?.addEventListener('click', testAudioOutput);
     $('pauseBtn').addEventListener('click', stopPlayback);
     $('jsonEditor').addEventListener('input', () => { clearTimeout(window.__editorTimer); window.__editorTimer = setTimeout(loadFromEditor, 250); });
     $('formatBtn').addEventListener('click', () => {
