@@ -2,7 +2,7 @@
   "format": "FGPME",
   "version": 1,
   "title": "ChessRPG Introduction Theme",
-  "description": "Tema de introdução do Chess RPG: alegre, contínuo e cheio de vida, com identidade retrô 8-bit, baixos ambientes marcantes e pulsantes, melodia aventureira e brilhante, arpejos constantes, tambores discretos e pequenos acentos de pratinho. Composição original em Dó maior, 120 BPM, duração de 2 minutos.",
+  "description": "Tema de introdução do ChessRPG em estilo retrô 8-bit, alegre, aventureiro e acolhedor. Composição em Dó maior a 120 BPM, duração de 2 minutos e 30 segundos. A faixa evolui por regiões: abertura curiosa, tema principal, variações melódicas, ponte mais contemplativa, retorno aventureiro, construção crescente, clímax brilhante e encerramento resolutivo. Utiliza exclusivamente os sete instrumentos originais, com mudanças de melodia, dinâmica rítmica e acentuação.",
   "instruments": [
     {
       "name": "Baixo Caminhante",
@@ -130,7 +130,7 @@
     {
       "position": 0,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "C5",
       "duration": 0.22
     },
     {
@@ -142,7 +142,7 @@
     {
       "position": 0.25,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -166,7 +166,7 @@
     {
       "position": 0.5,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "G5",
       "duration": 0.34
     },
     {
@@ -184,7 +184,7 @@
     {
       "position": 0.75,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -208,7 +208,7 @@
     {
       "position": 1,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "D5",
       "duration": 0.22
     },
     {
@@ -220,7 +220,7 @@
     {
       "position": 1.25,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -250,7 +250,7 @@
     {
       "position": 1.5,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "G5",
       "duration": 0.34
     },
     {
@@ -262,7 +262,7 @@
     {
       "position": 1.75,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -298,7 +298,7 @@
     {
       "position": 2,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -310,7 +310,7 @@
     {
       "position": 2.25,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -334,7 +334,7 @@
     {
       "position": 2.5,
       "instrument": "Melodia de Aventura",
-      "note": "B5",
+      "note": "D5",
       "duration": 0.34
     },
     {
@@ -352,7 +352,7 @@
     {
       "position": 2.75,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "C5",
       "duration": 0.22
     },
     {
@@ -376,7 +376,7 @@
     {
       "position": 3,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "D5",
       "duration": 0.22
     },
     {
@@ -418,7 +418,7 @@
     {
       "position": 3.5,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "G5",
       "duration": 0.34
     },
     {
@@ -466,7 +466,7 @@
     {
       "position": 4,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "C5",
       "duration": 0.22
     },
     {
@@ -478,7 +478,7 @@
     {
       "position": 4.25,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -502,7 +502,7 @@
     {
       "position": 4.5,
       "instrument": "Melodia de Aventura",
-      "note": "C6",
+      "note": "G5",
       "duration": 0.34
     },
     {
@@ -520,7 +520,7 @@
     {
       "position": 4.75,
       "instrument": "Melodia de Aventura",
-      "note": "B5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -544,7 +544,7 @@
     {
       "position": 5,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "C6",
       "duration": 0.22
     },
     {
@@ -556,7 +556,7 @@
     {
       "position": 5.25,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "B5",
       "duration": 0.22
     },
     {
@@ -586,7 +586,7 @@
     {
       "position": 5.5,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "A5",
       "duration": 0.34
     },
     {
@@ -634,7 +634,7 @@
     {
       "position": 6,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -646,7 +646,7 @@
     {
       "position": 6.25,
       "instrument": "Melodia de Aventura",
-      "note": "F5",
+      "note": "D5",
       "duration": 0.22
     },
     {
@@ -670,7 +670,7 @@
     {
       "position": 6.5,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "C5",
       "duration": 0.34
     },
     {
@@ -688,7 +688,7 @@
     {
       "position": 6.75,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "D5",
       "duration": 0.22
     },
     {
@@ -712,7 +712,7 @@
     {
       "position": 7,
       "instrument": "Melodia de Aventura",
-      "note": "F5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -724,7 +724,7 @@
     {
       "position": 7.25,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -754,7 +754,7 @@
     {
       "position": 7.5,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "E5",
       "duration": 0.34
     },
     {
@@ -772,7 +772,7 @@
     {
       "position": 7.75,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "C5",
       "duration": 0.22
     },
     {
@@ -1162,7 +1162,7 @@
     {
       "position": 12.25,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -1186,7 +1186,7 @@
     {
       "position": 12.5,
       "instrument": "Melodia de Aventura",
-      "note": "C6",
+      "note": "A5",
       "duration": 0.34
     },
     {
@@ -1204,7 +1204,7 @@
     {
       "position": 12.75,
       "instrument": "Melodia de Aventura",
-      "note": "B5",
+      "note": "C6",
       "duration": 0.22
     },
     {
@@ -1228,7 +1228,7 @@
     {
       "position": 13,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "B5",
       "duration": 0.22
     },
     {
@@ -1240,7 +1240,7 @@
     {
       "position": 13.25,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -1270,7 +1270,7 @@
     {
       "position": 13.5,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "G5",
       "duration": 0.34
     },
     {
@@ -1282,7 +1282,7 @@
     {
       "position": 13.75,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -1318,13 +1318,13 @@
     {
       "position": 14,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "D5",
       "duration": 0.22
     },
     {
       "position": 14,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.2
     },
     {
@@ -1336,13 +1336,13 @@
     {
       "position": 14.25,
       "instrument": "Melodia de Aventura",
-      "note": "F5",
+      "note": "E5",
       "duration": 0.22
     },
     {
       "position": 14.25,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "G5",
       "duration": 0.2
     },
     {
@@ -1366,13 +1366,13 @@
     {
       "position": 14.5,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "G5",
       "duration": 0.34
     },
     {
       "position": 14.5,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "E5",
       "duration": 0.34
     },
     {
@@ -1408,7 +1408,7 @@
     {
       "position": 15,
       "instrument": "Melodia de Aventura",
-      "note": "F5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -1450,7 +1450,7 @@
     {
       "position": 15.5,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "D5",
       "duration": 0.34
     },
     {
@@ -1852,7 +1852,7 @@
     {
       "position": 20.25,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -1876,7 +1876,7 @@
     {
       "position": 20.5,
       "instrument": "Melodia de Aventura",
-      "note": "C6",
+      "note": "A5",
       "duration": 0.34
     },
     {
@@ -1894,7 +1894,7 @@
     {
       "position": 20.75,
       "instrument": "Melodia de Aventura",
-      "note": "B5",
+      "note": "C6",
       "duration": 0.22
     },
     {
@@ -1918,7 +1918,7 @@
     {
       "position": 21,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "B5",
       "duration": 0.22
     },
     {
@@ -1930,7 +1930,7 @@
     {
       "position": 21.25,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -1960,7 +1960,7 @@
     {
       "position": 21.5,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "G5",
       "duration": 0.34
     },
     {
@@ -1972,7 +1972,7 @@
     {
       "position": 21.75,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -2008,7 +2008,7 @@
     {
       "position": 22,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "D5",
       "duration": 0.22
     },
     {
@@ -2020,7 +2020,7 @@
     {
       "position": 22.25,
       "instrument": "Melodia de Aventura",
-      "note": "F5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -2044,7 +2044,7 @@
     {
       "position": 22.5,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "G5",
       "duration": 0.34
     },
     {
@@ -2062,7 +2062,7 @@
     {
       "position": 22.75,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -2086,7 +2086,7 @@
     {
       "position": 23,
       "instrument": "Melodia de Aventura",
-      "note": "F5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -2128,7 +2128,7 @@
     {
       "position": 23.5,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "D5",
       "duration": 0.34
     },
     {
@@ -2146,7 +2146,7 @@
     {
       "position": 23.75,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "C5",
       "duration": 0.22
     },
     {
@@ -2224,7 +2224,7 @@
     {
       "position": 24.5,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "B5",
       "duration": 0.34
     },
     {
@@ -2242,7 +2242,7 @@
     {
       "position": 24.75,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -2266,7 +2266,7 @@
     {
       "position": 25,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -2278,7 +2278,7 @@
     {
       "position": 25.25,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -2308,7 +2308,7 @@
     {
       "position": 25.5,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "D5",
       "duration": 0.34
     },
     {
@@ -2320,7 +2320,7 @@
     {
       "position": 25.75,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -2356,7 +2356,7 @@
     {
       "position": 26,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -2368,7 +2368,7 @@
     {
       "position": 26.25,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -2392,7 +2392,7 @@
     {
       "position": 26.5,
       "instrument": "Melodia de Aventura",
-      "note": "B5",
+      "note": "C6",
       "duration": 0.34
     },
     {
@@ -2410,7 +2410,7 @@
     {
       "position": 26.75,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "B5",
       "duration": 0.22
     },
     {
@@ -2434,7 +2434,7 @@
     {
       "position": 27,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -2446,7 +2446,7 @@
     {
       "position": 27.25,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -2476,7 +2476,7 @@
     {
       "position": 27.5,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "E5",
       "duration": 0.34
     },
     {
@@ -2488,7 +2488,7 @@
     {
       "position": 27.75,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -2524,7 +2524,7 @@
     {
       "position": 28,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -2536,7 +2536,7 @@
     {
       "position": 28.25,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -2560,7 +2560,7 @@
     {
       "position": 28.5,
       "instrument": "Melodia de Aventura",
-      "note": "C6",
+      "note": "E5",
       "duration": 0.34
     },
     {
@@ -2578,7 +2578,7 @@
     {
       "position": 28.75,
       "instrument": "Melodia de Aventura",
-      "note": "B5",
+      "note": "D5",
       "duration": 0.22
     },
     {
@@ -2602,7 +2602,7 @@
     {
       "position": 29,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "C5",
       "duration": 0.22
     },
     {
@@ -2614,7 +2614,7 @@
     {
       "position": 29.25,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "D5",
       "duration": 0.22
     },
     {
@@ -2692,13 +2692,13 @@
     {
       "position": 30,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "B5",
       "duration": 0.22
     },
     {
       "position": 30,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "E5",
       "duration": 0.2
     },
     {
@@ -2710,13 +2710,13 @@
     {
       "position": 30.25,
       "instrument": "Melodia de Aventura",
-      "note": "F5",
+      "note": "A5",
       "duration": 0.22
     },
     {
       "position": 30.25,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "D5",
       "duration": 0.2
     },
     {
@@ -2740,13 +2740,13 @@
     {
       "position": 30.5,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "G5",
       "duration": 0.34
     },
     {
       "position": 30.5,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "C5",
       "duration": 0.34
     },
     {
@@ -2782,7 +2782,7 @@
     {
       "position": 31,
       "instrument": "Melodia de Aventura",
-      "note": "F5",
+      "note": "D5",
       "duration": 0.22
     },
     {
@@ -2794,7 +2794,7 @@
     {
       "position": 31.25,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "C5",
       "duration": 0.22
     },
     {
@@ -2824,7 +2824,7 @@
     {
       "position": 31.5,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "D5",
       "duration": 0.34
     },
     {
@@ -2914,7 +2914,7 @@
     {
       "position": 32.5,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "B5",
       "duration": 0.34
     },
     {
@@ -2932,7 +2932,7 @@
     {
       "position": 32.75,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -2956,7 +2956,7 @@
     {
       "position": 33,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -2968,7 +2968,7 @@
     {
       "position": 33.25,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -2998,7 +2998,7 @@
     {
       "position": 33.5,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "D5",
       "duration": 0.34
     },
     {
@@ -3010,7 +3010,7 @@
     {
       "position": 33.75,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -3046,7 +3046,7 @@
     {
       "position": 34,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -3058,7 +3058,7 @@
     {
       "position": 34.25,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -3082,7 +3082,7 @@
     {
       "position": 34.5,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "C6",
       "duration": 0.34
     },
     {
@@ -3100,7 +3100,7 @@
     {
       "position": 34.75,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "B5",
       "duration": 0.22
     },
     {
@@ -3124,7 +3124,7 @@
     {
       "position": 35,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -3136,7 +3136,7 @@
     {
       "position": 35.25,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -3166,7 +3166,7 @@
     {
       "position": 35.5,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "E5",
       "duration": 0.34
     },
     {
@@ -3178,7 +3178,7 @@
     {
       "position": 35.75,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -3214,7 +3214,7 @@
     {
       "position": 36,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -3226,7 +3226,7 @@
     {
       "position": 36.25,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -3250,7 +3250,7 @@
     {
       "position": 36.5,
       "instrument": "Melodia de Aventura",
-      "note": "B5",
+      "note": "E5",
       "duration": 0.34
     },
     {
@@ -3268,7 +3268,7 @@
     {
       "position": 36.75,
       "instrument": "Melodia de Aventura",
-      "note": "B5",
+      "note": "D5",
       "duration": 0.22
     },
     {
@@ -3292,7 +3292,7 @@
     {
       "position": 37,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "C5",
       "duration": 0.22
     },
     {
@@ -3304,7 +3304,7 @@
     {
       "position": 37.25,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "D5",
       "duration": 0.22
     },
     {
@@ -3382,7 +3382,7 @@
     {
       "position": 38,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "B5",
       "duration": 0.22
     },
     {
@@ -3394,7 +3394,7 @@
     {
       "position": 38.25,
       "instrument": "Melodia de Aventura",
-      "note": "F5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -3436,7 +3436,7 @@
     {
       "position": 38.75,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -3460,7 +3460,7 @@
     {
       "position": 39,
       "instrument": "Melodia de Aventura",
-      "note": "F5",
+      "note": "D5",
       "duration": 0.22
     },
     {
@@ -3472,7 +3472,7 @@
     {
       "position": 39.25,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "C5",
       "duration": 0.22
     },
     {
@@ -3502,7 +3502,7 @@
     {
       "position": 39.5,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "D5",
       "duration": 0.34
     },
     {
@@ -3562,7 +3562,7 @@
     {
       "position": 40,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -3574,7 +3574,7 @@
     {
       "position": 40.25,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -3598,7 +3598,7 @@
     {
       "position": 40.5,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "C6",
       "duration": 0.34
     },
     {
@@ -3616,7 +3616,7 @@
     {
       "position": 40.75,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -3640,7 +3640,7 @@
     {
       "position": 41,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -3652,7 +3652,7 @@
     {
       "position": 41.25,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -3682,7 +3682,7 @@
     {
       "position": 41.5,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "D5",
       "duration": 0.34
     },
     {
@@ -3694,7 +3694,7 @@
     {
       "position": 41.75,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -3730,7 +3730,7 @@
     {
       "position": 42,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "F5",
       "duration": 0.22
     },
     {
@@ -3742,7 +3742,7 @@
     {
       "position": 42.25,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -3766,7 +3766,7 @@
     {
       "position": 42.5,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "C6",
       "duration": 0.34
     },
     {
@@ -3784,7 +3784,7 @@
     {
       "position": 42.75,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "D6",
       "duration": 0.22
     },
     {
@@ -3808,7 +3808,7 @@
     {
       "position": 43,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "C6",
       "duration": 0.22
     },
     {
@@ -3820,7 +3820,7 @@
     {
       "position": 43.25,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -3850,7 +3850,7 @@
     {
       "position": 43.5,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "G5",
       "duration": 0.34
     },
     {
@@ -3862,7 +3862,7 @@
     {
       "position": 43.75,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -3898,7 +3898,7 @@
     {
       "position": 44,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -3910,7 +3910,7 @@
     {
       "position": 44.25,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -3934,7 +3934,7 @@
     {
       "position": 44.5,
       "instrument": "Melodia de Aventura",
-      "note": "B5",
+      "note": "G5",
       "duration": 0.34
     },
     {
@@ -3952,7 +3952,7 @@
     {
       "position": 44.75,
       "instrument": "Melodia de Aventura",
-      "note": "B5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -3976,7 +3976,7 @@
     {
       "position": 45,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "B5",
       "duration": 0.22
     },
     {
@@ -3988,7 +3988,7 @@
     {
       "position": 45.25,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -4018,7 +4018,7 @@
     {
       "position": 45.5,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "G5",
       "duration": 0.34
     },
     {
@@ -4030,7 +4030,7 @@
     {
       "position": 45.75,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -4066,7 +4066,7 @@
     {
       "position": 46,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "D5",
       "duration": 0.22
     },
     {
@@ -4084,13 +4084,13 @@
     {
       "position": 46.25,
       "instrument": "Melodia de Aventura",
-      "note": "F5",
+      "note": "G5",
       "duration": 0.22
     },
     {
       "position": 46.25,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "E5",
       "duration": 0.2
     },
     {
@@ -4114,13 +4114,13 @@
     {
       "position": 46.5,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.34
     },
     {
       "position": 46.5,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "D5",
       "duration": 0.34
     },
     {
@@ -4156,7 +4156,7 @@
     {
       "position": 47,
       "instrument": "Melodia de Aventura",
-      "note": "F5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -4168,7 +4168,7 @@
     {
       "position": 47.25,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "D5",
       "duration": 0.22
     },
     {
@@ -4252,7 +4252,7 @@
     {
       "position": 48,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -4264,7 +4264,7 @@
     {
       "position": 48.25,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -4288,7 +4288,7 @@
     {
       "position": 48.5,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "C6",
       "duration": 0.34
     },
     {
@@ -4306,7 +4306,7 @@
     {
       "position": 48.75,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -4330,7 +4330,7 @@
     {
       "position": 49,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -4342,7 +4342,7 @@
     {
       "position": 49.25,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -4372,7 +4372,7 @@
     {
       "position": 49.5,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "D5",
       "duration": 0.34
     },
     {
@@ -4384,7 +4384,7 @@
     {
       "position": 49.75,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -4420,7 +4420,7 @@
     {
       "position": 50,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "F5",
       "duration": 0.22
     },
     {
@@ -4432,7 +4432,7 @@
     {
       "position": 50.25,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -4456,7 +4456,7 @@
     {
       "position": 50.5,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "C6",
       "duration": 0.34
     },
     {
@@ -4474,7 +4474,7 @@
     {
       "position": 50.75,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "D6",
       "duration": 0.22
     },
     {
@@ -4498,7 +4498,7 @@
     {
       "position": 51,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "C6",
       "duration": 0.22
     },
     {
@@ -4510,7 +4510,7 @@
     {
       "position": 51.25,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -4540,7 +4540,7 @@
     {
       "position": 51.5,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "G5",
       "duration": 0.34
     },
     {
@@ -4552,7 +4552,7 @@
     {
       "position": 51.75,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -4588,7 +4588,7 @@
     {
       "position": 52,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -4600,7 +4600,7 @@
     {
       "position": 52.25,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -4624,7 +4624,7 @@
     {
       "position": 52.5,
       "instrument": "Melodia de Aventura",
-      "note": "B5",
+      "note": "G5",
       "duration": 0.34
     },
     {
@@ -4642,7 +4642,7 @@
     {
       "position": 52.75,
       "instrument": "Melodia de Aventura",
-      "note": "B5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -4666,7 +4666,7 @@
     {
       "position": 53,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "B5",
       "duration": 0.22
     },
     {
@@ -4678,7 +4678,7 @@
     {
       "position": 53.25,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -4708,7 +4708,7 @@
     {
       "position": 53.5,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "G5",
       "duration": 0.34
     },
     {
@@ -4720,7 +4720,7 @@
     {
       "position": 53.75,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -4756,7 +4756,7 @@
     {
       "position": 54,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "D5",
       "duration": 0.22
     },
     {
@@ -4768,7 +4768,7 @@
     {
       "position": 54.25,
       "instrument": "Melodia de Aventura",
-      "note": "F5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -4792,7 +4792,7 @@
     {
       "position": 54.5,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.34
     },
     {
@@ -4834,7 +4834,7 @@
     {
       "position": 55,
       "instrument": "Melodia de Aventura",
-      "note": "F5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -4846,7 +4846,7 @@
     {
       "position": 55.25,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "D5",
       "duration": 0.22
     },
     {
@@ -4894,7 +4894,7 @@
     {
       "position": 55.75,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "D5",
       "duration": 0.22
     },
     {
@@ -4936,7 +4936,7 @@
     {
       "position": 56,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "A4",
       "duration": 0.22
     },
     {
@@ -4948,14 +4948,8 @@
     {
       "position": 56.25,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "C5",
       "duration": 0.22
-    },
-    {
-      "position": 56.5,
-      "instrument": "Baixo Pulsante",
-      "note": "G2",
-      "duration": 0.34
     },
     {
       "position": 56.5,
@@ -4972,7 +4966,7 @@
     {
       "position": 56.5,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "E5",
       "duration": 0.34
     },
     {
@@ -4995,18 +4989,6 @@
     },
     {
       "position": 57,
-      "instrument": "Baixo Pulsante",
-      "note": "C2",
-      "duration": 0.34
-    },
-    {
-      "position": 57,
-      "instrument": "Tambor Retrô",
-      "note": "G2",
-      "duration": 0.11
-    },
-    {
-      "position": 57,
       "instrument": "Arpejo Brilhante",
       "note": "C5",
       "duration": 0.2
@@ -5026,7 +5008,7 @@
     {
       "position": 57.25,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "C5",
       "duration": 0.22
     },
     {
@@ -5034,12 +5016,6 @@
       "instrument": "Acordes Acolhedores",
       "note": "G4",
       "duration": 1.18
-    },
-    {
-      "position": 57.5,
-      "instrument": "Baixo Pulsante",
-      "note": "G2",
-      "duration": 0.34
     },
     {
       "position": 57.5,
@@ -5056,7 +5032,7 @@
     {
       "position": 57.5,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "D5",
       "duration": 0.34
     },
     {
@@ -5068,7 +5044,7 @@
     {
       "position": 57.75,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -5104,7 +5080,7 @@
     {
       "position": 58,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "F5",
       "duration": 0.22
     },
     {
@@ -5116,14 +5092,8 @@
     {
       "position": 58.25,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
-    },
-    {
-      "position": 58.5,
-      "instrument": "Baixo Pulsante",
-      "note": "D3",
-      "duration": 0.34
     },
     {
       "position": 58.5,
@@ -5140,7 +5110,7 @@
     {
       "position": 58.5,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "G5",
       "duration": 0.34
     },
     {
@@ -5158,20 +5128,8 @@
     {
       "position": 58.75,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "E5",
       "duration": 0.22
-    },
-    {
-      "position": 59,
-      "instrument": "Baixo Pulsante",
-      "note": "G2",
-      "duration": 0.34
-    },
-    {
-      "position": 59,
-      "instrument": "Tambor Retrô",
-      "note": "G2",
-      "duration": 0.11
     },
     {
       "position": 59,
@@ -5182,7 +5140,7 @@
     {
       "position": 59,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "D5",
       "duration": 0.22
     },
     {
@@ -5194,7 +5152,7 @@
     {
       "position": 59.25,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "C5",
       "duration": 0.22
     },
     {
@@ -5202,12 +5160,6 @@
       "instrument": "Acordes Acolhedores",
       "note": "G4",
       "duration": 1.18
-    },
-    {
-      "position": 59.5,
-      "instrument": "Baixo Pulsante",
-      "note": "D3",
-      "duration": 0.34
     },
     {
       "position": 59.5,
@@ -5224,7 +5176,7 @@
     {
       "position": 59.5,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "B4",
       "duration": 0.34
     },
     {
@@ -5236,7 +5188,7 @@
     {
       "position": 59.75,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "C5",
       "duration": 0.22
     },
     {
@@ -5272,7 +5224,7 @@
     {
       "position": 60,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "A4",
       "duration": 0.22
     },
     {
@@ -5284,14 +5236,8 @@
     {
       "position": 60.25,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "C5",
       "duration": 0.22
-    },
-    {
-      "position": 60.5,
-      "instrument": "Baixo Pulsante",
-      "note": "E3",
-      "duration": 0.34
     },
     {
       "position": 60.5,
@@ -5308,7 +5254,7 @@
     {
       "position": 60.5,
       "instrument": "Melodia de Aventura",
-      "note": "B5",
+      "note": "E5",
       "duration": 0.34
     },
     {
@@ -5326,20 +5272,8 @@
     {
       "position": 60.75,
       "instrument": "Melodia de Aventura",
-      "note": "B5",
+      "note": "A5",
       "duration": 0.22
-    },
-    {
-      "position": 61,
-      "instrument": "Baixo Pulsante",
-      "note": "A2",
-      "duration": 0.34
-    },
-    {
-      "position": 61,
-      "instrument": "Tambor Retrô",
-      "note": "G2",
-      "duration": 0.11
     },
     {
       "position": 61,
@@ -5350,7 +5284,7 @@
     {
       "position": 61,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -5362,7 +5296,7 @@
     {
       "position": 61.25,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -5370,12 +5304,6 @@
       "instrument": "Acordes Acolhedores",
       "note": "E4",
       "duration": 1.18
-    },
-    {
-      "position": 61.5,
-      "instrument": "Baixo Pulsante",
-      "note": "E3",
-      "duration": 0.34
     },
     {
       "position": 61.5,
@@ -5392,7 +5320,7 @@
     {
       "position": 61.5,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "D5",
       "duration": 0.34
     },
     {
@@ -5404,7 +5332,7 @@
     {
       "position": 61.75,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "C5",
       "duration": 0.22
     },
     {
@@ -5440,13 +5368,13 @@
     {
       "position": 62,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "D5",
       "duration": 0.22
     },
     {
       "position": 62,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "B5",
       "duration": 0.2
     },
     {
@@ -5458,7 +5386,7 @@
     {
       "position": 62.25,
       "instrument": "Melodia de Aventura",
-      "note": "F5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -5466,12 +5394,6 @@
       "instrument": "Melodia de Aventura",
       "note": "A5",
       "duration": 0.2
-    },
-    {
-      "position": 62.5,
-      "instrument": "Baixo Pulsante",
-      "note": "C3",
-      "duration": 0.34
     },
     {
       "position": 62.5,
@@ -5511,18 +5433,6 @@
     },
     {
       "position": 63,
-      "instrument": "Baixo Pulsante",
-      "note": "F2",
-      "duration": 0.34
-    },
-    {
-      "position": 63,
-      "instrument": "Tambor Retrô",
-      "note": "G2",
-      "duration": 0.11
-    },
-    {
-      "position": 63,
       "instrument": "Arpejo Brilhante",
       "note": "A4",
       "duration": 0.2
@@ -5530,7 +5440,7 @@
     {
       "position": 63,
       "instrument": "Melodia de Aventura",
-      "note": "F5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -5542,7 +5452,7 @@
     {
       "position": 63.25,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -5550,12 +5460,6 @@
       "instrument": "Acordes Acolhedores",
       "note": "F4",
       "duration": 1.18
-    },
-    {
-      "position": 63.5,
-      "instrument": "Baixo Pulsante",
-      "note": "C3",
-      "duration": 0.34
     },
     {
       "position": 63.5,
@@ -5572,14 +5476,8 @@
     {
       "position": 63.5,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "E5",
       "duration": 0.34
-    },
-    {
-      "position": 63.5,
-      "instrument": "Tambor Retrô",
-      "note": "D3",
-      "duration": 0.14
     },
     {
       "position": 63.75,
@@ -5974,7 +5872,7 @@
     {
       "position": 68.25,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -5998,7 +5896,7 @@
     {
       "position": 68.5,
       "instrument": "Melodia de Aventura",
-      "note": "C6",
+      "note": "A5",
       "duration": 0.34
     },
     {
@@ -6016,7 +5914,7 @@
     {
       "position": 68.75,
       "instrument": "Melodia de Aventura",
-      "note": "B5",
+      "note": "C6",
       "duration": 0.22
     },
     {
@@ -6040,7 +5938,7 @@
     {
       "position": 69,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "B5",
       "duration": 0.22
     },
     {
@@ -6052,7 +5950,7 @@
     {
       "position": 69.25,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -6082,7 +5980,7 @@
     {
       "position": 69.5,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "G5",
       "duration": 0.34
     },
     {
@@ -6094,7 +5992,7 @@
     {
       "position": 69.75,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -6130,7 +6028,7 @@
     {
       "position": 70,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "D5",
       "duration": 0.22
     },
     {
@@ -6142,7 +6040,7 @@
     {
       "position": 70.25,
       "instrument": "Melodia de Aventura",
-      "note": "F5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -6166,7 +6064,7 @@
     {
       "position": 70.5,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "G5",
       "duration": 0.34
     },
     {
@@ -6184,7 +6082,7 @@
     {
       "position": 70.75,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -6208,7 +6106,7 @@
     {
       "position": 71,
       "instrument": "Melodia de Aventura",
-      "note": "F5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -6250,7 +6148,7 @@
     {
       "position": 71.5,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "D5",
       "duration": 0.34
     },
     {
@@ -6268,7 +6166,7 @@
     {
       "position": 71.75,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "C5",
       "duration": 0.22
     },
     {
@@ -6658,7 +6556,7 @@
     {
       "position": 76.25,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -6682,7 +6580,7 @@
     {
       "position": 76.5,
       "instrument": "Melodia de Aventura",
-      "note": "C6",
+      "note": "A5",
       "duration": 0.34
     },
     {
@@ -6700,7 +6598,7 @@
     {
       "position": 76.75,
       "instrument": "Melodia de Aventura",
-      "note": "B5",
+      "note": "C6",
       "duration": 0.22
     },
     {
@@ -6724,7 +6622,7 @@
     {
       "position": 77,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "B5",
       "duration": 0.22
     },
     {
@@ -6736,7 +6634,7 @@
     {
       "position": 77.25,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -6766,7 +6664,7 @@
     {
       "position": 77.5,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "G5",
       "duration": 0.34
     },
     {
@@ -6778,7 +6676,7 @@
     {
       "position": 77.75,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -6814,13 +6712,13 @@
     {
       "position": 78,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "D5",
       "duration": 0.22
     },
     {
       "position": 78,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.2
     },
     {
@@ -6832,13 +6730,13 @@
     {
       "position": 78.25,
       "instrument": "Melodia de Aventura",
-      "note": "F5",
+      "note": "E5",
       "duration": 0.22
     },
     {
       "position": 78.25,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "G5",
       "duration": 0.2
     },
     {
@@ -6862,13 +6760,13 @@
     {
       "position": 78.5,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "G5",
       "duration": 0.34
     },
     {
       "position": 78.5,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "E5",
       "duration": 0.34
     },
     {
@@ -6904,7 +6802,7 @@
     {
       "position": 79,
       "instrument": "Melodia de Aventura",
-      "note": "F5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -6946,7 +6844,7 @@
     {
       "position": 79.5,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "D5",
       "duration": 0.34
     },
     {
@@ -7348,7 +7246,7 @@
     {
       "position": 84.25,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -7372,7 +7270,7 @@
     {
       "position": 84.5,
       "instrument": "Melodia de Aventura",
-      "note": "C6",
+      "note": "A5",
       "duration": 0.34
     },
     {
@@ -7390,7 +7288,7 @@
     {
       "position": 84.75,
       "instrument": "Melodia de Aventura",
-      "note": "B5",
+      "note": "C6",
       "duration": 0.22
     },
     {
@@ -7414,7 +7312,7 @@
     {
       "position": 85,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "B5",
       "duration": 0.22
     },
     {
@@ -7426,7 +7324,7 @@
     {
       "position": 85.25,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -7456,7 +7354,7 @@
     {
       "position": 85.5,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "G5",
       "duration": 0.34
     },
     {
@@ -7468,7 +7366,7 @@
     {
       "position": 85.75,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -7504,7 +7402,7 @@
     {
       "position": 86,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "D5",
       "duration": 0.22
     },
     {
@@ -7516,7 +7414,7 @@
     {
       "position": 86.25,
       "instrument": "Melodia de Aventura",
-      "note": "F5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -7540,7 +7438,7 @@
     {
       "position": 86.5,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "G5",
       "duration": 0.34
     },
     {
@@ -7558,7 +7456,7 @@
     {
       "position": 86.75,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -7582,7 +7480,7 @@
     {
       "position": 87,
       "instrument": "Melodia de Aventura",
-      "note": "F5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -7624,7 +7522,7 @@
     {
       "position": 87.5,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "D5",
       "duration": 0.34
     },
     {
@@ -7642,7 +7540,7 @@
     {
       "position": 87.75,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "C5",
       "duration": 0.22
     },
     {
@@ -7684,7 +7582,7 @@
     {
       "position": 88,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -7696,7 +7594,7 @@
     {
       "position": 88.25,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -7720,7 +7618,7 @@
     {
       "position": 88.5,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "C6",
       "duration": 0.34
     },
     {
@@ -7738,7 +7636,7 @@
     {
       "position": 88.75,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -7762,7 +7660,7 @@
     {
       "position": 89,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -7774,7 +7672,7 @@
     {
       "position": 89.25,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -7804,7 +7702,7 @@
     {
       "position": 89.5,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "D5",
       "duration": 0.34
     },
     {
@@ -7816,7 +7714,7 @@
     {
       "position": 89.75,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -7852,7 +7750,7 @@
     {
       "position": 90,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "F5",
       "duration": 0.22
     },
     {
@@ -7864,7 +7762,7 @@
     {
       "position": 90.25,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -7888,7 +7786,7 @@
     {
       "position": 90.5,
       "instrument": "Melodia de Aventura",
-      "note": "B5",
+      "note": "C6",
       "duration": 0.34
     },
     {
@@ -7906,7 +7804,7 @@
     {
       "position": 90.75,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "D6",
       "duration": 0.22
     },
     {
@@ -7930,7 +7828,7 @@
     {
       "position": 91,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "C6",
       "duration": 0.22
     },
     {
@@ -7942,7 +7840,7 @@
     {
       "position": 91.25,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -7972,7 +7870,7 @@
     {
       "position": 91.5,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "G5",
       "duration": 0.34
     },
     {
@@ -7984,7 +7882,7 @@
     {
       "position": 91.75,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -8020,7 +7918,7 @@
     {
       "position": 92,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -8032,7 +7930,7 @@
     {
       "position": 92.25,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -8056,7 +7954,7 @@
     {
       "position": 92.5,
       "instrument": "Melodia de Aventura",
-      "note": "C6",
+      "note": "G5",
       "duration": 0.34
     },
     {
@@ -8074,7 +7972,7 @@
     {
       "position": 92.75,
       "instrument": "Melodia de Aventura",
-      "note": "B5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -8098,7 +7996,7 @@
     {
       "position": 93,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "B5",
       "duration": 0.22
     },
     {
@@ -8110,7 +8008,7 @@
     {
       "position": 93.25,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -8140,7 +8038,7 @@
     {
       "position": 93.5,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "G5",
       "duration": 0.34
     },
     {
@@ -8152,7 +8050,7 @@
     {
       "position": 93.75,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -8188,7 +8086,7 @@
     {
       "position": 94,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "D5",
       "duration": 0.22
     },
     {
@@ -8206,13 +8104,13 @@
     {
       "position": 94.25,
       "instrument": "Melodia de Aventura",
-      "note": "F5",
+      "note": "G5",
       "duration": 0.22
     },
     {
       "position": 94.25,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "E5",
       "duration": 0.2
     },
     {
@@ -8242,7 +8140,7 @@
     {
       "position": 94.5,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "D5",
       "duration": 0.34
     },
     {
@@ -8278,7 +8176,7 @@
     {
       "position": 95,
       "instrument": "Melodia de Aventura",
-      "note": "F5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -8290,7 +8188,7 @@
     {
       "position": 95.25,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "D5",
       "duration": 0.22
     },
     {
@@ -8374,7 +8272,7 @@
     {
       "position": 96,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -8386,7 +8284,7 @@
     {
       "position": 96.25,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -8410,7 +8308,7 @@
     {
       "position": 96.5,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "C6",
       "duration": 0.34
     },
     {
@@ -8428,7 +8326,7 @@
     {
       "position": 96.75,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -8452,7 +8350,7 @@
     {
       "position": 97,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -8464,7 +8362,7 @@
     {
       "position": 97.25,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -8494,7 +8392,7 @@
     {
       "position": 97.5,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "D5",
       "duration": 0.34
     },
     {
@@ -8506,7 +8404,7 @@
     {
       "position": 97.75,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -8542,7 +8440,7 @@
     {
       "position": 98,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "F5",
       "duration": 0.22
     },
     {
@@ -8554,7 +8452,7 @@
     {
       "position": 98.25,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -8578,7 +8476,7 @@
     {
       "position": 98.5,
       "instrument": "Melodia de Aventura",
-      "note": "B5",
+      "note": "C6",
       "duration": 0.34
     },
     {
@@ -8596,7 +8494,7 @@
     {
       "position": 98.75,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "D6",
       "duration": 0.22
     },
     {
@@ -8620,7 +8518,7 @@
     {
       "position": 99,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "C6",
       "duration": 0.22
     },
     {
@@ -8632,7 +8530,7 @@
     {
       "position": 99.25,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -8662,7 +8560,7 @@
     {
       "position": 99.5,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "G5",
       "duration": 0.34
     },
     {
@@ -8674,7 +8572,7 @@
     {
       "position": 99.75,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -8710,7 +8608,7 @@
     {
       "position": 100,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -8722,7 +8620,7 @@
     {
       "position": 100.25,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -8746,7 +8644,7 @@
     {
       "position": 100.5,
       "instrument": "Melodia de Aventura",
-      "note": "C6",
+      "note": "G5",
       "duration": 0.34
     },
     {
@@ -8764,7 +8662,7 @@
     {
       "position": 100.75,
       "instrument": "Melodia de Aventura",
-      "note": "B5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -8788,7 +8686,7 @@
     {
       "position": 101,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "B5",
       "duration": 0.22
     },
     {
@@ -8800,7 +8698,7 @@
     {
       "position": 101.25,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -8830,7 +8728,7 @@
     {
       "position": 101.5,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "G5",
       "duration": 0.34
     },
     {
@@ -8878,7 +8776,7 @@
     {
       "position": 102,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "D5",
       "duration": 0.22
     },
     {
@@ -8890,7 +8788,7 @@
     {
       "position": 102.25,
       "instrument": "Melodia de Aventura",
-      "note": "F5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -8956,7 +8854,7 @@
     {
       "position": 103,
       "instrument": "Melodia de Aventura",
-      "note": "F5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -8968,7 +8866,7 @@
     {
       "position": 103.25,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "D5",
       "duration": 0.22
     },
     {
@@ -9016,7 +8914,7 @@
     {
       "position": 103.75,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "D5",
       "duration": 0.22
     },
     {
@@ -9058,7 +8956,7 @@
     {
       "position": 104,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "C5",
       "duration": 0.22
     },
     {
@@ -9070,7 +8968,7 @@
     {
       "position": 104.25,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -9094,7 +8992,7 @@
     {
       "position": 104.5,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "G5",
       "duration": 0.34
     },
     {
@@ -9112,7 +9010,7 @@
     {
       "position": 104.75,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -9136,7 +9034,7 @@
     {
       "position": 105,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -9148,7 +9046,7 @@
     {
       "position": 105.25,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -9178,7 +9076,7 @@
     {
       "position": 105.5,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "C6",
       "duration": 0.34
     },
     {
@@ -9190,7 +9088,7 @@
     {
       "position": 105.75,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "B5",
       "duration": 0.22
     },
     {
@@ -9226,7 +9124,7 @@
     {
       "position": 106,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -9262,7 +9160,7 @@
     {
       "position": 106.5,
       "instrument": "Melodia de Aventura",
-      "note": "B5",
+      "note": "E5",
       "duration": 0.34
     },
     {
@@ -9280,7 +9178,7 @@
     {
       "position": 106.75,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -9304,7 +9202,7 @@
     {
       "position": 107,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -9316,7 +9214,7 @@
     {
       "position": 107.25,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "C6",
       "duration": 0.22
     },
     {
@@ -9346,7 +9244,7 @@
     {
       "position": 107.5,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "D6",
       "duration": 0.34
     },
     {
@@ -9358,7 +9256,7 @@
     {
       "position": 107.75,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "C6",
       "duration": 0.22
     },
     {
@@ -9394,7 +9292,7 @@
     {
       "position": 108,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "B5",
       "duration": 0.22
     },
     {
@@ -9430,7 +9328,7 @@
     {
       "position": 108.5,
       "instrument": "Melodia de Aventura",
-      "note": "C6",
+      "note": "G5",
       "duration": 0.34
     },
     {
@@ -9448,7 +9346,7 @@
     {
       "position": 108.75,
       "instrument": "Melodia de Aventura",
-      "note": "B5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -9472,7 +9370,7 @@
     {
       "position": 109,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "B5",
       "duration": 0.22
     },
     {
@@ -9484,7 +9382,7 @@
     {
       "position": 109.25,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "D6",
       "duration": 0.22
     },
     {
@@ -9514,7 +9412,7 @@
     {
       "position": 109.5,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "E6",
       "duration": 0.34
     },
     {
@@ -9526,7 +9424,7 @@
     {
       "position": 109.75,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "D6",
       "duration": 0.22
     },
     {
@@ -9562,7 +9460,7 @@
     {
       "position": 110,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "C6",
       "duration": 0.22
     },
     {
@@ -9580,7 +9478,7 @@
     {
       "position": 110.25,
       "instrument": "Melodia de Aventura",
-      "note": "F5",
+      "note": "B5",
       "duration": 0.22
     },
     {
@@ -9616,7 +9514,7 @@
     {
       "position": 110.5,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "B5",
       "duration": 0.34
     },
     {
@@ -9652,7 +9550,7 @@
     {
       "position": 111,
       "instrument": "Melodia de Aventura",
-      "note": "F5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -9664,7 +9562,7 @@
     {
       "position": 111.25,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "B5",
       "duration": 0.22
     },
     {
@@ -9694,7 +9592,7 @@
     {
       "position": 111.5,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "G5",
       "duration": 0.34
     },
     {
@@ -9748,7 +9646,7 @@
     {
       "position": 112,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "C5",
       "duration": 0.22
     },
     {
@@ -9760,7 +9658,7 @@
     {
       "position": 112.25,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -9784,7 +9682,7 @@
     {
       "position": 112.5,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "G5",
       "duration": 0.34
     },
     {
@@ -9802,7 +9700,7 @@
     {
       "position": 112.75,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -9826,7 +9724,7 @@
     {
       "position": 113,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -9838,7 +9736,7 @@
     {
       "position": 113.25,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -9868,7 +9766,7 @@
     {
       "position": 113.5,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "C6",
       "duration": 0.34
     },
     {
@@ -9880,7 +9778,7 @@
     {
       "position": 113.75,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "B5",
       "duration": 0.22
     },
     {
@@ -9916,7 +9814,7 @@
     {
       "position": 114,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -9952,7 +9850,7 @@
     {
       "position": 114.5,
       "instrument": "Melodia de Aventura",
-      "note": "B5",
+      "note": "E5",
       "duration": 0.34
     },
     {
@@ -9970,7 +9868,7 @@
     {
       "position": 114.75,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "G5",
       "duration": 0.22
     },
     {
@@ -9994,7 +9892,7 @@
     {
       "position": 115,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -10006,7 +9904,7 @@
     {
       "position": 115.25,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "C6",
       "duration": 0.22
     },
     {
@@ -10036,7 +9934,7 @@
     {
       "position": 115.5,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "D6",
       "duration": 0.34
     },
     {
@@ -10048,7 +9946,7 @@
     {
       "position": 115.75,
       "instrument": "Melodia de Aventura",
-      "note": "D5",
+      "note": "C6",
       "duration": 0.22
     },
     {
@@ -10084,7 +9982,7 @@
     {
       "position": 116,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "B5",
       "duration": 0.22
     },
     {
@@ -10120,7 +10018,7 @@
     {
       "position": 116.5,
       "instrument": "Melodia de Aventura",
-      "note": "C6",
+      "note": "G5",
       "duration": 0.34
     },
     {
@@ -10138,7 +10036,7 @@
     {
       "position": 116.75,
       "instrument": "Melodia de Aventura",
-      "note": "B5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -10162,7 +10060,7 @@
     {
       "position": 117,
       "instrument": "Melodia de Aventura",
-      "note": "A5",
+      "note": "B5",
       "duration": 0.22
     },
     {
@@ -10174,7 +10072,7 @@
     {
       "position": 117.25,
       "instrument": "Melodia de Aventura",
-      "note": "G5",
+      "note": "D6",
       "duration": 0.22
     },
     {
@@ -10204,7 +10102,7 @@
     {
       "position": 117.5,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "E6",
       "duration": 0.34
     },
     {
@@ -10216,7 +10114,7 @@
     {
       "position": 117.75,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "D6",
       "duration": 0.22
     },
     {
@@ -10252,7 +10150,7 @@
     {
       "position": 118,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "C6",
       "duration": 0.22
     },
     {
@@ -10264,7 +10162,7 @@
     {
       "position": 118.25,
       "instrument": "Melodia de Aventura",
-      "note": "F5",
+      "note": "B5",
       "duration": 0.22
     },
     {
@@ -10330,7 +10228,7 @@
     {
       "position": 119,
       "instrument": "Melodia de Aventura",
-      "note": "F5",
+      "note": "A5",
       "duration": 0.22
     },
     {
@@ -10342,7 +10240,7 @@
     {
       "position": 119.25,
       "instrument": "Melodia de Aventura",
-      "note": "E5",
+      "note": "B5",
       "duration": 0.22
     },
     {
@@ -10372,7 +10270,7 @@
     {
       "position": 119.5,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "G5",
       "duration": 0.34
     },
     {
@@ -10390,7 +10288,7 @@
     {
       "position": 119.75,
       "instrument": "Melodia de Aventura",
-      "note": "C5",
+      "note": "E5",
       "duration": 0.22
     },
     {
@@ -10398,6 +10296,2574 @@
       "instrument": "Pratinho Leve",
       "note": "E7",
       "duration": 0.07
+    },
+    {
+      "position": 120,
+      "instrument": "Baixo Caminhante",
+      "note": "C2",
+      "duration": 1.92
+    },
+    {
+      "position": 120,
+      "instrument": "Baixo Pulsante",
+      "note": "C2",
+      "duration": 0.34
+    },
+    {
+      "position": 120,
+      "instrument": "Tambor Retrô",
+      "note": "C2",
+      "duration": 0.11
+    },
+    {
+      "position": 120,
+      "instrument": "Acordes Acolhedores",
+      "note": "C4",
+      "duration": 1.18
+    },
+    {
+      "position": 120,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 120,
+      "instrument": "Melodia de Aventura",
+      "note": "C6",
+      "duration": 0.22
+    },
+    {
+      "position": 120.25,
+      "instrument": "Arpejo Brilhante",
+      "note": "E5",
+      "duration": 0.2
+    },
+    {
+      "position": 120.25,
+      "instrument": "Melodia de Aventura",
+      "note": "B5",
+      "duration": 0.22
+    },
+    {
+      "position": 120.5,
+      "instrument": "Baixo Pulsante",
+      "note": "G2",
+      "duration": 0.34
+    },
+    {
+      "position": 120.5,
+      "instrument": "Pratinho Leve",
+      "note": "C7",
+      "duration": 0.065
+    },
+    {
+      "position": 120.5,
+      "instrument": "Arpejo Brilhante",
+      "note": "G5",
+      "duration": 0.2
+    },
+    {
+      "position": 120.5,
+      "instrument": "Melodia de Aventura",
+      "note": "A5",
+      "duration": 0.34
+    },
+    {
+      "position": 120.66,
+      "instrument": "Acordes Acolhedores",
+      "note": "E4",
+      "duration": 1.18
+    },
+    {
+      "position": 120.75,
+      "instrument": "Arpejo Brilhante",
+      "note": "E5",
+      "duration": 0.2
+    },
+    {
+      "position": 120.75,
+      "instrument": "Melodia de Aventura",
+      "note": "G5",
+      "duration": 0.22
+    },
+    {
+      "position": 121,
+      "instrument": "Baixo Pulsante",
+      "note": "C2",
+      "duration": 0.34
+    },
+    {
+      "position": 121,
+      "instrument": "Tambor Retrô",
+      "note": "G2",
+      "duration": 0.11
+    },
+    {
+      "position": 121,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 121,
+      "instrument": "Melodia de Aventura",
+      "note": "A5",
+      "duration": 0.22
+    },
+    {
+      "position": 121.25,
+      "instrument": "Arpejo Brilhante",
+      "note": "E5",
+      "duration": 0.2
+    },
+    {
+      "position": 121.25,
+      "instrument": "Melodia de Aventura",
+      "note": "C6",
+      "duration": 0.22
+    },
+    {
+      "position": 121.32,
+      "instrument": "Acordes Acolhedores",
+      "note": "G4",
+      "duration": 1.18
+    },
+    {
+      "position": 121.5,
+      "instrument": "Baixo Pulsante",
+      "note": "G2",
+      "duration": 0.34
+    },
+    {
+      "position": 121.5,
+      "instrument": "Pratinho Leve",
+      "note": "G6",
+      "duration": 0.065
+    },
+    {
+      "position": 121.5,
+      "instrument": "Arpejo Brilhante",
+      "note": "G5",
+      "duration": 0.2
+    },
+    {
+      "position": 121.5,
+      "instrument": "Melodia de Aventura",
+      "note": "D6",
+      "duration": 0.34
+    },
+    {
+      "position": 121.75,
+      "instrument": "Arpejo Brilhante",
+      "note": "E5",
+      "duration": 0.2
+    },
+    {
+      "position": 121.75,
+      "instrument": "Melodia de Aventura",
+      "note": "E6",
+      "duration": 0.22
+    },
+    {
+      "position": 122,
+      "instrument": "Baixo Caminhante",
+      "note": "G2",
+      "duration": 1.92
+    },
+    {
+      "position": 122,
+      "instrument": "Baixo Pulsante",
+      "note": "G2",
+      "duration": 0.34
+    },
+    {
+      "position": 122,
+      "instrument": "Tambor Retrô",
+      "note": "C2",
+      "duration": 0.11
+    },
+    {
+      "position": 122,
+      "instrument": "Acordes Acolhedores",
+      "note": "B3",
+      "duration": 1.18
+    },
+    {
+      "position": 122,
+      "instrument": "Arpejo Brilhante",
+      "note": "B4",
+      "duration": 0.2
+    },
+    {
+      "position": 122,
+      "instrument": "Melodia de Aventura",
+      "note": "D6",
+      "duration": 0.22
+    },
+    {
+      "position": 122.25,
+      "instrument": "Arpejo Brilhante",
+      "note": "D5",
+      "duration": 0.2
+    },
+    {
+      "position": 122.25,
+      "instrument": "Melodia de Aventura",
+      "note": "C6",
+      "duration": 0.22
+    },
+    {
+      "position": 122.5,
+      "instrument": "Baixo Pulsante",
+      "note": "D3",
+      "duration": 0.34
+    },
+    {
+      "position": 122.5,
+      "instrument": "Pratinho Leve",
+      "note": "C7",
+      "duration": 0.065
+    },
+    {
+      "position": 122.5,
+      "instrument": "Arpejo Brilhante",
+      "note": "G5",
+      "duration": 0.2
+    },
+    {
+      "position": 122.5,
+      "instrument": "Melodia de Aventura",
+      "note": "B5",
+      "duration": 0.34
+    },
+    {
+      "position": 122.66,
+      "instrument": "Acordes Acolhedores",
+      "note": "D4",
+      "duration": 1.18
+    },
+    {
+      "position": 122.75,
+      "instrument": "Arpejo Brilhante",
+      "note": "D5",
+      "duration": 0.2
+    },
+    {
+      "position": 122.75,
+      "instrument": "Melodia de Aventura",
+      "note": "A5",
+      "duration": 0.22
+    },
+    {
+      "position": 123,
+      "instrument": "Baixo Pulsante",
+      "note": "G2",
+      "duration": 0.34
+    },
+    {
+      "position": 123,
+      "instrument": "Tambor Retrô",
+      "note": "G2",
+      "duration": 0.11
+    },
+    {
+      "position": 123,
+      "instrument": "Arpejo Brilhante",
+      "note": "B4",
+      "duration": 0.2
+    },
+    {
+      "position": 123,
+      "instrument": "Melodia de Aventura",
+      "note": "G5",
+      "duration": 0.22
+    },
+    {
+      "position": 123.25,
+      "instrument": "Arpejo Brilhante",
+      "note": "D5",
+      "duration": 0.2
+    },
+    {
+      "position": 123.25,
+      "instrument": "Melodia de Aventura",
+      "note": "A5",
+      "duration": 0.22
+    },
+    {
+      "position": 123.32,
+      "instrument": "Acordes Acolhedores",
+      "note": "G4",
+      "duration": 1.18
+    },
+    {
+      "position": 123.5,
+      "instrument": "Baixo Pulsante",
+      "note": "D3",
+      "duration": 0.34
+    },
+    {
+      "position": 123.5,
+      "instrument": "Pratinho Leve",
+      "note": "G6",
+      "duration": 0.065
+    },
+    {
+      "position": 123.5,
+      "instrument": "Arpejo Brilhante",
+      "note": "G5",
+      "duration": 0.2
+    },
+    {
+      "position": 123.5,
+      "instrument": "Melodia de Aventura",
+      "note": "B5",
+      "duration": 0.34
+    },
+    {
+      "position": 123.75,
+      "instrument": "Arpejo Brilhante",
+      "note": "D5",
+      "duration": 0.2
+    },
+    {
+      "position": 123.75,
+      "instrument": "Melodia de Aventura",
+      "note": "G5",
+      "duration": 0.22
+    },
+    {
+      "position": 124,
+      "instrument": "Baixo Caminhante",
+      "note": "A2",
+      "duration": 1.92
+    },
+    {
+      "position": 124,
+      "instrument": "Baixo Pulsante",
+      "note": "A2",
+      "duration": 0.34
+    },
+    {
+      "position": 124,
+      "instrument": "Tambor Retrô",
+      "note": "C2",
+      "duration": 0.11
+    },
+    {
+      "position": 124,
+      "instrument": "Acordes Acolhedores",
+      "note": "A3",
+      "duration": 1.18
+    },
+    {
+      "position": 124,
+      "instrument": "Arpejo Brilhante",
+      "note": "A4",
+      "duration": 0.2
+    },
+    {
+      "position": 124,
+      "instrument": "Melodia de Aventura",
+      "note": "E5",
+      "duration": 0.22
+    },
+    {
+      "position": 124.25,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 124.25,
+      "instrument": "Melodia de Aventura",
+      "note": "G5",
+      "duration": 0.22
+    },
+    {
+      "position": 124.5,
+      "instrument": "Baixo Pulsante",
+      "note": "E3",
+      "duration": 0.34
+    },
+    {
+      "position": 124.5,
+      "instrument": "Pratinho Leve",
+      "note": "C7",
+      "duration": 0.065
+    },
+    {
+      "position": 124.5,
+      "instrument": "Arpejo Brilhante",
+      "note": "E5",
+      "duration": 0.2
+    },
+    {
+      "position": 124.5,
+      "instrument": "Melodia de Aventura",
+      "note": "A5",
+      "duration": 0.34
+    },
+    {
+      "position": 124.66,
+      "instrument": "Acordes Acolhedores",
+      "note": "C4",
+      "duration": 1.18
+    },
+    {
+      "position": 124.75,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 124.75,
+      "instrument": "Melodia de Aventura",
+      "note": "C6",
+      "duration": 0.22
+    },
+    {
+      "position": 125,
+      "instrument": "Baixo Pulsante",
+      "note": "A2",
+      "duration": 0.34
+    },
+    {
+      "position": 125,
+      "instrument": "Tambor Retrô",
+      "note": "G2",
+      "duration": 0.11
+    },
+    {
+      "position": 125,
+      "instrument": "Arpejo Brilhante",
+      "note": "A4",
+      "duration": 0.2
+    },
+    {
+      "position": 125,
+      "instrument": "Melodia de Aventura",
+      "note": "E6",
+      "duration": 0.22
+    },
+    {
+      "position": 125.25,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 125.25,
+      "instrument": "Melodia de Aventura",
+      "note": "D6",
+      "duration": 0.22
+    },
+    {
+      "position": 125.32,
+      "instrument": "Acordes Acolhedores",
+      "note": "E4",
+      "duration": 1.18
+    },
+    {
+      "position": 125.5,
+      "instrument": "Baixo Pulsante",
+      "note": "E3",
+      "duration": 0.34
+    },
+    {
+      "position": 125.5,
+      "instrument": "Pratinho Leve",
+      "note": "G6",
+      "duration": 0.065
+    },
+    {
+      "position": 125.5,
+      "instrument": "Arpejo Brilhante",
+      "note": "E5",
+      "duration": 0.2
+    },
+    {
+      "position": 125.5,
+      "instrument": "Melodia de Aventura",
+      "note": "C6",
+      "duration": 0.34
+    },
+    {
+      "position": 125.75,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 125.75,
+      "instrument": "Melodia de Aventura",
+      "note": "A5",
+      "duration": 0.22
+    },
+    {
+      "position": 126,
+      "instrument": "Baixo Caminhante",
+      "note": "F2",
+      "duration": 1.92
+    },
+    {
+      "position": 126,
+      "instrument": "Baixo Pulsante",
+      "note": "F2",
+      "duration": 0.34
+    },
+    {
+      "position": 126,
+      "instrument": "Tambor Retrô",
+      "note": "C2",
+      "duration": 0.11
+    },
+    {
+      "position": 126,
+      "instrument": "Acordes Acolhedores",
+      "note": "A3",
+      "duration": 1.18
+    },
+    {
+      "position": 126,
+      "instrument": "Arpejo Brilhante",
+      "note": "A4",
+      "duration": 0.2
+    },
+    {
+      "position": 126,
+      "instrument": "Melodia de Aventura",
+      "note": "G5",
+      "duration": 0.22
+    },
+    {
+      "position": 126.25,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 126.25,
+      "instrument": "Melodia de Aventura",
+      "note": "A5",
+      "duration": 0.22
+    },
+    {
+      "position": 126.5,
+      "instrument": "Baixo Pulsante",
+      "note": "C3",
+      "duration": 0.34
+    },
+    {
+      "position": 126.5,
+      "instrument": "Pratinho Leve",
+      "note": "C7",
+      "duration": 0.065
+    },
+    {
+      "position": 126.5,
+      "instrument": "Arpejo Brilhante",
+      "note": "F5",
+      "duration": 0.2
+    },
+    {
+      "position": 126.5,
+      "instrument": "Melodia de Aventura",
+      "note": "C6",
+      "duration": 0.34
+    },
+    {
+      "position": 126.66,
+      "instrument": "Acordes Acolhedores",
+      "note": "C4",
+      "duration": 1.18
+    },
+    {
+      "position": 126.75,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 126.75,
+      "instrument": "Melodia de Aventura",
+      "note": "B5",
+      "duration": 0.22
+    },
+    {
+      "position": 127,
+      "instrument": "Baixo Pulsante",
+      "note": "F2",
+      "duration": 0.34
+    },
+    {
+      "position": 127,
+      "instrument": "Tambor Retrô",
+      "note": "G2",
+      "duration": 0.11
+    },
+    {
+      "position": 127,
+      "instrument": "Arpejo Brilhante",
+      "note": "A4",
+      "duration": 0.2
+    },
+    {
+      "position": 127,
+      "instrument": "Melodia de Aventura",
+      "note": "G5",
+      "duration": 0.22
+    },
+    {
+      "position": 127.25,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 127.25,
+      "instrument": "Melodia de Aventura",
+      "note": "E5",
+      "duration": 0.22
+    },
+    {
+      "position": 127.32,
+      "instrument": "Acordes Acolhedores",
+      "note": "F4",
+      "duration": 1.18
+    },
+    {
+      "position": 127.5,
+      "instrument": "Baixo Pulsante",
+      "note": "C3",
+      "duration": 0.34
+    },
+    {
+      "position": 127.5,
+      "instrument": "Pratinho Leve",
+      "note": "G6",
+      "duration": 0.065
+    },
+    {
+      "position": 127.5,
+      "instrument": "Arpejo Brilhante",
+      "note": "F5",
+      "duration": 0.2
+    },
+    {
+      "position": 127.5,
+      "instrument": "Melodia de Aventura",
+      "note": "D5",
+      "duration": 0.34
+    },
+    {
+      "position": 127.5,
+      "instrument": "Tambor Retrô",
+      "note": "D3",
+      "duration": 0.14
+    },
+    {
+      "position": 127.75,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 127.75,
+      "instrument": "Melodia de Aventura",
+      "note": "C5",
+      "duration": 0.22
+    },
+    {
+      "position": 127.75,
+      "instrument": "Pratinho Leve",
+      "note": "E7",
+      "duration": 0.07
+    },
+    {
+      "position": 128,
+      "instrument": "Baixo Caminhante",
+      "note": "C2",
+      "duration": 1.92
+    },
+    {
+      "position": 128,
+      "instrument": "Baixo Pulsante",
+      "note": "C2",
+      "duration": 0.34
+    },
+    {
+      "position": 128,
+      "instrument": "Tambor Retrô",
+      "note": "C2",
+      "duration": 0.11
+    },
+    {
+      "position": 128,
+      "instrument": "Acordes Acolhedores",
+      "note": "C4",
+      "duration": 1.18
+    },
+    {
+      "position": 128,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 128,
+      "instrument": "Melodia de Aventura",
+      "note": "C6",
+      "duration": 0.22
+    },
+    {
+      "position": 128.25,
+      "instrument": "Arpejo Brilhante",
+      "note": "E5",
+      "duration": 0.2
+    },
+    {
+      "position": 128.25,
+      "instrument": "Melodia de Aventura",
+      "note": "B5",
+      "duration": 0.22
+    },
+    {
+      "position": 128.5,
+      "instrument": "Baixo Pulsante",
+      "note": "G2",
+      "duration": 0.34
+    },
+    {
+      "position": 128.5,
+      "instrument": "Pratinho Leve",
+      "note": "C7",
+      "duration": 0.065
+    },
+    {
+      "position": 128.5,
+      "instrument": "Arpejo Brilhante",
+      "note": "G5",
+      "duration": 0.2
+    },
+    {
+      "position": 128.5,
+      "instrument": "Melodia de Aventura",
+      "note": "A5",
+      "duration": 0.34
+    },
+    {
+      "position": 128.66,
+      "instrument": "Acordes Acolhedores",
+      "note": "E4",
+      "duration": 1.18
+    },
+    {
+      "position": 128.75,
+      "instrument": "Arpejo Brilhante",
+      "note": "E5",
+      "duration": 0.2
+    },
+    {
+      "position": 128.75,
+      "instrument": "Melodia de Aventura",
+      "note": "G5",
+      "duration": 0.22
+    },
+    {
+      "position": 129,
+      "instrument": "Baixo Pulsante",
+      "note": "C2",
+      "duration": 0.34
+    },
+    {
+      "position": 129,
+      "instrument": "Tambor Retrô",
+      "note": "G2",
+      "duration": 0.11
+    },
+    {
+      "position": 129,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 129,
+      "instrument": "Melodia de Aventura",
+      "note": "A5",
+      "duration": 0.22
+    },
+    {
+      "position": 129.25,
+      "instrument": "Arpejo Brilhante",
+      "note": "E5",
+      "duration": 0.2
+    },
+    {
+      "position": 129.25,
+      "instrument": "Melodia de Aventura",
+      "note": "C6",
+      "duration": 0.22
+    },
+    {
+      "position": 129.32,
+      "instrument": "Acordes Acolhedores",
+      "note": "G4",
+      "duration": 1.18
+    },
+    {
+      "position": 129.5,
+      "instrument": "Baixo Pulsante",
+      "note": "G2",
+      "duration": 0.34
+    },
+    {
+      "position": 129.5,
+      "instrument": "Pratinho Leve",
+      "note": "G6",
+      "duration": 0.065
+    },
+    {
+      "position": 129.5,
+      "instrument": "Arpejo Brilhante",
+      "note": "G5",
+      "duration": 0.2
+    },
+    {
+      "position": 129.5,
+      "instrument": "Melodia de Aventura",
+      "note": "D6",
+      "duration": 0.34
+    },
+    {
+      "position": 129.75,
+      "instrument": "Arpejo Brilhante",
+      "note": "E5",
+      "duration": 0.2
+    },
+    {
+      "position": 129.75,
+      "instrument": "Melodia de Aventura",
+      "note": "E6",
+      "duration": 0.22
+    },
+    {
+      "position": 130,
+      "instrument": "Baixo Caminhante",
+      "note": "G2",
+      "duration": 1.92
+    },
+    {
+      "position": 130,
+      "instrument": "Baixo Pulsante",
+      "note": "G2",
+      "duration": 0.34
+    },
+    {
+      "position": 130,
+      "instrument": "Tambor Retrô",
+      "note": "C2",
+      "duration": 0.11
+    },
+    {
+      "position": 130,
+      "instrument": "Acordes Acolhedores",
+      "note": "B3",
+      "duration": 1.18
+    },
+    {
+      "position": 130,
+      "instrument": "Arpejo Brilhante",
+      "note": "B4",
+      "duration": 0.2
+    },
+    {
+      "position": 130,
+      "instrument": "Melodia de Aventura",
+      "note": "D6",
+      "duration": 0.22
+    },
+    {
+      "position": 130.25,
+      "instrument": "Arpejo Brilhante",
+      "note": "D5",
+      "duration": 0.2
+    },
+    {
+      "position": 130.25,
+      "instrument": "Melodia de Aventura",
+      "note": "C6",
+      "duration": 0.22
+    },
+    {
+      "position": 130.5,
+      "instrument": "Baixo Pulsante",
+      "note": "D3",
+      "duration": 0.34
+    },
+    {
+      "position": 130.5,
+      "instrument": "Pratinho Leve",
+      "note": "C7",
+      "duration": 0.065
+    },
+    {
+      "position": 130.5,
+      "instrument": "Arpejo Brilhante",
+      "note": "G5",
+      "duration": 0.2
+    },
+    {
+      "position": 130.5,
+      "instrument": "Melodia de Aventura",
+      "note": "B5",
+      "duration": 0.34
+    },
+    {
+      "position": 130.66,
+      "instrument": "Acordes Acolhedores",
+      "note": "D4",
+      "duration": 1.18
+    },
+    {
+      "position": 130.75,
+      "instrument": "Arpejo Brilhante",
+      "note": "D5",
+      "duration": 0.2
+    },
+    {
+      "position": 130.75,
+      "instrument": "Melodia de Aventura",
+      "note": "A5",
+      "duration": 0.22
+    },
+    {
+      "position": 131,
+      "instrument": "Baixo Pulsante",
+      "note": "G2",
+      "duration": 0.34
+    },
+    {
+      "position": 131,
+      "instrument": "Tambor Retrô",
+      "note": "G2",
+      "duration": 0.11
+    },
+    {
+      "position": 131,
+      "instrument": "Arpejo Brilhante",
+      "note": "B4",
+      "duration": 0.2
+    },
+    {
+      "position": 131,
+      "instrument": "Melodia de Aventura",
+      "note": "G5",
+      "duration": 0.22
+    },
+    {
+      "position": 131.25,
+      "instrument": "Arpejo Brilhante",
+      "note": "D5",
+      "duration": 0.2
+    },
+    {
+      "position": 131.25,
+      "instrument": "Melodia de Aventura",
+      "note": "A5",
+      "duration": 0.22
+    },
+    {
+      "position": 131.32,
+      "instrument": "Acordes Acolhedores",
+      "note": "G4",
+      "duration": 1.18
+    },
+    {
+      "position": 131.5,
+      "instrument": "Baixo Pulsante",
+      "note": "D3",
+      "duration": 0.34
+    },
+    {
+      "position": 131.5,
+      "instrument": "Pratinho Leve",
+      "note": "G6",
+      "duration": 0.065
+    },
+    {
+      "position": 131.5,
+      "instrument": "Arpejo Brilhante",
+      "note": "G5",
+      "duration": 0.2
+    },
+    {
+      "position": 131.5,
+      "instrument": "Melodia de Aventura",
+      "note": "B5",
+      "duration": 0.34
+    },
+    {
+      "position": 131.75,
+      "instrument": "Arpejo Brilhante",
+      "note": "D5",
+      "duration": 0.2
+    },
+    {
+      "position": 131.75,
+      "instrument": "Melodia de Aventura",
+      "note": "G5",
+      "duration": 0.22
+    },
+    {
+      "position": 132,
+      "instrument": "Baixo Caminhante",
+      "note": "A2",
+      "duration": 1.92
+    },
+    {
+      "position": 132,
+      "instrument": "Baixo Pulsante",
+      "note": "A2",
+      "duration": 0.34
+    },
+    {
+      "position": 132,
+      "instrument": "Tambor Retrô",
+      "note": "C2",
+      "duration": 0.11
+    },
+    {
+      "position": 132,
+      "instrument": "Acordes Acolhedores",
+      "note": "A3",
+      "duration": 1.18
+    },
+    {
+      "position": 132,
+      "instrument": "Arpejo Brilhante",
+      "note": "A4",
+      "duration": 0.2
+    },
+    {
+      "position": 132,
+      "instrument": "Melodia de Aventura",
+      "note": "E5",
+      "duration": 0.22
+    },
+    {
+      "position": 132.25,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 132.25,
+      "instrument": "Melodia de Aventura",
+      "note": "G5",
+      "duration": 0.22
+    },
+    {
+      "position": 132.5,
+      "instrument": "Baixo Pulsante",
+      "note": "E3",
+      "duration": 0.34
+    },
+    {
+      "position": 132.5,
+      "instrument": "Pratinho Leve",
+      "note": "C7",
+      "duration": 0.065
+    },
+    {
+      "position": 132.5,
+      "instrument": "Arpejo Brilhante",
+      "note": "E5",
+      "duration": 0.2
+    },
+    {
+      "position": 132.5,
+      "instrument": "Melodia de Aventura",
+      "note": "A5",
+      "duration": 0.34
+    },
+    {
+      "position": 132.66,
+      "instrument": "Acordes Acolhedores",
+      "note": "C4",
+      "duration": 1.18
+    },
+    {
+      "position": 132.75,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 132.75,
+      "instrument": "Melodia de Aventura",
+      "note": "C6",
+      "duration": 0.22
+    },
+    {
+      "position": 133,
+      "instrument": "Baixo Pulsante",
+      "note": "A2",
+      "duration": 0.34
+    },
+    {
+      "position": 133,
+      "instrument": "Tambor Retrô",
+      "note": "G2",
+      "duration": 0.11
+    },
+    {
+      "position": 133,
+      "instrument": "Arpejo Brilhante",
+      "note": "A4",
+      "duration": 0.2
+    },
+    {
+      "position": 133,
+      "instrument": "Melodia de Aventura",
+      "note": "E6",
+      "duration": 0.22
+    },
+    {
+      "position": 133.25,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 133.25,
+      "instrument": "Melodia de Aventura",
+      "note": "D6",
+      "duration": 0.22
+    },
+    {
+      "position": 133.32,
+      "instrument": "Acordes Acolhedores",
+      "note": "E4",
+      "duration": 1.18
+    },
+    {
+      "position": 133.5,
+      "instrument": "Baixo Pulsante",
+      "note": "E3",
+      "duration": 0.34
+    },
+    {
+      "position": 133.5,
+      "instrument": "Pratinho Leve",
+      "note": "G6",
+      "duration": 0.065
+    },
+    {
+      "position": 133.5,
+      "instrument": "Arpejo Brilhante",
+      "note": "E5",
+      "duration": 0.2
+    },
+    {
+      "position": 133.5,
+      "instrument": "Melodia de Aventura",
+      "note": "C6",
+      "duration": 0.34
+    },
+    {
+      "position": 133.75,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 133.75,
+      "instrument": "Melodia de Aventura",
+      "note": "A5",
+      "duration": 0.22
+    },
+    {
+      "position": 134,
+      "instrument": "Baixo Caminhante",
+      "note": "F2",
+      "duration": 1.92
+    },
+    {
+      "position": 134,
+      "instrument": "Baixo Pulsante",
+      "note": "F2",
+      "duration": 0.34
+    },
+    {
+      "position": 134,
+      "instrument": "Tambor Retrô",
+      "note": "C2",
+      "duration": 0.11
+    },
+    {
+      "position": 134,
+      "instrument": "Acordes Acolhedores",
+      "note": "A3",
+      "duration": 1.18
+    },
+    {
+      "position": 134,
+      "instrument": "Arpejo Brilhante",
+      "note": "A4",
+      "duration": 0.2
+    },
+    {
+      "position": 134,
+      "instrument": "Melodia de Aventura",
+      "note": "G5",
+      "duration": 0.22
+    },
+    {
+      "position": 134,
+      "instrument": "Melodia de Aventura",
+      "note": "B5",
+      "duration": 0.2
+    },
+    {
+      "position": 134.25,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 134.25,
+      "instrument": "Melodia de Aventura",
+      "note": "A5",
+      "duration": 0.22
+    },
+    {
+      "position": 134.25,
+      "instrument": "Melodia de Aventura",
+      "note": "G5",
+      "duration": 0.2
+    },
+    {
+      "position": 134.5,
+      "instrument": "Baixo Pulsante",
+      "note": "C3",
+      "duration": 0.34
+    },
+    {
+      "position": 134.5,
+      "instrument": "Pratinho Leve",
+      "note": "C7",
+      "duration": 0.065
+    },
+    {
+      "position": 134.5,
+      "instrument": "Arpejo Brilhante",
+      "note": "F5",
+      "duration": 0.2
+    },
+    {
+      "position": 134.5,
+      "instrument": "Melodia de Aventura",
+      "note": "C6",
+      "duration": 0.34
+    },
+    {
+      "position": 134.5,
+      "instrument": "Melodia de Aventura",
+      "note": "E5",
+      "duration": 0.34
+    },
+    {
+      "position": 134.66,
+      "instrument": "Acordes Acolhedores",
+      "note": "C4",
+      "duration": 1.18
+    },
+    {
+      "position": 134.75,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 135,
+      "instrument": "Baixo Pulsante",
+      "note": "F2",
+      "duration": 0.34
+    },
+    {
+      "position": 135,
+      "instrument": "Tambor Retrô",
+      "note": "G2",
+      "duration": 0.11
+    },
+    {
+      "position": 135,
+      "instrument": "Arpejo Brilhante",
+      "note": "A4",
+      "duration": 0.2
+    },
+    {
+      "position": 135,
+      "instrument": "Melodia de Aventura",
+      "note": "G5",
+      "duration": 0.22
+    },
+    {
+      "position": 135.25,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 135.25,
+      "instrument": "Melodia de Aventura",
+      "note": "E5",
+      "duration": 0.22
+    },
+    {
+      "position": 135.32,
+      "instrument": "Acordes Acolhedores",
+      "note": "F4",
+      "duration": 1.18
+    },
+    {
+      "position": 135.5,
+      "instrument": "Baixo Pulsante",
+      "note": "C3",
+      "duration": 0.34
+    },
+    {
+      "position": 135.5,
+      "instrument": "Pratinho Leve",
+      "note": "G6",
+      "duration": 0.065
+    },
+    {
+      "position": 135.5,
+      "instrument": "Arpejo Brilhante",
+      "note": "F5",
+      "duration": 0.2
+    },
+    {
+      "position": 135.5,
+      "instrument": "Melodia de Aventura",
+      "note": "D5",
+      "duration": 0.34
+    },
+    {
+      "position": 135.5,
+      "instrument": "Tambor Retrô",
+      "note": "D3",
+      "duration": 0.14
+    },
+    {
+      "position": 135.75,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 135.75,
+      "instrument": "Pratinho Leve",
+      "note": "E7",
+      "duration": 0.07
+    },
+    {
+      "position": 136,
+      "instrument": "Baixo Caminhante",
+      "note": "C2",
+      "duration": 1.92
+    },
+    {
+      "position": 136,
+      "instrument": "Baixo Pulsante",
+      "note": "C2",
+      "duration": 0.34
+    },
+    {
+      "position": 136,
+      "instrument": "Tambor Retrô",
+      "note": "C2",
+      "duration": 0.11
+    },
+    {
+      "position": 136,
+      "instrument": "Acordes Acolhedores",
+      "note": "C4",
+      "duration": 1.18
+    },
+    {
+      "position": 136,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 136,
+      "instrument": "Melodia de Aventura",
+      "note": "G5",
+      "duration": 0.22
+    },
+    {
+      "position": 136.25,
+      "instrument": "Arpejo Brilhante",
+      "note": "E5",
+      "duration": 0.2
+    },
+    {
+      "position": 136.25,
+      "instrument": "Melodia de Aventura",
+      "note": "E5",
+      "duration": 0.22
+    },
+    {
+      "position": 136.5,
+      "instrument": "Baixo Pulsante",
+      "note": "G2",
+      "duration": 0.34
+    },
+    {
+      "position": 136.5,
+      "instrument": "Pratinho Leve",
+      "note": "C7",
+      "duration": 0.065
+    },
+    {
+      "position": 136.5,
+      "instrument": "Arpejo Brilhante",
+      "note": "G5",
+      "duration": 0.2
+    },
+    {
+      "position": 136.5,
+      "instrument": "Melodia de Aventura",
+      "note": "C5",
+      "duration": 0.34
+    },
+    {
+      "position": 136.66,
+      "instrument": "Acordes Acolhedores",
+      "note": "E4",
+      "duration": 1.18
+    },
+    {
+      "position": 136.75,
+      "instrument": "Arpejo Brilhante",
+      "note": "E5",
+      "duration": 0.2
+    },
+    {
+      "position": 136.75,
+      "instrument": "Melodia de Aventura",
+      "note": "D5",
+      "duration": 0.22
+    },
+    {
+      "position": 137,
+      "instrument": "Baixo Pulsante",
+      "note": "C2",
+      "duration": 0.34
+    },
+    {
+      "position": 137,
+      "instrument": "Tambor Retrô",
+      "note": "G2",
+      "duration": 0.11
+    },
+    {
+      "position": 137,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 137,
+      "instrument": "Melodia de Aventura",
+      "note": "E5",
+      "duration": 0.22
+    },
+    {
+      "position": 137.25,
+      "instrument": "Arpejo Brilhante",
+      "note": "E5",
+      "duration": 0.2
+    },
+    {
+      "position": 137.25,
+      "instrument": "Melodia de Aventura",
+      "note": "G5",
+      "duration": 0.22
+    },
+    {
+      "position": 137.32,
+      "instrument": "Acordes Acolhedores",
+      "note": "G4",
+      "duration": 1.18
+    },
+    {
+      "position": 137.5,
+      "instrument": "Baixo Pulsante",
+      "note": "G2",
+      "duration": 0.34
+    },
+    {
+      "position": 137.5,
+      "instrument": "Pratinho Leve",
+      "note": "G6",
+      "duration": 0.065
+    },
+    {
+      "position": 137.5,
+      "instrument": "Arpejo Brilhante",
+      "note": "G5",
+      "duration": 0.2
+    },
+    {
+      "position": 137.5,
+      "instrument": "Melodia de Aventura",
+      "note": "A5",
+      "duration": 0.34
+    },
+    {
+      "position": 137.75,
+      "instrument": "Arpejo Brilhante",
+      "note": "E5",
+      "duration": 0.2
+    },
+    {
+      "position": 137.75,
+      "instrument": "Melodia de Aventura",
+      "note": "G5",
+      "duration": 0.22
+    },
+    {
+      "position": 138,
+      "instrument": "Baixo Caminhante",
+      "note": "G2",
+      "duration": 1.92
+    },
+    {
+      "position": 138,
+      "instrument": "Baixo Pulsante",
+      "note": "G2",
+      "duration": 0.34
+    },
+    {
+      "position": 138,
+      "instrument": "Tambor Retrô",
+      "note": "C2",
+      "duration": 0.11
+    },
+    {
+      "position": 138,
+      "instrument": "Acordes Acolhedores",
+      "note": "B3",
+      "duration": 1.18
+    },
+    {
+      "position": 138,
+      "instrument": "Arpejo Brilhante",
+      "note": "B4",
+      "duration": 0.2
+    },
+    {
+      "position": 138,
+      "instrument": "Melodia de Aventura",
+      "note": "E5",
+      "duration": 0.22
+    },
+    {
+      "position": 138.25,
+      "instrument": "Arpejo Brilhante",
+      "note": "D5",
+      "duration": 0.2
+    },
+    {
+      "position": 138.25,
+      "instrument": "Melodia de Aventura",
+      "note": "D5",
+      "duration": 0.22
+    },
+    {
+      "position": 138.5,
+      "instrument": "Baixo Pulsante",
+      "note": "D3",
+      "duration": 0.34
+    },
+    {
+      "position": 138.5,
+      "instrument": "Pratinho Leve",
+      "note": "C7",
+      "duration": 0.065
+    },
+    {
+      "position": 138.5,
+      "instrument": "Arpejo Brilhante",
+      "note": "G5",
+      "duration": 0.2
+    },
+    {
+      "position": 138.5,
+      "instrument": "Melodia de Aventura",
+      "note": "C5",
+      "duration": 0.34
+    },
+    {
+      "position": 138.66,
+      "instrument": "Acordes Acolhedores",
+      "note": "D4",
+      "duration": 1.18
+    },
+    {
+      "position": 138.75,
+      "instrument": "Arpejo Brilhante",
+      "note": "D5",
+      "duration": 0.2
+    },
+    {
+      "position": 138.75,
+      "instrument": "Melodia de Aventura",
+      "note": "E5",
+      "duration": 0.22
+    },
+    {
+      "position": 139,
+      "instrument": "Baixo Pulsante",
+      "note": "G2",
+      "duration": 0.34
+    },
+    {
+      "position": 139,
+      "instrument": "Tambor Retrô",
+      "note": "G2",
+      "duration": 0.11
+    },
+    {
+      "position": 139,
+      "instrument": "Arpejo Brilhante",
+      "note": "B4",
+      "duration": 0.2
+    },
+    {
+      "position": 139,
+      "instrument": "Melodia de Aventura",
+      "note": "G5",
+      "duration": 0.22
+    },
+    {
+      "position": 139.25,
+      "instrument": "Arpejo Brilhante",
+      "note": "D5",
+      "duration": 0.2
+    },
+    {
+      "position": 139.25,
+      "instrument": "Melodia de Aventura",
+      "note": "E5",
+      "duration": 0.22
+    },
+    {
+      "position": 139.32,
+      "instrument": "Acordes Acolhedores",
+      "note": "G4",
+      "duration": 1.18
+    },
+    {
+      "position": 139.5,
+      "instrument": "Baixo Pulsante",
+      "note": "D3",
+      "duration": 0.34
+    },
+    {
+      "position": 139.5,
+      "instrument": "Pratinho Leve",
+      "note": "G6",
+      "duration": 0.065
+    },
+    {
+      "position": 139.5,
+      "instrument": "Arpejo Brilhante",
+      "note": "G5",
+      "duration": 0.2
+    },
+    {
+      "position": 139.5,
+      "instrument": "Melodia de Aventura",
+      "note": "D5",
+      "duration": 0.34
+    },
+    {
+      "position": 139.75,
+      "instrument": "Arpejo Brilhante",
+      "note": "D5",
+      "duration": 0.2
+    },
+    {
+      "position": 139.75,
+      "instrument": "Melodia de Aventura",
+      "note": "C5",
+      "duration": 0.22
+    },
+    {
+      "position": 140,
+      "instrument": "Baixo Caminhante",
+      "note": "A2",
+      "duration": 1.92
+    },
+    {
+      "position": 140,
+      "instrument": "Baixo Pulsante",
+      "note": "A2",
+      "duration": 0.34
+    },
+    {
+      "position": 140,
+      "instrument": "Tambor Retrô",
+      "note": "C2",
+      "duration": 0.11
+    },
+    {
+      "position": 140,
+      "instrument": "Acordes Acolhedores",
+      "note": "A3",
+      "duration": 1.18
+    },
+    {
+      "position": 140,
+      "instrument": "Arpejo Brilhante",
+      "note": "A4",
+      "duration": 0.2
+    },
+    {
+      "position": 140,
+      "instrument": "Melodia de Aventura",
+      "note": "C5",
+      "duration": 0.22
+    },
+    {
+      "position": 140.25,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 140.25,
+      "instrument": "Melodia de Aventura",
+      "note": "E5",
+      "duration": 0.22
+    },
+    {
+      "position": 140.5,
+      "instrument": "Baixo Pulsante",
+      "note": "E3",
+      "duration": 0.34
+    },
+    {
+      "position": 140.5,
+      "instrument": "Pratinho Leve",
+      "note": "C7",
+      "duration": 0.065
+    },
+    {
+      "position": 140.5,
+      "instrument": "Arpejo Brilhante",
+      "note": "E5",
+      "duration": 0.2
+    },
+    {
+      "position": 140.5,
+      "instrument": "Melodia de Aventura",
+      "note": "G5",
+      "duration": 0.34
+    },
+    {
+      "position": 140.66,
+      "instrument": "Acordes Acolhedores",
+      "note": "C4",
+      "duration": 1.18
+    },
+    {
+      "position": 140.75,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 140.75,
+      "instrument": "Melodia de Aventura",
+      "note": "C6",
+      "duration": 0.22
+    },
+    {
+      "position": 141,
+      "instrument": "Baixo Pulsante",
+      "note": "A2",
+      "duration": 0.34
+    },
+    {
+      "position": 141,
+      "instrument": "Tambor Retrô",
+      "note": "G2",
+      "duration": 0.11
+    },
+    {
+      "position": 141,
+      "instrument": "Arpejo Brilhante",
+      "note": "A4",
+      "duration": 0.2
+    },
+    {
+      "position": 141,
+      "instrument": "Melodia de Aventura",
+      "note": "B5",
+      "duration": 0.22
+    },
+    {
+      "position": 141.25,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 141.25,
+      "instrument": "Melodia de Aventura",
+      "note": "G5",
+      "duration": 0.22
+    },
+    {
+      "position": 141.32,
+      "instrument": "Acordes Acolhedores",
+      "note": "E4",
+      "duration": 1.18
+    },
+    {
+      "position": 141.5,
+      "instrument": "Baixo Pulsante",
+      "note": "E3",
+      "duration": 0.34
+    },
+    {
+      "position": 141.5,
+      "instrument": "Pratinho Leve",
+      "note": "G6",
+      "duration": 0.065
+    },
+    {
+      "position": 141.5,
+      "instrument": "Arpejo Brilhante",
+      "note": "E5",
+      "duration": 0.2
+    },
+    {
+      "position": 141.5,
+      "instrument": "Melodia de Aventura",
+      "note": "E5",
+      "duration": 0.34
+    },
+    {
+      "position": 141.75,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 141.75,
+      "instrument": "Melodia de Aventura",
+      "note": "D5",
+      "duration": 0.22
+    },
+    {
+      "position": 142,
+      "instrument": "Baixo Caminhante",
+      "note": "F2",
+      "duration": 1.92
+    },
+    {
+      "position": 142,
+      "instrument": "Baixo Pulsante",
+      "note": "F2",
+      "duration": 0.34
+    },
+    {
+      "position": 142,
+      "instrument": "Tambor Retrô",
+      "note": "C2",
+      "duration": 0.11
+    },
+    {
+      "position": 142,
+      "instrument": "Acordes Acolhedores",
+      "note": "A3",
+      "duration": 1.18
+    },
+    {
+      "position": 142,
+      "instrument": "Arpejo Brilhante",
+      "note": "A4",
+      "duration": 0.2
+    },
+    {
+      "position": 142,
+      "instrument": "Melodia de Aventura",
+      "note": "C5",
+      "duration": 0.22
+    },
+    {
+      "position": 142.25,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 142.25,
+      "instrument": "Melodia de Aventura",
+      "note": "D5",
+      "duration": 0.22
+    },
+    {
+      "position": 142.5,
+      "instrument": "Baixo Pulsante",
+      "note": "C3",
+      "duration": 0.34
+    },
+    {
+      "position": 142.5,
+      "instrument": "Pratinho Leve",
+      "note": "C7",
+      "duration": 0.065
+    },
+    {
+      "position": 142.5,
+      "instrument": "Arpejo Brilhante",
+      "note": "F5",
+      "duration": 0.2
+    },
+    {
+      "position": 142.5,
+      "instrument": "Melodia de Aventura",
+      "note": "E5",
+      "duration": 0.34
+    },
+    {
+      "position": 142.66,
+      "instrument": "Acordes Acolhedores",
+      "note": "C4",
+      "duration": 1.18
+    },
+    {
+      "position": 142.75,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 142.75,
+      "instrument": "Melodia de Aventura",
+      "note": "G5",
+      "duration": 0.22
+    },
+    {
+      "position": 143,
+      "instrument": "Baixo Pulsante",
+      "note": "F2",
+      "duration": 0.34
+    },
+    {
+      "position": 143,
+      "instrument": "Tambor Retrô",
+      "note": "G2",
+      "duration": 0.11
+    },
+    {
+      "position": 143,
+      "instrument": "Arpejo Brilhante",
+      "note": "A4",
+      "duration": 0.2
+    },
+    {
+      "position": 143,
+      "instrument": "Melodia de Aventura",
+      "note": "E5",
+      "duration": 0.22
+    },
+    {
+      "position": 143.25,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 143.25,
+      "instrument": "Melodia de Aventura",
+      "note": "D5",
+      "duration": 0.22
+    },
+    {
+      "position": 143.32,
+      "instrument": "Acordes Acolhedores",
+      "note": "F4",
+      "duration": 1.18
+    },
+    {
+      "position": 143.5,
+      "instrument": "Baixo Pulsante",
+      "note": "C3",
+      "duration": 0.34
+    },
+    {
+      "position": 143.5,
+      "instrument": "Pratinho Leve",
+      "note": "G6",
+      "duration": 0.065
+    },
+    {
+      "position": 143.5,
+      "instrument": "Arpejo Brilhante",
+      "note": "F5",
+      "duration": 0.2
+    },
+    {
+      "position": 143.5,
+      "instrument": "Melodia de Aventura",
+      "note": "C5",
+      "duration": 0.34
+    },
+    {
+      "position": 143.5,
+      "instrument": "Tambor Retrô",
+      "note": "D3",
+      "duration": 0.14
+    },
+    {
+      "position": 143.75,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 143.75,
+      "instrument": "Melodia de Aventura",
+      "note": "C5",
+      "duration": 0.22
+    },
+    {
+      "position": 143.75,
+      "instrument": "Pratinho Leve",
+      "note": "E7",
+      "duration": 0.07
+    },
+    {
+      "position": 144,
+      "instrument": "Baixo Caminhante",
+      "note": "C2",
+      "duration": 1.92
+    },
+    {
+      "position": 144,
+      "instrument": "Baixo Pulsante",
+      "note": "C2",
+      "duration": 0.34
+    },
+    {
+      "position": 144,
+      "instrument": "Tambor Retrô",
+      "note": "C2",
+      "duration": 0.11
+    },
+    {
+      "position": 144,
+      "instrument": "Acordes Acolhedores",
+      "note": "C4",
+      "duration": 1.18
+    },
+    {
+      "position": 144,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 144,
+      "instrument": "Melodia de Aventura",
+      "note": "G5",
+      "duration": 0.22
+    },
+    {
+      "position": 144.25,
+      "instrument": "Arpejo Brilhante",
+      "note": "E5",
+      "duration": 0.2
+    },
+    {
+      "position": 144.25,
+      "instrument": "Melodia de Aventura",
+      "note": "E5",
+      "duration": 0.22
+    },
+    {
+      "position": 144.5,
+      "instrument": "Baixo Pulsante",
+      "note": "G2",
+      "duration": 0.34
+    },
+    {
+      "position": 144.5,
+      "instrument": "Pratinho Leve",
+      "note": "C7",
+      "duration": 0.065
+    },
+    {
+      "position": 144.5,
+      "instrument": "Arpejo Brilhante",
+      "note": "G5",
+      "duration": 0.2
+    },
+    {
+      "position": 144.5,
+      "instrument": "Melodia de Aventura",
+      "note": "C5",
+      "duration": 0.34
+    },
+    {
+      "position": 144.66,
+      "instrument": "Acordes Acolhedores",
+      "note": "E4",
+      "duration": 1.18
+    },
+    {
+      "position": 144.75,
+      "instrument": "Arpejo Brilhante",
+      "note": "E5",
+      "duration": 0.2
+    },
+    {
+      "position": 144.75,
+      "instrument": "Melodia de Aventura",
+      "note": "D5",
+      "duration": 0.22
+    },
+    {
+      "position": 145,
+      "instrument": "Baixo Pulsante",
+      "note": "C2",
+      "duration": 0.34
+    },
+    {
+      "position": 145,
+      "instrument": "Tambor Retrô",
+      "note": "G2",
+      "duration": 0.11
+    },
+    {
+      "position": 145,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 145,
+      "instrument": "Melodia de Aventura",
+      "note": "E5",
+      "duration": 0.22
+    },
+    {
+      "position": 145.25,
+      "instrument": "Arpejo Brilhante",
+      "note": "E5",
+      "duration": 0.2
+    },
+    {
+      "position": 145.25,
+      "instrument": "Melodia de Aventura",
+      "note": "G5",
+      "duration": 0.22
+    },
+    {
+      "position": 145.32,
+      "instrument": "Acordes Acolhedores",
+      "note": "G4",
+      "duration": 1.18
+    },
+    {
+      "position": 145.5,
+      "instrument": "Baixo Pulsante",
+      "note": "G2",
+      "duration": 0.34
+    },
+    {
+      "position": 145.5,
+      "instrument": "Pratinho Leve",
+      "note": "G6",
+      "duration": 0.065
+    },
+    {
+      "position": 145.5,
+      "instrument": "Arpejo Brilhante",
+      "note": "G5",
+      "duration": 0.2
+    },
+    {
+      "position": 145.5,
+      "instrument": "Melodia de Aventura",
+      "note": "A5",
+      "duration": 0.34
+    },
+    {
+      "position": 145.75,
+      "instrument": "Arpejo Brilhante",
+      "note": "E5",
+      "duration": 0.2
+    },
+    {
+      "position": 145.75,
+      "instrument": "Melodia de Aventura",
+      "note": "G5",
+      "duration": 0.22
+    },
+    {
+      "position": 146,
+      "instrument": "Baixo Caminhante",
+      "note": "G2",
+      "duration": 1.92
+    },
+    {
+      "position": 146,
+      "instrument": "Baixo Pulsante",
+      "note": "G2",
+      "duration": 0.34
+    },
+    {
+      "position": 146,
+      "instrument": "Tambor Retrô",
+      "note": "C2",
+      "duration": 0.11
+    },
+    {
+      "position": 146,
+      "instrument": "Acordes Acolhedores",
+      "note": "B3",
+      "duration": 1.18
+    },
+    {
+      "position": 146,
+      "instrument": "Arpejo Brilhante",
+      "note": "B4",
+      "duration": 0.2
+    },
+    {
+      "position": 146,
+      "instrument": "Melodia de Aventura",
+      "note": "E5",
+      "duration": 0.22
+    },
+    {
+      "position": 146.25,
+      "instrument": "Arpejo Brilhante",
+      "note": "D5",
+      "duration": 0.2
+    },
+    {
+      "position": 146.25,
+      "instrument": "Melodia de Aventura",
+      "note": "D5",
+      "duration": 0.22
+    },
+    {
+      "position": 146.5,
+      "instrument": "Baixo Pulsante",
+      "note": "D3",
+      "duration": 0.34
+    },
+    {
+      "position": 146.5,
+      "instrument": "Pratinho Leve",
+      "note": "C7",
+      "duration": 0.065
+    },
+    {
+      "position": 146.5,
+      "instrument": "Arpejo Brilhante",
+      "note": "G5",
+      "duration": 0.2
+    },
+    {
+      "position": 146.5,
+      "instrument": "Melodia de Aventura",
+      "note": "C5",
+      "duration": 0.34
+    },
+    {
+      "position": 146.66,
+      "instrument": "Acordes Acolhedores",
+      "note": "D4",
+      "duration": 1.18
+    },
+    {
+      "position": 146.75,
+      "instrument": "Arpejo Brilhante",
+      "note": "D5",
+      "duration": 0.2
+    },
+    {
+      "position": 146.75,
+      "instrument": "Melodia de Aventura",
+      "note": "E5",
+      "duration": 0.22
+    },
+    {
+      "position": 147,
+      "instrument": "Baixo Pulsante",
+      "note": "G2",
+      "duration": 0.34
+    },
+    {
+      "position": 147,
+      "instrument": "Tambor Retrô",
+      "note": "G2",
+      "duration": 0.11
+    },
+    {
+      "position": 147,
+      "instrument": "Arpejo Brilhante",
+      "note": "B4",
+      "duration": 0.2
+    },
+    {
+      "position": 147,
+      "instrument": "Melodia de Aventura",
+      "note": "G5",
+      "duration": 0.22
+    },
+    {
+      "position": 147.25,
+      "instrument": "Arpejo Brilhante",
+      "note": "D5",
+      "duration": 0.2
+    },
+    {
+      "position": 147.25,
+      "instrument": "Melodia de Aventura",
+      "note": "E5",
+      "duration": 0.22
+    },
+    {
+      "position": 147.32,
+      "instrument": "Acordes Acolhedores",
+      "note": "G4",
+      "duration": 1.18
+    },
+    {
+      "position": 147.5,
+      "instrument": "Baixo Pulsante",
+      "note": "D3",
+      "duration": 0.34
+    },
+    {
+      "position": 147.5,
+      "instrument": "Pratinho Leve",
+      "note": "G6",
+      "duration": 0.065
+    },
+    {
+      "position": 147.5,
+      "instrument": "Arpejo Brilhante",
+      "note": "G5",
+      "duration": 0.2
+    },
+    {
+      "position": 147.5,
+      "instrument": "Melodia de Aventura",
+      "note": "D5",
+      "duration": 0.34
+    },
+    {
+      "position": 147.75,
+      "instrument": "Arpejo Brilhante",
+      "note": "D5",
+      "duration": 0.2
+    },
+    {
+      "position": 147.75,
+      "instrument": "Melodia de Aventura",
+      "note": "C5",
+      "duration": 0.22
+    },
+    {
+      "position": 148,
+      "instrument": "Baixo Caminhante",
+      "note": "A2",
+      "duration": 1.92
+    },
+    {
+      "position": 148,
+      "instrument": "Baixo Pulsante",
+      "note": "A2",
+      "duration": 0.34
+    },
+    {
+      "position": 148,
+      "instrument": "Tambor Retrô",
+      "note": "C2",
+      "duration": 0.11
+    },
+    {
+      "position": 148,
+      "instrument": "Acordes Acolhedores",
+      "note": "A3",
+      "duration": 1.18
+    },
+    {
+      "position": 148,
+      "instrument": "Arpejo Brilhante",
+      "note": "A4",
+      "duration": 0.2
+    },
+    {
+      "position": 148,
+      "instrument": "Melodia de Aventura",
+      "note": "C5",
+      "duration": 0.22
+    },
+    {
+      "position": 148.25,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 148.25,
+      "instrument": "Melodia de Aventura",
+      "note": "E5",
+      "duration": 0.22
+    },
+    {
+      "position": 148.5,
+      "instrument": "Baixo Pulsante",
+      "note": "E3",
+      "duration": 0.34
+    },
+    {
+      "position": 148.5,
+      "instrument": "Pratinho Leve",
+      "note": "C7",
+      "duration": 0.065
+    },
+    {
+      "position": 148.5,
+      "instrument": "Arpejo Brilhante",
+      "note": "E5",
+      "duration": 0.2
+    },
+    {
+      "position": 148.5,
+      "instrument": "Melodia de Aventura",
+      "note": "G5",
+      "duration": 0.34
+    },
+    {
+      "position": 148.5,
+      "instrument": "Acordes Acolhedores",
+      "note": "C4",
+      "duration": 1.5
+    },
+    {
+      "position": 148.5,
+      "instrument": "Baixo Caminhante",
+      "note": "C2",
+      "duration": 1.5
+    },
+    {
+      "position": 148.75,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 148.75,
+      "instrument": "Melodia de Aventura",
+      "note": "C6",
+      "duration": 0.22
+    },
+    {
+      "position": 149,
+      "instrument": "Baixo Pulsante",
+      "note": "A2",
+      "duration": 0.34
+    },
+    {
+      "position": 149,
+      "instrument": "Tambor Retrô",
+      "note": "G2",
+      "duration": 0.11
+    },
+    {
+      "position": 149,
+      "instrument": "Arpejo Brilhante",
+      "note": "A4",
+      "duration": 0.2
+    },
+    {
+      "position": 149,
+      "instrument": "Melodia de Aventura",
+      "note": "B5",
+      "duration": 0.22
+    },
+    {
+      "position": 149,
+      "instrument": "Pratinho Leve",
+      "note": "C7",
+      "duration": 0.08
+    },
+    {
+      "position": 149.25,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 149.25,
+      "instrument": "Melodia de Aventura",
+      "note": "G5",
+      "duration": 0.22
+    },
+    {
+      "position": 149.5,
+      "instrument": "Baixo Pulsante",
+      "note": "E3",
+      "duration": 0.34
+    },
+    {
+      "position": 149.5,
+      "instrument": "Pratinho Leve",
+      "note": "G6",
+      "duration": 0.065
+    },
+    {
+      "position": 149.5,
+      "instrument": "Arpejo Brilhante",
+      "note": "E5",
+      "duration": 0.2
+    },
+    {
+      "position": 149.5,
+      "instrument": "Melodia de Aventura",
+      "note": "E5",
+      "duration": 0.34
+    },
+    {
+      "position": 149.75,
+      "instrument": "Arpejo Brilhante",
+      "note": "C5",
+      "duration": 0.2
+    },
+    {
+      "position": 149.75,
+      "instrument": "Melodia de Aventura",
+      "note": "D5",
+      "duration": 0.22
     }
   ]
 }
