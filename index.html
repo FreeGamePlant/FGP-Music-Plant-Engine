@@ -654,7 +654,13 @@
       const buffer = await ctx.decodeAudioData(bytes.buffer);
       decodedAudioCache.set(instrument.name, buffer); return buffer;
     }
-    // Rede de reverberação compartilhada: evita centenas de delays por música.
+    // Cada AudioContext precisa usar sua própria saída. O contexto offline
+    // da exportação nunca pode conectar nós ao masterOutput do áudio ao vivo.
+    function outputForContext(ctx) {
+      return ctx === audioContext && masterOutput ? masterOutput : ctx.destination;
+    }
+
+    // Rede de reverberação compartilhada por contexto: evita centenas de delays por música.
     const reverbBuses = new WeakMap();
     function getReverbBus(ctx) {
       if (reverbBuses.has(ctx)) return reverbBuses.get(ctx);
@@ -663,11 +669,11 @@
       const feedback = ctx.createGain(); feedback.gain.value = 0.24;
       const wet = ctx.createGain(); wet.gain.value = 0.42;
       input.connect(delay); delay.connect(feedback); feedback.connect(delay);
-      delay.connect(wet); wet.connect(masterOutput || ctx.destination);
+      delay.connect(wet); wet.connect(outputForContext(ctx));
       const bus = { input }; reverbBuses.set(ctx, bus); return bus;
     }
     function createWetPath(ctx, source, amount) {
-      source.connect(masterOutput || ctx.destination);
+      source.connect(outputForContext(ctx));
       const level = Math.max(0, Math.min(1, safeNumber(amount, 0)));
       if (level > 0) {
         const send = ctx.createGain(); send.gain.value = level;
