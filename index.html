@@ -95,6 +95,15 @@
     .empty-state strong { display:block; color:#e0e7f3; font-size:13px; margin-bottom:5px; }
     .bottom-tools { padding:13px 15px; border-top:1px solid var(--line); display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
     .bottom-tools .hint { color:var(--muted); font-size:10px; flex:1; min-width:150px; }
+    .export-progress { display:none; flex:1 1 100%; min-width:0; padding:10px 12px; border:1px solid #344158; border-radius:10px; background:#0e1420; }
+    .export-progress.active { display:block; }
+    .export-progress-top { display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:8px; color:#dce6f7; font-size:11px; }
+    .export-progress-top strong { color:var(--green); font:700 12px ui-monospace,monospace; }
+    .export-progress progress { display:block; width:100%; height:9px; overflow:hidden; border:0; border-radius:99px; background:#283247; accent-color:var(--green); }
+    .export-progress progress::-webkit-progress-bar { background:#283247; border-radius:99px; }
+    .export-progress progress::-webkit-progress-value { background:linear-gradient(90deg,#58c99b,#80e7c0); border-radius:99px; transition:width .15s ease; }
+    .export-progress progress::-moz-progress-bar { background:linear-gradient(90deg,#58c99b,#80e7c0); border-radius:99px; }
+    .export-progress small { display:block; margin-top:7px; color:var(--muted); font-size:10px; line-height:1.4; }
     .add-note { display:flex; align-items:center; gap:7px; flex-wrap:wrap; }
     .small-field { background:#0e1420; color:var(--text); border:1px solid #39465e; padding:7px 8px; border-radius:8px; font-size:11px; width:78px; }
     .small-field.wide { width:125px; }
@@ -251,6 +260,11 @@
           </div>
           <span class="hint">Escolha instrumento, nota e duração; depois clique na trilha.</span>
           <button class="btn" id="exportMp3Btn" title="Renderizar e exportar a composição em MP3">Exportar música MP3 ↗</button>
+          <div class="export-progress" id="exportProgress" role="status" aria-live="polite" aria-hidden="true">
+            <div class="export-progress-top"><span id="exportProgressLabel">Preparando exportação...</span><strong id="exportProgressPercent">0%</strong></div>
+            <progress id="exportProgressBar" max="100" value="0" aria-label="Progresso da exportação MP3">0%</progress>
+            <small id="exportProgressDetail">Aguarde enquanto a música é preparada.</small>
+          </div>
         </div>
       </section>
     </section>
@@ -905,13 +919,35 @@
       link.href = url; link.download = `${name.replace(/[\\/:*?"<>|]/g, '_')}.json`;
       document.body.appendChild(link); link.click(); link.remove(); URL.revokeObjectURL(url);
     });
+    function updateExportProgress(percent, label, detail) {
+      const panel = $('exportProgress');
+      const value = Math.max(0, Math.min(100, Math.round(percent)));
+      panel.classList.add('active');
+      panel.setAttribute('aria-hidden', 'false');
+      $('exportProgressBar').value = value;
+      $('exportProgressPercent').textContent = value + '%';
+      $('exportProgressLabel').textContent = label;
+      $('exportProgressDetail').textContent = detail || '';
+    }
+
+    function hideExportProgress() {
+      const panel = $('exportProgress');
+      panel.classList.remove('active');
+      panel.setAttribute('aria-hidden', 'true');
+      $('exportProgressBar').value = 0;
+      $('exportProgressPercent').textContent = '0%';
+    }
+
+    const yieldToBrowser = () => new Promise(resolve => requestAnimationFrame(() => resolve()));
+
     async function exportProjectMp3() {
       if (!loadFromEditor()) return;
       if (!window.lamejs || !window.lamejs.Mp3Encoder) return alert('O codificador MP3 não foi carregado. Verifique sua conexão com a internet e tente novamente.');
       const button = $('exportMp3Btn');
       const originalLabel = button.textContent;
       button.disabled = true;
-      button.textContent = 'Preparando áudio...';
+      button.textContent = 'Preparando MP3...';
+      updateExportProgress(0, 'Preparando exportação...', 'Analisando instrumentos e notas da composição.');
       try {
         const project = parsedProject;
         const sampleRate = 44100;
@@ -922,51 +958,64 @@
         const renderContext = new OfflineContext(2, Math.ceil(duration * sampleRate), sampleRate);
         const instruments = new Map(project.instruments.map(item => [item.name, item]));
         const decoded = new Map();
+        const audioInstruments = project.instruments.filter(item => item.type === 'mp3' || item.type === 'recording');
+        let decodedCount = 0;
 
-        for (const instrument of project.instruments) {
-          if (instrument.type === 'mp3' || instrument.type === 'recording') {
-            button.textContent = 'Decodificando áudio...';
-            const liveContext = ensureAudio();
-            const comma = instrument.sourceData.indexOf(',');
-            const binary = atob(instrument.sourceData.slice(comma + 1));
-            const bytes = new Uint8Array(binary.length);
-            for (let i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
-            decoded.set(instrument.name, await liveContext.decodeAudioData(bytes.buffer.slice(0)));
-          }
+        updateExportProgress(3, 'Preparando instrumentos...', audioInstruments.length ? 'Decodificando arquivos de áudio.' : 'A composição usa somente instrumentos sintetizados.');
+        for (const instrument of audioInstruments) {
+          const liveContext = ensureAudio();
+          const comma = instrument.sourceData.indexOf(',');
+          const binary = atob(instrument.sourceData.slice(comma + 1));
+          const bytes = new Uint8Array(binary.length);
+          for (let i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
+          decoded.set(instrument.name, await liveContext.decodeAudioData(bytes.buffer.slice(0)));
+          decodedCount++;
+          updateExportProgress(5 + (decodedCount / Math.max(1, audioInstruments.length)) * 10, 'Decodificando instrumentos...', decodedCount + ' de ' + audioInstruments.length + ' arquivos de áudio preparados.');
         }
 
         const startAt = 0.05;
+        const totalEvents = project.timeline.length;
+        let processedEvents = 0;
+        updateExportProgress(15, 'Montando a música...', 'Preparando ' + totalEvents.toLocaleString('pt-BR') + ' eventos musicais.');
         for (const event of project.timeline) {
           const instrument = instruments.get(event.instrument);
-          if (!instrument) continue;
-          const when = startAt + event.position;
-          if (instrument.type === 'mp3' || instrument.type === 'recording') {
-            const buffer = decoded.get(instrument.name);
-            if (!buffer) continue;
-            const source = renderContext.createBufferSource(); source.buffer = buffer;
-            const gain = renderContext.createGain();
-            gain.gain.value = Math.max(0, Math.min(1, safeNumber(instrument.settings?.volume, 0.8)));
-            source.connect(gain); createWetPath(renderContext, gain, safeNumber(instrument.settings?.reverb, 0));
-            source.start(when, 0, Math.min(event.duration, buffer.duration));
-          } else {
-            const settings = instrument.settings || {};
-            const oscillator = renderContext.createOscillator();
-            const gain = renderContext.createGain();
-            oscillator.type = ['square','triangle','sine','sawtooth'].includes(settings.waveform) ? settings.waveform : (instrument.type === '8bit' ? 'square' : 'triangle');
-            oscillator.frequency.setValueAtTime(noteFrequency(event.note) * Math.pow(2, safeNumber(settings.pitch, 0) / 12), when);
-            const end = when + event.duration;
-            applyToneEnvelope(gain, when, event.duration, settings, 0.7);
-            oscillator.connect(gain); createWetPath(renderContext, gain, settings.reverb);
-            oscillator.start(when); oscillator.stop(end + 0.02);
+          if (instrument) {
+            const when = startAt + event.position;
+            if (instrument.type === 'mp3' || instrument.type === 'recording') {
+              const buffer = decoded.get(instrument.name);
+              if (buffer) {
+                const source = renderContext.createBufferSource(); source.buffer = buffer;
+                const gain = renderContext.createGain();
+                gain.gain.value = Math.max(0, Math.min(1, safeNumber(instrument.settings?.volume, 0.8)));
+                source.connect(gain); createWetPath(renderContext, gain, safeNumber(instrument.settings?.reverb, 0));
+                source.start(when, 0, Math.min(event.duration, buffer.duration));
+              }
+            } else {
+              const settings = instrument.settings || {};
+              const oscillator = renderContext.createOscillator();
+              const gain = renderContext.createGain();
+              oscillator.type = ['square','triangle','sine','sawtooth'].includes(settings.waveform) ? settings.waveform : (instrument.type === '8bit' ? 'square' : 'triangle');
+              oscillator.frequency.setValueAtTime(noteFrequency(event.note) * Math.pow(2, safeNumber(settings.pitch, 0) / 12), when);
+              const end = when + event.duration;
+              applyToneEnvelope(gain, when, event.duration, settings, 0.7);
+              oscillator.connect(gain); createWetPath(renderContext, gain, settings.reverb);
+              oscillator.start(when); oscillator.stop(end + 0.02);
+            }
+          }
+          processedEvents++;
+          if (processedEvents % 100 === 0 || processedEvents === totalEvents) {
+            updateExportProgress(15 + (processedEvents / Math.max(1, totalEvents)) * 25, 'Montando a música...', processedEvents.toLocaleString('pt-BR') + ' de ' + totalEvents.toLocaleString('pt-BR') + ' eventos preparados.');
+            await yieldToBrowser();
           }
         }
 
-        button.textContent = 'Renderizando música...';
+        updateExportProgress(40, 'Renderizando áudio...', 'O navegador está calculando o áudio. Esta etapa não fornece um percentual interno; a barra avançará quando a renderização terminar.');
         const rendered = await renderContext.startRendering();
-        button.textContent = 'Codificando MP3...';
+        updateExportProgress(72, 'Codificando MP3...', 'Convertendo o áudio renderizado para o formato MP3.');
         const encoder = new window.lamejs.Mp3Encoder(2, sampleRate, 128);
         const left = rendered.getChannelData(0), right = rendered.getChannelData(1);
         const chunkSize = 1152, mp3Chunks = [];
+        const totalChunks = Math.ceil(left.length / chunkSize);
         const toInt16 = (channel, start, end) => {
           const samples = new Int16Array(end - start);
           for (let i = start; i < end; i++) {
@@ -975,23 +1024,31 @@
           }
           return samples;
         };
+        let encodedChunks = 0;
         for (let i = 0; i < left.length; i += chunkSize) {
           const end = Math.min(i + chunkSize, left.length);
           const encoded = encoder.encodeBuffer(toInt16(left, i, end), toInt16(right, i, end));
           if (encoded.length) mp3Chunks.push(new Uint8Array(encoded));
+          encodedChunks++;
+          if (encodedChunks % 100 === 0 || encodedChunks === totalChunks) {
+            updateExportProgress(72 + (encodedChunks / Math.max(1, totalChunks)) * 27, 'Codificando MP3...', encodedChunks.toLocaleString('pt-BR') + ' de ' + totalChunks.toLocaleString('pt-BR') + ' blocos codificados.');
+            await yieldToBrowser();
+          }
         }
         const finalChunk = encoder.flush();
         if (finalChunk.length) mp3Chunks.push(new Uint8Array(finalChunk));
+        updateExportProgress(100, 'Exportação concluída!', 'Seu arquivo MP3 está pronto.');
         const blob = new Blob(mp3Chunks, { type: 'audio/mpeg' });
         const url = URL.createObjectURL(blob);
         const link = document.createElement('a');
-        const safeName = ($('projectName').value.trim() || project.title || 'Minha trilha sonora').replace(/[\\/:*?"<>|]/g, '_');
+        const safeName = ($('projectName').value.trim() || project.title || 'Minha trilha sonora').replace(/[\\\\/:*?"<>|]/g, '_');
         link.href = url; link.download = safeName + '.mp3';
         document.body.appendChild(link); link.click(); link.remove();
         setTimeout(() => URL.revokeObjectURL(url), 30000);
         setValidation('✓ MP3 exportado com sucesso.', 'good');
       } catch (error) {
         console.error('Falha ao exportar MP3:', error);
+        updateExportProgress(0, 'Falha na exportação', error.message || String(error));
         alert('Não foi possível exportar o MP3: ' + (error.message || error));
       } finally {
         button.disabled = false;
