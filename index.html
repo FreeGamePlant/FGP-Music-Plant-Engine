@@ -169,7 +169,7 @@
           <h2 id="starterTitle">✦ FERRAMENTAS PRONTAS</h2>
           <p>Instrumentos prontos com configurações e notas de demonstração para você ouvir imediatamente.</p>
         </div>
-        <button class="btn primary" id="addAllStartersBtn">＋ Adicionar as 7 + exemplos sonoros</button>
+        <button class="btn primary" id="addAllStartersBtn">＋ Adicionar as 14 + exemplos sonoros</button>
       </div>
       <div class="starter-grid" id="starterGrid">
         <article class="starter-card" data-starter="Véu do Reino">
@@ -195,6 +195,13 @@
         <article class="starter-card" data-starter="Sopro da Névoa"><div class="starter-card-top"><span class="starter-icon">🌫️</span><strong>Sopro da Névoa</strong></div><p>Camada contínua e grave que dá movimento à névoa.</p><span class="starter-meta">8BIT · SINE · ATMOSFERA</span><button class="mini-btn add-starter-btn" data-starter="Sopro da Névoa">＋ Adicionar + som de exemplo</button></article>
         <article class="starter-card" data-starter="Ecos Ocultos"><div class="starter-card-top"><span class="starter-icon">🔮</span><strong>Ecos Ocultos</strong></div><p>Sinais distantes e espaçados que parecem vir da névoa.</p><span class="starter-meta">8BIT · SINE · ECO</span><button class="mini-btn add-starter-btn" data-starter="Ecos Ocultos">＋ Adicionar + som de exemplo</button></article>
         <article class="starter-card" data-starter="Pulso da Névoa"><div class="starter-card-top"><span class="starter-icon">💜</span><strong>Pulso da Névoa</strong></div><p>Pulsação grave que reforça tensão e determinação.</p><span class="starter-meta">BASS · TRIANGLE · PULSO</span><button class="mini-btn add-starter-btn" data-starter="Pulso da Névoa">＋ Adicionar + som de exemplo</button></article>
+              <article class="starter-card" data-starter="Baixo Caminhante"><div class="starter-card-top"><span class="starter-icon">🎸</span><strong>Baixo Caminhante</strong></div><p>Baixo grave, encorpado e fluido para conduzir a harmonia.</p><span class="starter-meta">BASS · TRIANGLE · MOVIMENTO</span><button class="mini-btn add-starter-btn" data-starter="Baixo Caminhante">＋ Adicionar + som de exemplo</button></article>
+        <article class="starter-card" data-starter="Baixo Pulsante"><div class="starter-card-top"><span class="starter-icon">〰️</span><strong>Baixo Pulsante</strong></div><p>Pulso grave e marcado para dar energia rítmica.</p><span class="starter-meta">BASS · SAWTOOTH · PULSO</span><button class="mini-btn add-starter-btn" data-starter="Baixo Pulsante">＋ Adicionar + som de exemplo</button></article>
+        <article class="starter-card" data-starter="Melodia de Aventura"><div class="starter-card-top"><span class="starter-icon">🗡️</span><strong>Melodia de Aventura</strong></div><p>Lead 8-bit brilhante para temas heroicos e memoráveis.</p><span class="starter-meta">8BIT · SQUARE · LEAD</span><button class="mini-btn add-starter-btn" data-starter="Melodia de Aventura">＋ Adicionar + som de exemplo</button></article>
+        <article class="starter-card" data-starter="Arpejo Brilhante"><div class="starter-card-top"><span class="starter-icon">✨</span><strong>Arpejo Brilhante</strong></div><p>Sequência rápida de notas para movimento e brilho.</p><span class="starter-meta">8BIT · TRIANGLE · ARPEGGIO</span><button class="mini-btn add-starter-btn" data-starter="Arpejo Brilhante">＋ Adicionar + som de exemplo</button></article>
+        <article class="starter-card" data-starter="Acordes Acolhedores"><div class="starter-card-top"><span class="starter-icon">🎹</span><strong>Acordes Acolhedores</strong></div><p>Harmonia suave que preenche e aquece a composição.</p><span class="starter-meta">8BIT · SINE · CHORDS</span><button class="mini-btn add-starter-btn" data-starter="Acordes Acolhedores">＋ Adicionar + som de exemplo</button></article>
+        <article class="starter-card" data-starter="Tambor Retrô"><div class="starter-card-top"><span class="starter-icon">🥁</span><strong>Tambor Retrô</strong></div><p>Ataques curtos e discretos para marcar o ritmo.</p><span class="starter-meta">8BIT · TRIANGLE · PERCUSSÃO</span><button class="mini-btn add-starter-btn" data-starter="Tambor Retrô">＋ Adicionar + som de exemplo</button></article>
+        <article class="starter-card" data-starter="Pratinho Leve"><div class="starter-card-top"><span class="starter-icon">🔹</span><strong>Pratinho Leve</strong></div><p>Acentos agudos curtíssimos, suaves e delicados.</p><span class="starter-meta">8BIT · SINE · ACCENT</span><button class="mini-btn add-starter-btn" data-starter="Pratinho Leve">＋ Adicionar + som de exemplo</button></article>
       </div>
     </section>
 
@@ -317,14 +324,13 @@
     };
 
     const STARTER_INSTRUMENTS = [
-      { name: 'Véu do Reino', type: '8bit', settings: { waveform: 'sine', volume: 0.055, pitch: 0, reverb: 0.42, attack: 0.75, release: 1.5, distortion: 0 } },
-      { name: 'Sinos Distantes', type: '8bit', settings: { waveform: 'sine', volume: 0.095, pitch: 0, reverb: 0.38, attack: 0.08, release: 0.9, distortion: 0 } },
-      { name: 'Melodia de Cristal', type: '8bit', settings: { waveform: 'triangle', volume: 0.13, pitch: 0, reverb: 0.2, attack: 0.035, release: 0.42, distortion: 0.015 } },
-      { name: 'Baixo das Muralhas', type: 'bass', settings: { waveform: 'triangle', volume: 0.17, pitch: 0, reverb: 0.12, attack: 0.22, release: 0.7, distortion: 0.02 } }
-      ,
-      { name: 'Sopro da Névoa', type: '8bit', settings: { waveform: 'sine', volume: 0.035, pitch: 0, reverb: 0.72, attack: 1.8, release: 2.8, distortion: 0 } },
-      { name: 'Ecos Ocultos', type: '8bit', settings: { waveform: 'sine', volume: 0.052, pitch: 0, reverb: 0.68, attack: 0.12, release: 1.7, distortion: 0 } },
-      { name: 'Pulso da Névoa', type: 'bass', settings: { waveform: 'triangle', volume: 0.075, pitch: 0, reverb: 0.28, attack: 0.35, release: 1.1, distortion: 0.008 } }
+      { name: "Baixo Caminhante", type: "bass", settings: {"waveform":"triangle","volume":0.22,"pitch":0,"reverb":0.16,"attack":0.025,"release":0.22,"distortion":0.015} },
+      { name: "Baixo Pulsante", type: "bass", settings: {"waveform":"sawtooth","volume":0.105,"pitch":0,"reverb":0.12,"attack":0.008,"release":0.13,"distortion":0.025} },
+      { name: "Melodia de Aventura", type: "8bit", settings: {"waveform":"square","volume":0.105,"pitch":0,"reverb":0.2,"attack":0.012,"release":0.22,"distortion":0.008} },
+      { name: "Arpejo Brilhante", type: "8bit", settings: {"waveform":"triangle","volume":0.072,"pitch":0,"reverb":0.28,"attack":0.008,"release":0.16,"distortion":0} },
+      { name: "Acordes Acolhedores", type: "8bit", settings: {"waveform":"sine","volume":0.075,"pitch":0,"reverb":0.34,"attack":0.045,"release":0.42,"distortion":0} },
+      { name: "Tambor Retrô", type: "8bit", settings: {"waveform":"triangle","volume":0.12,"pitch":0,"reverb":0.08,"attack":0.003,"release":0.09,"distortion":0.04} },
+      { name: "Pratinho Leve", type: "8bit", settings: {"waveform":"sine","volume":0.035,"pitch":0,"reverb":0.24,"attack":0.002,"release":0.055,"distortion":0} }
     ];
 
     const $ = (id) => document.getElementById(id);
@@ -677,22 +683,20 @@
     }
 
     const STARTER_DEMOS = {
-      'Véu do Reino': [
-        ['C4', 0, 1.4], ['G4', 1.5, 1.4], ['E4', 3, 1.4], ['G4', 4.5, 1.4]
-      ],
-      'Sinos Distantes': [
-        ['E5', 0.5, 0.65], ['A5', 2.5, 0.65], ['G5', 4.5, 0.65], ['E5', 6.5, 0.65]
-      ],
-      'Melodia de Cristal': [
-        ['A4', 0, 0.65], ['C5', 0.75, 0.65], ['E5', 1.5, 0.9], ['D5', 2.75, 0.65],
-        ['C5', 3.5, 0.65], ['A4', 4.25, 1.1]
-      ],
-      'Baixo das Muralhas': [
-        ['A2', 0, 1.8], ['F2', 2, 1.8], ['C3', 4, 1.8], ['G2', 6, 1.8]
-      ],
-      'Sopro da Névoa': [['A2',0,7.5],['E3',8,7.5],['F2',16,7.5],['C3',24,7.5]],
-      'Ecos Ocultos': [['E5',1.2,.9],['B5',4.8,1.1],['G5',9.5,.85],['D6',14.2,1.2]],
-      'Pulso da Névoa': [['A2',0,1.4],['A2',2,1.4],['F2',4,1.4],['C3',6,1.4]]
+      "Véu do Reino": [["C4",0,1.4],["G4",1.5,1.4],["E4",3,1.4],["G4",4.5,1.4]],
+      "Sinos Distantes": [["E5",0.5,0.65],["A5",2.5,0.65],["G5",4.5,0.65],["E5",6.5,0.65]],
+      "Melodia de Cristal": [["A4",0,0.65],["C5",0.75,0.65],["E5",1.5,0.9],["D5",2.75,0.65],["C5",3.5,0.65],["A4",4.25,1.1]],
+      "Baixo das Muralhas": [["A2",0,1.8],["F2",2,1.8],["C3",4,1.8],["G2",6,1.8]],
+      "Sopro da Névoa": [["A2",0,7.5],["E3",8,7.5],["F2",16,7.5],["C3",24,7.5]],
+      "Ecos Ocultos": [["E5",1.2,0.9],["B5",4.8,1.1],["G5",9.5,0.85],["D6",14.2,1.2]],
+      "Pulso da Névoa": [["A2",0,1.4],["A2",2,1.4],["F2",4,1.4],["C3",6,1.4]],
+      "Baixo Caminhante": [["C3",0,1.6],["G2",1.5,1.2],["A2",3,1.6],["F2",4.5,1.6]],
+      "Baixo Pulsante": [["C2",0,0.35],["C2",0.5,0.35],["G2",1,0.35],["G2",1.5,0.35],["A2",2,0.35],["A2",2.5,0.35],["F2",3,0.35],["F2",3.5,0.35]],
+      "Melodia de Aventura": [["E5",0,0.38],["G5",0.5,0.38],["C6",1,0.7],["B5",2,0.38],["G5",2.5,0.38],["A5",3,0.7],["G5",4,0.38],["E5",4.5,0.38],["C5",5,0.8]],
+      "Arpejo Brilhante": [["C5",0,0.22],["E5",0.25,0.22],["G5",0.5,0.22],["C6",0.75,0.22],["G5",1,0.22],["E5",1.25,0.22],["C5",1.5,0.35]],
+      "Acordes Acolhedores": [["C4",0,1.7],["E4",0,1.7],["G4",0,1.7],["F4",2,1.7],["A4",2,1.7],["C5",2,1.7]],
+      "Tambor Retrô": [["C3",0,0.08],["C3",0.5,0.08],["C3",1,0.08],["C3",1.5,0.08],["C3",2,0.08],["C3",2.5,0.08],["C3",3,0.08],["C3",3.5,0.08]],
+      "Pratinho Leve": [["C7",0.48,0.055],["G6",1.48,0.055],["C7",2.48,0.055],["G6",3.48,0.055]]
     };
 
     function refreshStarterButtons() {
