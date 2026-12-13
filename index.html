@@ -167,15 +167,15 @@
       <div class="starter-head">
         <div>
           <h2 id="starterTitle">✦ FERRAMENTAS PRONTAS</h2>
-          <p>Instrumentos predefinidos da FGP para adicionar ao projeto sem configurar tudo do zero.</p>
+          <p>Instrumentos prontos com configurações e notas de demonstração para você ouvir imediatamente.</p>
         </div>
-        <button class="btn primary" id="addAllStartersBtn">＋ Adicionar as 4</button>
+        <button class="btn primary" id="addAllStartersBtn">＋ Adicionar as 4 + exemplos sonoros</button>
       </div>
       <div class="starter-grid" id="starterGrid">
         <article class="starter-card" data-starter="Véu do Reino">
           <div class="starter-card-top"><span class="starter-icon">☁️</span><strong>Véu do Reino</strong></div>
           <p>Camada ambiente suave, ampla e misteriosa.</p><span class="starter-meta">8BIT · SINE · AMBIENTE</span>
-          <button class="mini-btn add-starter-btn" data-starter="Véu do Reino">＋ Adicionar</button>
+          <button class="mini-btn add-starter-btn" data-starter="Véu do Reino">＋ Adicionar + som de exemplo</button>
         </article>
         <article class="starter-card" data-starter="Sinos Distantes">
           <div class="starter-card-top"><span class="starter-icon">🔔</span><strong>Sinos Distantes</strong></div>
@@ -649,43 +649,71 @@
       if (playbackTimer) clearTimeout(playbackTimer); playbackTimer = null;
     }
 
+    const STARTER_DEMOS = {
+      'Véu do Reino': [
+        ['C4', 0, 1.4], ['G4', 1.5, 1.4], ['E4', 3, 1.4], ['G4', 4.5, 1.4]
+      ],
+      'Sinos Distantes': [
+        ['E5', 0.5, 0.65], ['A5', 2.5, 0.65], ['G5', 4.5, 0.65], ['E5', 6.5, 0.65]
+      ],
+      'Melodia de Cristal': [
+        ['A4', 0, 0.65], ['C5', 0.75, 0.65], ['E5', 1.5, 0.9], ['D5', 2.75, 0.65],
+        ['C5', 3.5, 0.65], ['A4', 4.25, 1.1]
+      ],
+      'Baixo das Muralhas': [
+        ['A2', 0, 1.8], ['F2', 2, 1.8], ['C3', 4, 1.8], ['G2', 6, 1.8]
+      ]
+    };
+
     function refreshStarterButtons() {
-      const existing = new Set((parsedProject?.instruments || []).map(item => item.name.trim().toLocaleLowerCase('pt-BR')));
+      const existing = new Set((parsedProject?.instruments || []).map(item => String(item.name || '').trim().toLocaleLowerCase('pt-BR')));
       document.querySelectorAll('.add-starter-btn').forEach(button => {
         const exists = existing.has(button.dataset.starter.toLocaleLowerCase('pt-BR'));
         button.disabled = exists;
-        button.textContent = exists ? '✓ Já adicionada' : '＋ Adicionar';
+        button.textContent = exists ? '✓ Já adicionada' : '＋ Adicionar + som de exemplo';
       });
       const missing = STARTER_INSTRUMENTS.some(item => !existing.has(item.name.toLocaleLowerCase('pt-BR')));
       $('addAllStartersBtn').disabled = !missing;
-      $('addAllStartersBtn').textContent = missing ? '＋ Adicionar as 4' : '✓ Todas adicionadas';
+      $('addAllStartersBtn').textContent = missing ? '＋ Adicionar as 4 + exemplos sonoros' : '✓ Todas adicionadas';
     }
 
-    function addStarterInstrument(name) {
-      if (!loadFromEditor()) return alert('Corrija o JSON antes de adicionar ferramentas.');
-      const preset = STARTER_INSTRUMENTS.find(item => item.name === name);
-      if (!preset) return;
-      if (nameExists(preset.name)) return refreshStarterButtons();
+    function addStarterInstruments(names) {
+      if (!loadFromEditor()) {
+        setValidation('Não foi possível adicionar: corrija o JSON primeiro.', 'error');
+        return;
+      }
       const next = clone(parsedProject);
-      next.instruments.push(clone(preset));
-      writeProject(next);
-      $('noteInstrument').value = preset.name;
-      refreshStarterButtons();
-    }
+      const existing = new Set(next.instruments.map(item => String(item.name || '').trim().toLocaleLowerCase('pt-BR')));
+      const added = STARTER_INSTRUMENTS.filter(item =>
+        names.includes(item.name) && !existing.has(item.name.toLocaleLowerCase('pt-BR'))
+      );
+      if (!added.length) {
+        refreshStarterButtons();
+        setValidation('Essas ferramentas já estão no projeto.', 'good');
+        return;
+      }
 
-    document.querySelectorAll('.add-starter-btn').forEach(button => {
-      button.addEventListener('click', () => addStarterInstrument(button.dataset.starter));
-    });
-    $('addAllStartersBtn').addEventListener('click', () => {
-      if (!loadFromEditor()) return alert('Corrija o JSON antes de adicionar ferramentas.');
-      const next = clone(parsedProject);
-      const existing = new Set(next.instruments.map(item => item.name.trim().toLocaleLowerCase('pt-BR')));
-      const added = STARTER_INSTRUMENTS.filter(item => !existing.has(item.name.toLocaleLowerCase('pt-BR')));
-      if (!added.length) return refreshStarterButtons();
-      next.instruments.push(...added.map(clone));
+      added.forEach(preset => {
+        next.instruments.push(clone(preset));
+        (STARTER_DEMOS[preset.name] || []).forEach(([note, position, duration]) => {
+          next.timeline.push({ position, instrument: preset.name, note, duration });
+        });
+      });
+      next.timeline.sort((a, b) => a.position - b.position);
       writeProject(next);
       $('noteInstrument').value = added[0].name;
       refreshStarterButtons();
+      setValidation(`✓ ${added.length} ferramenta(s) adicionada(s) com notas de demonstração. Reproduza para ouvir!`, 'good');
+    }
+
+    // Delegação de eventos: mantém os botões funcionais mesmo após atualizações da interface.
+    $('starterGrid').addEventListener('click', event => {
+      const button = event.target.closest('.add-starter-btn');
+      if (!button || button.disabled) return;
+      addStarterInstruments([button.dataset.starter]);
+    });
+    $('addAllStartersBtn').addEventListener('click', () => {
+      addStarterInstruments(STARTER_INSTRUMENTS.map(item => item.name));
     });
 
     $('playBtn').addEventListener('click', playProject);
